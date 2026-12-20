@@ -53,6 +53,26 @@ Then open http://127.0.0.1:9292.
 - New locale keys added to all locales (English fallback) to keep MatchingTranslations clean.
 - Theme Check: same 50 warnings as `main`, 0 errors.
 
+## Phase 2 changes (branch `phase-2`, built on `phase-1`)
+- Ordering model: Option A, quote first on WhatsApp (user did not pick; A was recommended).
+  Custom work is quoted per order; base price from Rs 1,899, set as the product price in admin.
+- New block `blocks/custom-quote-form.liquid` + `assets/custom-quote-form.js` (Component):
+  design type, garment, size, colour, notes -> opens WhatsApp with a composed message.
+  Native GET form fallback posts notes as `text` to wa.me without JavaScript.
+- New template `templates/product.custom.json`: quote form instead of buy buttons, custom
+  trust strip, How it works (3 steps), showcase (3 image slots, empty until uploads), FAQ.
+  Sticky add-to-cart disabled on this template.
+- Fixed duplicate nested block IDs in `templates/product.json` (Phase 1 trust strip).
+- Photos: originals in `reisutra-media/custom-work`, upload-ready copies in
+  `reisutra-media/custom-work/upload` (name photo rotated upright and resized).
+- Preview any product with the template: `/products/<handle>?view=custom`.
+
+## Waiting on the user (Phase 2)
+- Create product "Custom Embroidery" (price 1899, template "custom", not in shop collections).
+- Upload the 3 photos to Content > Files; then set them in the showcase section.
+- Photos of human portrait, couple, and logo work.
+- Optional: change currency format from "Rs." to "₹" in Settings > Store details.
+
 ## Waiting on the user
 - Real size measurements (oversized, regular/half-sleeve, hoodie, kids).
 - Policy decisions: delivery times, return shipping cost, refund vs exchange, fee under Rs 999, support email.

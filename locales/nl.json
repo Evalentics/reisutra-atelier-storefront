@@ -140,6 +140,14 @@
     "back_to_main_menu": "Terug naar hoofdmenu"
   },
   "content": {
+    "quote_design_type": "Design type",
+    "quote_garment": "Garment",
+    "quote_size": "Size",
+    "quote_colour": "Colour",
+    "quote_notes": "Your design details",
+    "quote_product": "Product",
+    "quote_choose": "Choose an option",
+    "quote_sent": "WhatsApp opened in a new tab. Attach your photo there to finish your request.",
     "size_guide_editor_note": "This size guide is hidden on this product because its product type and tag don't match the block settings.",
     "whatsapp_link_editor_note": "Add a WhatsApp number in Theme settings > WhatsApp to show this link.",
     "reviews": "recensies",

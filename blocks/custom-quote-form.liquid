@@ -1,0 +1,526 @@
+{% doc %}
+  Custom quote form
+  Replaces Add to cart on custom-work products. Shows the starting price (the product's
+  own price, so it is edited in the admin), lets the customer pick a design type,
+  garment, size, and colour, and opens WhatsApp with those details filled in. The
+  customer attaches their photo in the chat and the shop replies with a mockup and
+  final price.
+
+  Option lists are comma-separated block settings. The WhatsApp number comes from
+  Theme settings > WhatsApp; the block renders an editor note when it is missing.
+
+  @example
+  Add a "Custom quote form" block to product details on the product.custom template.
+{% enddoc %}
+
+{% liquid
+  assign block_settings = block.settings
+  assign product = closest.product
+  assign form_id = 'CustomQuote-' | append: block.id
+
+  assign whatsapp_digits = settings.whatsapp_number | remove: '+' | remove: ' ' | remove: '-' | remove: '(' | remove: ')' | remove: '.'
+
+  assign design_types = block_settings.design_types | split: ','
+  assign garments = block_settings.garments | split: ','
+  assign sizes = block_settings.sizes | split: ','
+  assign colours = block_settings.colours | split: ','
+%}
+
+{% if whatsapp_digits != blank %}
+  <script
+    src="{{ 'custom-quote-form.js' | asset_url }}"
+    type="module"
+  ></script>
+
+  <custom-quote-form
+    class="custom-quote spacing-style"
+    style="{% render 'spacing-style', settings: block_settings %}"
+    data-intro="{{ block_settings.message_intro | escape }}"
+    data-closing="{{ block_settings.message_closing | escape }}"
+    data-product="{{ product.title | escape }}"
+    data-product-label="{{ 'content.quote_product' | t }}"
+    data-sent-message="{{ 'content.quote_sent' | t }}"
+    {{ block.shopify_attributes }}
+  >
+    {% if product != blank and block_settings.show_price %}
+      <p class="custom-quote__price">
+        <span class="custom-quote__price-prefix">{{ block_settings.price_prefix | escape }}</span>
+        <span class="custom-quote__price-amount">{{ product.price_min | money_without_trailing_zeros }}</span>
+      </p>
+      {% if block_settings.price_note != blank %}
+        <p class="custom-quote__price-note">{{ block_settings.price_note | escape }}</p>
+      {% endif %}
+    {% endif %}
+
+    <form
+      ref="form"
+      id="{{ form_id }}"
+      class="custom-quote__form"
+      action="https://wa.me/{{ whatsapp_digits }}"
+      method="get"
+      target="_blank"
+      on:submit="/handleSubmit"
+    >
+      {% if block_settings.design_types != blank %}
+        <fieldset
+          class="custom-quote__field custom-quote__fieldset"
+          data-quote-field
+          data-name="design"
+          data-label="{{ 'content.quote_design_type' | t }}"
+        >
+          <legend class="custom-quote__label">{{ 'content.quote_design_type' | t }}</legend>
+          <div class="custom-quote__pills">
+            {% for option in design_types %}
+              {% assign option_value = option | strip %}
+              {% if option_value != blank %}
+                <label class="custom-quote__pill">
+                  <input
+                    type="radio"
+                    name="design"
+                    value="{{ option_value | escape }}"
+                    class="custom-quote__pill-input"
+                    {% if forloop.first %}
+                      required
+                    {% endif %}
+                  >
+                  <span class="custom-quote__pill-label">{{ option_value | escape }}</span>
+                </label>
+              {% endif %}
+            {% endfor %}
+          </div>
+        </fieldset>
+      {% endif %}
+
+      <div class="custom-quote__row">
+        {% if block_settings.garments != blank %}
+          <div
+            class="custom-quote__field"
+            data-quote-field
+            data-name="garment"
+            data-label="{{ 'content.quote_garment' | t }}"
+          >
+            <label
+              class="custom-quote__label"
+              for="{{ form_id }}-garment"
+            >
+              {{- 'content.quote_garment' | t -}}
+            </label>
+            <select
+              id="{{ form_id }}-garment"
+              name="garment"
+              class="field__input custom-quote__select"
+              required
+            >
+              <option value="">{{ 'content.quote_choose' | t }}</option>
+              {% for option in garments %}
+                {% assign option_value = option | strip %}
+                {% if option_value != blank %}
+                  <option value="{{ option_value | escape }}">{{ option_value | escape }}</option>
+                {% endif %}
+              {% endfor %}
+            </select>
+          </div>
+        {% endif %}
+
+        {% if block_settings.sizes != blank %}
+          <div
+            class="custom-quote__field"
+            data-quote-field
+            data-name="size"
+            data-label="{{ 'content.quote_size' | t }}"
+          >
+            <label
+              class="custom-quote__label"
+              for="{{ form_id }}-size"
+            >
+              {{- 'content.quote_size' | t -}}
+            </label>
+            <select
+              id="{{ form_id }}-size"
+              name="size"
+              class="field__input custom-quote__select"
+            >
+              <option value="">{{ 'content.quote_choose' | t }}</option>
+              {% for option in sizes %}
+                {% assign option_value = option | strip %}
+                {% if option_value != blank %}
+                  <option value="{{ option_value | escape }}">{{ option_value | escape }}</option>
+                {% endif %}
+              {% endfor %}
+            </select>
+          </div>
+        {% endif %}
+
+        {% if block_settings.colours != blank %}
+          <div
+            class="custom-quote__field"
+            data-quote-field
+            data-name="colour"
+            data-label="{{ 'content.quote_colour' | t }}"
+          >
+            <label
+              class="custom-quote__label"
+              for="{{ form_id }}-colour"
+            >
+              {{- 'content.quote_colour' | t -}}
+            </label>
+            <select
+              id="{{ form_id }}-colour"
+              name="colour"
+              class="field__input custom-quote__select"
+            >
+              <option value="">{{ 'content.quote_choose' | t }}</option>
+              {% for option in colours %}
+                {% assign option_value = option | strip %}
+                {% if option_value != blank %}
+                  <option value="{{ option_value | escape }}">{{ option_value | escape }}</option>
+                {% endif %}
+              {% endfor %}
+            </select>
+          </div>
+        {% endif %}
+      </div>
+
+      <div
+        class="custom-quote__field"
+        data-quote-field
+        data-name="text"
+        data-label="{{ 'content.quote_notes' | t }}"
+      >
+        <label
+          class="custom-quote__label"
+          for="{{ form_id }}-notes"
+        >
+          {{- 'content.quote_notes' | t -}}
+        </label>
+        {% comment %} Named "text" so the no-JavaScript GET submit still reaches WhatsApp with the notes. {% endcomment %}
+        <textarea
+          id="{{ form_id }}-notes"
+          name="text"
+          rows="4"
+          maxlength="600"
+          class="field__input custom-quote__textarea"
+          placeholder="{{ block_settings.notes_placeholder | escape }}"
+        ></textarea>
+      </div>
+
+      <button
+        type="submit"
+        class="button custom-quote__submit"
+      >
+        <svg
+          aria-hidden="true"
+          focusable="false"
+          xmlns="http://www.w3.org/2000/svg"
+          width="20"
+          height="20"
+          viewBox="0 0 20 20"
+        >
+          {%- render 'icon', icon: 'whatsapp' -%}
+        </svg>
+        <span>{{ block_settings.button_label | escape }}</span>
+      </button>
+
+      {% if block_settings.help_text != blank %}
+        <div class="custom-quote__help rte">{{ block_settings.help_text }}</div>
+      {% endif %}
+
+      <p
+        ref="status"
+        class="custom-quote__status"
+        role="status"
+      ></p>
+    </form>
+  </custom-quote-form>
+{% elsif request.design_mode %}
+  <p {{ block.shopify_attributes }}>{{ 'content.whatsapp_link_editor_note' | t }}</p>
+{% endif %}
+
+{% stylesheet %}
+  .custom-quote {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-sm);
+  }
+
+  .custom-quote__price {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--gap-xs);
+    margin: 0;
+  }
+
+  .custom-quote__price-prefix {
+    font-size: var(--font-paragraph--size);
+    opacity: var(--opacity-70);
+  }
+
+  .custom-quote__price-amount {
+    font-size: var(--font-h4--size);
+    font-family: var(--font-h4--family);
+  }
+
+  .custom-quote__price-note {
+    margin: 0;
+    font-size: var(--font-size--xs);
+    opacity: var(--opacity-70);
+  }
+
+  .custom-quote__form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-lg);
+    margin-block-start: var(--margin-sm);
+  }
+
+  .custom-quote__fieldset {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+
+  .custom-quote__field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-xs);
+    min-width: 0;
+  }
+
+  .custom-quote__label {
+    padding: 0;
+    margin-block-end: var(--margin-2xs);
+    font-size: var(--font-size--xs);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .custom-quote__row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: var(--gap-md);
+  }
+
+  .custom-quote__pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--gap-xs);
+  }
+
+  .custom-quote__pill {
+    position: relative;
+    display: inline-flex;
+  }
+
+  .custom-quote__pill-input {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    margin: 0;
+    cursor: pointer;
+  }
+
+  .custom-quote__pill-label {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: var(--padding-md);
+    border: 1px solid rgb(var(--color-foreground-rgb) / var(--opacity-30));
+    border-radius: var(--style-border-radius-buttons-primary, 0);
+    transition:
+      background-color var(--animation-speed) var(--animation-easing),
+      color var(--animation-speed) var(--animation-easing);
+  }
+
+  .custom-quote__pill-input:checked + .custom-quote__pill-label {
+    background-color: var(--color-foreground);
+    border-color: var(--color-foreground);
+    color: var(--color-background);
+  }
+
+  .custom-quote__pill-input:focus-visible + .custom-quote__pill-label {
+    outline: 2px solid var(--color-foreground);
+    outline-offset: 2px;
+  }
+
+  .custom-quote__select,
+  .custom-quote__textarea {
+    width: 100%;
+    min-width: 0;
+    font-family: inherit;
+  }
+
+  .custom-quote__textarea {
+    resize: vertical;
+    min-height: 110px;
+  }
+
+  .custom-quote__submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--gap-xs);
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .custom-quote__submit svg {
+    fill: currentColor;
+    flex-shrink: 0;
+  }
+
+  .custom-quote__help {
+    font-size: var(--font-size--xs);
+    opacity: var(--opacity-80);
+  }
+
+  .custom-quote__help p {
+    margin: 0;
+  }
+
+  .custom-quote__status:empty {
+    display: none;
+  }
+
+  .custom-quote__status {
+    margin: 0;
+    font-size: var(--font-size--xs);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .custom-quote__pill-label {
+      transition: none;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "t:names.custom_quote_form",
+  "tag": null,
+  "settings": [
+    {
+      "type": "header",
+      "content": "t:content.custom_quote_price"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_price",
+      "label": "t:settings.custom_quote_show_price",
+      "info": "t:info.custom_quote_show_price",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "price_prefix",
+      "label": "t:settings.custom_quote_price_prefix",
+      "default": "Starting from",
+      "visible_if": "{{ block.settings.show_price }}"
+    },
+    {
+      "type": "text",
+      "id": "price_note",
+      "label": "t:settings.custom_quote_price_note",
+      "default": "Final price confirmed on WhatsApp",
+      "visible_if": "{{ block.settings.show_price }}"
+    },
+    {
+      "type": "header",
+      "content": "t:content.custom_quote_options"
+    },
+    {
+      "type": "text",
+      "id": "design_types",
+      "label": "t:settings.custom_quote_design_types",
+      "info": "t:info.custom_quote_comma_list",
+      "default": "Human portrait, Pet portrait, Couple, Text or name, Logo"
+    },
+    {
+      "type": "text",
+      "id": "garments",
+      "label": "t:settings.custom_quote_garments",
+      "info": "t:info.custom_quote_comma_list",
+      "default": "Oversized T-shirt, Regular T-shirt, Hoodie, Kids T-shirt"
+    },
+    {
+      "type": "text",
+      "id": "sizes",
+      "label": "t:settings.custom_quote_sizes",
+      "info": "t:info.custom_quote_comma_list",
+      "default": "S, M, L, XL, XXL, Kids (I'll share the age)"
+    },
+    {
+      "type": "text",
+      "id": "colours",
+      "label": "t:settings.custom_quote_colours",
+      "info": "t:info.custom_quote_comma_list",
+      "default": "Black, White, Beige, Not sure yet"
+    },
+    {
+      "type": "text",
+      "id": "notes_placeholder",
+      "label": "t:settings.custom_quote_notes_placeholder",
+      "default": "Names, dates, colours, placement, or anything else we should know"
+    },
+    {
+      "type": "header",
+      "content": "t:content.custom_quote_message"
+    },
+    {
+      "type": "text",
+      "id": "message_intro",
+      "label": "t:settings.custom_quote_message_intro",
+      "default": "Hi Reisutra, I'd like a quote for custom embroidery."
+    },
+    {
+      "type": "text",
+      "id": "message_closing",
+      "label": "t:settings.custom_quote_message_closing",
+      "default": "I'll attach my photo in this chat."
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:settings.custom_quote_button_label",
+      "default": "Get a quote on WhatsApp"
+    },
+    {
+      "type": "richtext",
+      "id": "help_text",
+      "label": "t:settings.custom_quote_help_text",
+      "default": "<p>WhatsApp opens with your details filled in. Attach your photo there, and we'll reply with a mockup and the final price.</p>"
+    },
+    {
+      "type": "header",
+      "content": "t:content.padding"
+    },
+    {
+      "type": "range",
+      "id": "padding-block-start",
+      "label": "t:settings.top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding-block-end",
+      "label": "t:settings.bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:names.custom_quote_form",
+      "category": "t:categories.product"
+    }
+  ]
+}
+{% endschema %}

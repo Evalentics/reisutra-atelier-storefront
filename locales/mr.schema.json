@@ -30,6 +30,9 @@
     "text": "मजकूर"
   },
   "content": {
+    "custom_quote_price": "Price",
+    "custom_quote_options": "Options",
+    "custom_quote_message": "WhatsApp message",
     "size_guide_link": "Link",
     "size_guide_products": "Products",
     "size_guide_chart": "Chart",
@@ -218,6 +221,8 @@
     "work_quickly_to_ship": "<p>तुमची ऑर्डर लवकरात लवकर शिप करण्यासाठी आम्ही तत्परतेने काम करू. तुमची ऑर्डर शिप झाल्यावर, तुम्हाला पुढील माहितीसह एक ईमेल मिळेल. डिलिव्हरीची वेळ तुमच्या ठिकाणानुसार बदलू शकते.</p>"
   },
   "info": {
+    "custom_quote_show_price": "Uses the product's price. Change the price in the product admin.",
+    "custom_quote_comma_list": "Comma-separated. Leave empty to hide this field.",
     "size_guide_product_types": "Comma-separated, for example: T-Shirt, Hoodie. Leave this and the tag empty to show on every product.",
     "size_guide_product_tag": "Also show on products with this tag, for example: size-oversized",
     "size_guide_columns": "Comma-separated column headings",
@@ -255,6 +260,7 @@
     "show_physical_stores_help": "जरी तेथे पिकअपची सुविधा नसली, तरीही प्रत्यक्ष स्टोअरफ्रंट म्हणून चिन्हांकित केलेली आणि उत्पादन स्टॉकमध्ये असलेली ठिकाणे देखील सूचीबद्ध करा."
   },
   "names": {
+    "custom_quote_form": "Custom quote form",
     "size_guide": "Size guide",
     "whatsapp": "WhatsApp",
     "whatsapp_link": "WhatsApp link",
@@ -702,6 +708,18 @@
     "below_media": "मीडियाच्या खाली"
   },
   "settings": {
+    "custom_quote_show_price": "Show starting price",
+    "custom_quote_price_prefix": "Price prefix",
+    "custom_quote_price_note": "Price note",
+    "custom_quote_design_types": "Design types",
+    "custom_quote_garments": "Garments",
+    "custom_quote_sizes": "Sizes",
+    "custom_quote_colours": "Colours",
+    "custom_quote_notes_placeholder": "Details placeholder",
+    "custom_quote_message_intro": "Message opening line",
+    "custom_quote_message_closing": "Message closing line",
+    "custom_quote_button_label": "Button label",
+    "custom_quote_help_text": "Help text",
     "size_guide_link_label": "Link text",
     "size_guide_product_types": "Product types",
     "size_guide_product_tag": "Product tag",

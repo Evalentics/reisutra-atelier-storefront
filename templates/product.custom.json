@@ -1,0 +1,1032 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "product-information",
+      "blocks": {
+        "product_custom_property_TFC3wF": {
+          "type": "product-custom-property",
+          "name": "t:names.product_custom_property",
+          "disabled": true,
+          "settings": {
+            "property_heading": "Customize your product",
+            "property_description": "",
+            "property_key": "Special instructions",
+            "input_type": "text",
+            "max_length": 100,
+            "checkbox_label": "Include gift wrapping",
+            "required": false,
+            "placeholder": "Enter your special instructions",
+            "placeholder_textarea": "Enter your special instructions",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "media-gallery": {
+          "type": "_product-media-gallery",
+          "static": true,
+          "settings": {
+            "media_presentation": "grid",
+            "media_columns": "one",
+            "image_gap": 0,
+            "large_first_image": false,
+            "icons_style": "arrow",
+            "slideshow_controls_style": "counter",
+            "slideshow_mobile_controls_style": "counter",
+            "thumbnail_position": "left",
+            "thumbnail_width": 57,
+            "thumbnail_radius": 0,
+            "aspect_ratio": "1/1.25",
+            "constrain_to_viewport": false,
+            "media_fit": "cover",
+            "media_radius": 0,
+            "extend_media": true,
+            "zoom": true,
+            "video_loop": false,
+            "hide_variants": true,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "product-details": {
+          "type": "_product-details",
+          "static": true,
+          "settings": {
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "details_position": "flex-start",
+            "gap": 12,
+            "sticky_details_desktop": true,
+            "background_media": "none",
+            "background_color": "",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_9WaLn7": {
+              "type": "text",
+              "name": "t:names.title",
+              "settings": {
+                "text": "<h1>{{ closest.product.title }}</h1>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h3",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 50,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "custom_quote_form": {
+              "type": "custom-quote-form",
+              "settings": {
+                "padding-block-start": 8,
+                "padding-block-end": 24
+              },
+              "blocks": {}
+            },
+            "trust_strip": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "gap": 10,
+                "padding-block-start": 4,
+                "padding-block-end": 16
+              },
+              "blocks": {
+                "trust_mockup": {
+                  "type": "group",
+                  "settings": {
+                    "width": "fill",
+                    "width_mobile": "fill",
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "gap": 10
+                  },
+                  "blocks": {
+                    "icon": {
+                      "type": "icon",
+                      "settings": {
+                        "icon": "chat_bubble",
+                        "width": 20
+                      },
+                      "blocks": {}
+                    },
+                    "text": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Mockup shared on WhatsApp before we stitch</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "paragraph"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "icon",
+                    "text"
+                  ]
+                },
+                "trust_shipping": {
+                  "type": "group",
+                  "settings": {
+                    "width": "fill",
+                    "width_mobile": "fill",
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "gap": 10
+                  },
+                  "blocks": {
+                    "trust_shipping_icon": {
+                      "type": "icon",
+                      "settings": {
+                        "icon": "truck",
+                        "width": 20
+                      },
+                      "blocks": {}
+                    },
+                    "trust_shipping_text": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Free shipping on orders above â‚¹999</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "paragraph"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "trust_shipping_icon",
+                    "trust_shipping_text"
+                  ]
+                },
+                "trust_payment": {
+                  "type": "group",
+                  "settings": {
+                    "width": "fill",
+                    "width_mobile": "fill",
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "gap": 10
+                  },
+                  "blocks": {
+                    "trust_payment_icon": {
+                      "type": "icon",
+                      "settings": {
+                        "icon": "lock",
+                        "width": 20
+                      },
+                      "blocks": {}
+                    },
+                    "trust_payment_text": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Secure prepaid payment: UPI, cards, net banking, wallets</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "paragraph"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "trust_payment_icon",
+                    "trust_payment_text"
+                  ]
+                },
+                "trust_craft": {
+                  "type": "group",
+                  "settings": {
+                    "width": "fill",
+                    "width_mobile": "fill",
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "gap": 10
+                  },
+                  "blocks": {
+                    "trust_craft_icon": {
+                      "type": "icon",
+                      "settings": {
+                        "icon": "heart",
+                        "width": 20
+                      },
+                      "blocks": {}
+                    },
+                    "trust_craft_text": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Made just for you in the Reisutra atelier</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "paragraph"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "trust_craft_icon",
+                    "trust_craft_text"
+                  ]
+                }
+              },
+              "block_order": [
+                "trust_mockup",
+                "trust_shipping",
+                "trust_payment",
+                "trust_craft"
+              ],
+              "name": "Trust strip"
+            },
+            "accordion_NKWPiW": {
+              "type": "accordion",
+              "name": "t:names.accordion",
+              "settings": {
+                "icon": "caret",
+                "dividers": true,
+                "divider_color": "{{ settings.color_palette.color2 }}",
+                "type_preset": "h6",
+                "background_color": "",
+                "text_color": "",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "accordion_row_NdBezV": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Description",
+                    "open_by_default": false,
+                    "icon": "shirt",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_n7A9da": {
+                      "type": "text",
+                      "settings": {
+                        "text": "{{ closest.product.description }}",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "custom",
+                        "font": "var(--font-subheading--family)",
+                        "font_size": "1.125rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 12,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_n7A9da"
+                  ]
+                },
+                "accordion_row_iJM37V": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Care",
+                    "open_by_default": false,
+                    "icon": "washing",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_VdG98J": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<ul><li>Turn inside out and wash cold on a gentle cycle, or hand wash.</li><li>Use a mild detergent. No bleach.</li><li>Dry in the shade. Donâ€™t tumble dry.</li><li>Iron on the reverse side. Never iron directly on the embroidery.</li><li>Donâ€™t wring or scrub the embroidered area.</li></ul>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "custom",
+                        "font": "var(--font-subheading--family)",
+                        "font_size": "1.125rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 12,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_VdG98J"
+                  ]
+                }
+              },
+              "block_order": [
+                "accordion_row_NdBezV",
+                "accordion_row_iJM37V"
+              ]
+            }
+          },
+          "block_order": [
+            "text_9WaLn7",
+            "custom_quote_form",
+            "trust_strip",
+            "accordion_NKWPiW"
+          ]
+        }
+      },
+      "block_order": [
+        "product_custom_property_TFC3wF"
+      ],
+      "settings": {
+        "content_width": "content-full-width",
+        "desktop_media_position": "left",
+        "equal_columns": true,
+        "limit_details_width": true,
+        "gap": 0,
+        "enable_sticky_add_to_cart": false,
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "how_it_works": {
+      "type": "section",
+      "blocks": {
+        "heading": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>How it works</h2>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "h3"
+          },
+          "blocks": {}
+        },
+        "steps": {
+          "type": "group",
+          "settings": {
+            "width": "fill",
+            "width_mobile": "fill",
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "space-between",
+            "vertical_alignment": "flex-start",
+            "gap": 32
+          },
+          "blocks": {
+            "step_1": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "horizontal_alignment_flex_direction_column": "center",
+                "gap": 8,
+                "padding-inline-start": 8,
+                "padding-inline-end": 8
+              },
+              "blocks": {
+                "number": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>01</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h3",
+                    "font": "var(--font-heading--family)"
+                  },
+                  "blocks": {}
+                },
+                "title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>Choose and send</h3>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h5"
+                  },
+                  "blocks": {}
+                },
+                "body": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Pick your design type and garment above, then send us your photo on WhatsApp.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "paragraph"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "number",
+                "title",
+                "body"
+              ]
+            },
+            "step_2": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "horizontal_alignment_flex_direction_column": "center",
+                "gap": 8,
+                "padding-inline-start": 8,
+                "padding-inline-end": 8
+              },
+              "blocks": {
+                "step_2_number": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>02</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h3",
+                    "font": "var(--font-heading--family)"
+                  },
+                  "blocks": {}
+                },
+                "step_2_title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>Approve your mockup</h3>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h5"
+                  },
+                  "blocks": {}
+                },
+                "step_2_body": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>We send you a mockup and the final price on WhatsApp. Nothing is stitched until you approve.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "paragraph"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "step_2_number",
+                "step_2_title",
+                "step_2_body"
+              ]
+            },
+            "step_3": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "horizontal_alignment_flex_direction_column": "center",
+                "gap": 8,
+                "padding-inline-start": 8,
+                "padding-inline-end": 8
+              },
+              "blocks": {
+                "step_3_number": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>03</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h3",
+                    "font": "var(--font-heading--family)"
+                  },
+                  "blocks": {}
+                },
+                "step_3_title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>We stitch and ship</h3>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h5"
+                  },
+                  "blocks": {}
+                },
+                "step_3_body": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Your piece is embroidered in our atelier and shipped to your door. Free shipping above â‚¹999.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "paragraph"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "step_3_number",
+                "step_3_title",
+                "step_3_body"
+              ]
+            }
+          },
+          "block_order": [
+            "step_1",
+            "step_2",
+            "step_3"
+          ]
+        }
+      },
+      "block_order": [
+        "heading",
+        "steps"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "section_width": "page-width",
+        "background_color": "{{ settings.color_palette.color2 }}",
+        "padding-block-start": 64,
+        "padding-block-end": 64
+      }
+    },
+    "showcase": {
+      "type": "section",
+      "blocks": {
+        "heading": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Stitched for our customers</h2>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "h3"
+          },
+          "blocks": {}
+        },
+        "subheading": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Every piece starts with a photo and a story. Here are a few weâ€™ve made.</p>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "paragraph"
+          },
+          "blocks": {}
+        },
+        "cards": {
+          "type": "group",
+          "settings": {
+            "width": "fill",
+            "width_mobile": "fill",
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "space-between",
+            "vertical_alignment": "flex-start",
+            "gap": 16
+          },
+          "blocks": {
+            "card_pet": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "gap": 12
+              },
+              "blocks": {
+                "image": {
+                  "type": "image",
+                  "settings": {
+                    "image_ratio": "portrait",
+                    "width": "fill",
+                    "width_mobile": "fill",
+                    "height": "fit"
+                  },
+                  "blocks": {}
+                },
+                "caption": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Pet portrait</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h6"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image",
+                "caption"
+              ]
+            },
+            "card_name": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "gap": 12
+              },
+              "blocks": {
+                "card_name_image": {
+                  "type": "image",
+                  "settings": {
+                    "image_ratio": "portrait",
+                    "width": "fill",
+                    "width_mobile": "fill",
+                    "height": "fit"
+                  },
+                  "blocks": {}
+                },
+                "card_name_caption": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Name embroidery</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h6"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "card_name_image",
+                "card_name_caption"
+              ]
+            },
+            "card_kids": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "gap": 12
+              },
+              "blocks": {
+                "card_kids_image": {
+                  "type": "image",
+                  "settings": {
+                    "image_ratio": "portrait",
+                    "width": "fill",
+                    "width_mobile": "fill",
+                    "height": "fit"
+                  },
+                  "blocks": {}
+                },
+                "card_kids_caption": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Kids keepsake</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h6"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "card_kids_image",
+                "card_kids_caption"
+              ]
+            }
+          },
+          "block_order": [
+            "card_pet",
+            "card_name",
+            "card_kids"
+          ]
+        }
+      },
+      "block_order": [
+        "heading",
+        "subheading",
+        "cards"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "section_width": "page-width",
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 64,
+        "padding-block-end": 64
+      }
+    },
+    "faq": {
+      "type": "section",
+      "blocks": {
+        "heading": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Questions</h2>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "h3"
+          },
+          "blocks": {}
+        },
+        "faq_wrapper": {
+          "type": "group",
+          "settings": {
+            "width": "custom",
+            "width_mobile": "fill",
+            "custom_width": 70
+          },
+          "blocks": {
+            "accordion": {
+              "type": "accordion",
+              "name": "t:names.accordion",
+              "settings": {
+                "icon": "caret",
+                "dividers": true,
+                "divider_color": "{{ settings.color_palette.color2 }}",
+                "type_preset": "h6",
+                "background_color": "",
+                "text_color": "",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "faq_photo": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "What kind of photo works best?",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_VdG98J": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>A clear, well-lit photo with the face in focus. Front-facing photos work best for portraits. You can send more than one.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "custom",
+                        "font": "var(--font-subheading--family)",
+                        "font_size": "1.125rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 12,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_VdG98J"
+                  ]
+                },
+                "faq_mockup": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Can I see the design before itâ€™s stitched?",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "faq_mockup_text_VdG98J": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Yes. We send you a mockup on WhatsApp and only start stitching after you approve it.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "custom",
+                        "font": "var(--font-subheading--family)",
+                        "font_size": "1.125rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 12,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "faq_mockup_text_VdG98J"
+                  ]
+                },
+                "faq_price": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "How much does it cost?",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "faq_price_text_VdG98J": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Simple designs start from the price shown above. Detailed portraits, couples, and larger designs cost more. We confirm the final price on WhatsApp before you pay.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "custom",
+                        "font": "var(--font-subheading--family)",
+                        "font_size": "1.125rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 12,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "faq_price_text_VdG98J"
+                  ]
+                },
+                "faq_garments": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Which garments can you embroider?",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "faq_garments_text_VdG98J": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Oversized and regular T-shirts, hoodies, and kids T-shirts. Ask us on WhatsApp if you have something else in mind.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "custom",
+                        "font": "var(--font-subheading--family)",
+                        "font_size": "1.125rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 12,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "faq_garments_text_VdG98J"
+                  ]
+                }
+              },
+              "block_order": [
+                "faq_photo",
+                "faq_mockup",
+                "faq_price",
+                "faq_garments"
+              ]
+            }
+          },
+          "block_order": [
+            "accordion"
+          ]
+        }
+      },
+      "block_order": [
+        "heading",
+        "faq_wrapper"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "section_width": "page-width",
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 32,
+        "padding-block-end": 64
+      }
+    }
+  },
+  "order": [
+    "main",
+    "how_it_works",
+    "showcase",
+    "faq"
+  ]
+}

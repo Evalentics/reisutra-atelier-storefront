@@ -546,7 +546,7 @@
                     "width_mobile": "fill"
                   },
                   "blocks": {
-                    "icon": {
+                    "trust_returns_icon": {
                       "type": "icon",
                       "settings": {
                         "icon": "return",
@@ -554,7 +554,7 @@
                       },
                       "blocks": {}
                     },
-                    "text": {
+                    "trust_returns_text": {
                       "type": "text",
                       "settings": {
                         "text": "<p>Easy 7-day returns</p>",
@@ -566,8 +566,8 @@
                     }
                   },
                   "block_order": [
-                    "icon",
-                    "text"
+                    "trust_returns_icon",
+                    "trust_returns_text"
                   ]
                 },
                 "trust_payment": {
@@ -582,7 +582,7 @@
                     "width_mobile": "fill"
                   },
                   "blocks": {
-                    "icon": {
+                    "trust_payment_icon": {
                       "type": "icon",
                       "settings": {
                         "icon": "lock",
@@ -590,7 +590,7 @@
                       },
                       "blocks": {}
                     },
-                    "text": {
+                    "trust_payment_text": {
                       "type": "text",
                       "settings": {
                         "text": "<p>Secure prepaid checkout: UPI, cards, net banking, wallets</p>",
@@ -602,8 +602,8 @@
                     }
                   },
                   "block_order": [
-                    "icon",
-                    "text"
+                    "trust_payment_icon",
+                    "trust_payment_text"
                   ]
                 },
                 "trust_craft": {
@@ -618,7 +618,7 @@
                     "width_mobile": "fill"
                   },
                   "blocks": {
-                    "icon": {
+                    "trust_craft_icon": {
                       "type": "icon",
                       "settings": {
                         "icon": "heart",
@@ -626,7 +626,7 @@
                       },
                       "blocks": {}
                     },
-                    "text": {
+                    "trust_craft_text": {
                       "type": "text",
                       "settings": {
                         "text": "<p>Embroidered with care in the Reisutra atelier</p>",
@@ -638,8 +638,8 @@
                     }
                   },
                   "block_order": [
-                    "icon",
-                    "text"
+                    "trust_craft_icon",
+                    "trust_craft_text"
                   ]
                 }
               },
