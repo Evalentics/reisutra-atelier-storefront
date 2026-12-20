@@ -2,6 +2,15 @@
 
 Read this file first when resuming work in a new Kiro session.
 
+## Current state (last session)
+- Work branch: `phase-2` (contains Phase 1 + Phase 2). Pushed to GitHub. Not merged into `main`.
+- Live theme untouched. Nothing published.
+- Local preview server stopped. Start it again with the command under "Local preview".
+- To resume: `git checkout phase-2`, start the preview, then continue from "Waiting on the user".
+- Publishing plan once approved: merge `phase-1` and `phase-2` into `main`, then
+  `shopify theme push --unpublished` to a NEW theme for a final check, then publish from the admin.
+  Never push directly to the live theme ID.
+
 ## Goal
 Make the Shopify store look more professional by improving the theme code.
 
@@ -34,7 +43,7 @@ Then open http://127.0.0.1:9292.
 
 ## Phase plan
 1. Fix basics (DONE on branch `phase-1`, awaiting user review in preview).
-2. Custom orders: portrait template with photo upload, how-it-works, WhatsApp quote flow.
+2. Custom orders: quote form, how-it-works, showcase, FAQ (DONE on branch `phase-2`, awaiting review).
 3. Homepage: category tiles, craft story, reviews, Instagram, custom-order call to action.
 4. Pages: About, FAQ, Shipping & Returns, Custom Order.
 5. Catalog cleanup: duplicate Icarus product, odd prices, collection naming, Size options.
