@@ -2117,5 +2117,28 @@
         "default": "equal-width-buttons"
       }
     ]
+  },
+  {
+    "name": "t:names.whatsapp",
+    "settings": [
+      {
+        "type": "text",
+        "id": "whatsapp_number",
+        "label": "t:settings.whatsapp_number",
+        "info": "t:info.whatsapp_number"
+      },
+      {
+        "type": "text",
+        "id": "whatsapp_message",
+        "label": "t:settings.whatsapp_message",
+        "default": "Hi Reisutra, I have a question"
+      },
+      {
+        "type": "checkbox",
+        "id": "whatsapp_show_floating",
+        "label": "t:settings.whatsapp_show_floating",
+        "default": true
+      }
+    ]
   }
 ]

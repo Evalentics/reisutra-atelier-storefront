@@ -29,6 +29,7 @@
     "slider_label": "Liukusäädin"
   },
   "accessibility": {
+    "whatsapp_chat": "Chat with us on WhatsApp (opens in a new tab)",
     "play_model": "Toista 3D-malli",
     "play_video": "Toista video",
     "unit_price": "Yksikköhinta",
@@ -139,6 +140,8 @@
     "back_to_main_menu": "Takaisin päävalikkoon"
   },
   "content": {
+    "size_guide_editor_note": "This size guide is hidden on this product because its product type and tag don't match the block settings.",
+    "whatsapp_link_editor_note": "Add a WhatsApp number in Theme settings > WhatsApp to show this link.",
     "reviews": "arvostelua",
     "language": "Kieli",
     "localization_region_and_language": "Alue ja kieli",

@@ -9,6 +9,9 @@
  */
 {
   "names": {
+    "size_guide": "Size guide",
+    "whatsapp": "WhatsApp",
+    "whatsapp_link": "WhatsApp link",
     "404": "404",
     "custom_section": "Section personnalisée",
     "icon": "Icône",
@@ -171,6 +174,18 @@
     "disclosures": "Divulgations"
   },
   "settings": {
+    "size_guide_product_types": "Product types",
+    "size_guide_product_tag": "Product tag",
+    "size_guide_columns": "Columns",
+    "size_guide_rows": "Rows",
+    "whatsapp_number": "WhatsApp number",
+    "whatsapp_link_message": "Chat message",
+    "size_guide_link_label": "Link text",
+    "size_guide_chart_title": "Chart title",
+    "size_guide_unit_note": "Measurement note",
+    "size_guide_fit_note": "Fit tip",
+    "whatsapp_message": "Default chat message",
+    "whatsapp_show_floating": "Show floating chat button",
     "autoplay": "Lecture automatique",
     "background": "Arrière-plan",
     "border_radius": "Rayon de la bordure",
@@ -870,6 +885,9 @@
     "input_field": "Champ de saisie"
   },
   "content": {
+    "size_guide_link": "Link",
+    "size_guide_products": "Products",
+    "size_guide_chart": "Chart",
     "background_video": "Vidéo de fond",
     "describe_the_video_for": "Décrivez la vidéo pour les clients utilisant des lecteurs d’écran. [En savoir plus](https://help.shopify.com/manual/online-store/themes/theme-structure/theme-features#video-block)",
     "width_is_automatically_optimized": "La largeur est automatiquement optimisée pour les appareils mobiles.",
@@ -1093,6 +1111,12 @@
     "disclosures": "Divulgations"
   },
   "info": {
+    "size_guide_product_types": "Comma-separated, for example: T-Shirt, Hoodie. Leave this and the tag empty to show on every product.",
+    "size_guide_product_tag": "Also show on products with this tag, for example: size-oversized",
+    "size_guide_columns": "Comma-separated column headings",
+    "size_guide_rows": "One size per line, values separated by commas, for example: M, 42, 28",
+    "whatsapp_number": "Include the country code, for example: +91 74984 99969",
+    "whatsapp_link_message": "The product name and link are added to the end on product pages",
     "carousel_layout_on_mobile": "Le carrousel est toujours utilisé sur mobile",
     "video_alt_text": "Décrivez la vidéo pour les utilisateurs de technologies d’assistance",
     "video_autoplay": "Les vidéos seront mises en sourdine par défaut",

@@ -1,0 +1,127 @@
+{% doc %}
+  WhatsApp link
+  Renders a "chat with us" link that opens WhatsApp with a pre-filled message. On
+  product pages the message includes the product name and URL. Uses the shop number
+  from theme settings (WhatsApp) and renders nothing when no number is set.
+
+  @example
+  Add a "WhatsApp link" block under the buy buttons on the product template.
+{% enddoc %}
+
+{% liquid
+  assign block_settings = block.settings
+  assign product = closest.product
+
+  assign link_message = block_settings.message | default: settings.whatsapp_message
+  if product != blank
+    assign product_link = shop.url | append: product.url
+    assign link_message = link_message | append: ' ' | append: product.title | append: ' ' | append: product_link
+  endif
+%}
+
+{%- capture whatsapp_url -%}{%- render 'whatsapp-url', message: link_message -%}{%- endcapture -%}
+{%- assign whatsapp_url = whatsapp_url | strip -%}
+
+{% if whatsapp_url != blank %}
+  <div
+    class="whatsapp-link spacing-style"
+    style="{% render 'spacing-style', settings: block_settings %}"
+    {{ block.shopify_attributes }}
+  >
+    <a
+      href="{{ whatsapp_url }}"
+      class="whatsapp-link__anchor"
+      target="_blank"
+      rel="noopener"
+    >
+      <svg
+        class="whatsapp-link__icon"
+        aria-hidden="true"
+        focusable="false"
+        xmlns="http://www.w3.org/2000/svg"
+        width="20"
+        height="20"
+        viewBox="0 0 20 20"
+      >
+        {%- render 'icon', icon: 'whatsapp' -%}
+      </svg>
+      <span>{{ block_settings.label | escape }}</span>
+    </a>
+  </div>
+{% elsif request.design_mode %}
+  <p
+    class="whatsapp-link"
+    {{ block.shopify_attributes }}
+  >
+    {{ 'content.whatsapp_link_editor_note' | t }}
+  </p>
+{% endif %}
+
+{% stylesheet %}
+  .whatsapp-link__anchor {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--gap-xs);
+    min-height: 44px;
+    color: var(--color-foreground);
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+
+  .whatsapp-link__icon {
+    flex-shrink: 0;
+    fill: currentColor;
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "t:names.whatsapp_link",
+  "tag": null,
+  "settings": [
+    {
+      "type": "text",
+      "id": "label",
+      "label": "t:settings.text",
+      "default": "Questions about size or a custom design? Chat with us"
+    },
+    {
+      "type": "text",
+      "id": "message",
+      "label": "t:settings.whatsapp_link_message",
+      "info": "t:info.whatsapp_link_message",
+      "default": "Hi Reisutra, I have a question about"
+    },
+    {
+      "type": "header",
+      "content": "t:content.padding"
+    },
+    {
+      "type": "range",
+      "id": "padding-block-start",
+      "label": "t:settings.top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding-block-end",
+      "label": "t:settings.bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:names.whatsapp_link",
+      "category": "t:categories.links"
+    }
+  ]
+}
+{% endschema %}

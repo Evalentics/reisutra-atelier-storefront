@@ -30,6 +30,9 @@
     "text": "టెక్స్ట్"
   },
   "content": {
+    "size_guide_link": "Link",
+    "size_guide_products": "Products",
+    "size_guide_chart": "Chart",
     "visible_if_collection_has_more_products": "చూపిన వాటి కంటే కలెక్షన్‌లో మరిన్ని ఉత్పత్తులు ఉంటే కనిపిస్తుంది",
     "advanced": "అధునాతనం",
     "appearance": "స్వరూపం",
@@ -215,6 +218,12 @@
     "work_quickly_to_ship": "<p>వీలైనంత త్వరగా మీ ఆర్డర్‌ను షిప్ చేయడానికి మేము వేగంగా పని చేస్తాము. మీ ఆర్డర్ షిప్ చేయబడిన తర్వాత, మీరు తదుపరి సమాచారంతో కూడిన ఇమెయిల్‌ను అందుకుంటారు. మీ లొకేషన్‌ను బట్టి డెలివరీ సమయాలు మారుతూ ఉంటాయి.</p>"
   },
   "info": {
+    "size_guide_product_types": "Comma-separated, for example: T-Shirt, Hoodie. Leave this and the tag empty to show on every product.",
+    "size_guide_product_tag": "Also show on products with this tag, for example: size-oversized",
+    "size_guide_columns": "Comma-separated column headings",
+    "size_guide_rows": "One size per line, values separated by commas, for example: M, 42, 28",
+    "whatsapp_number": "Include the country code, for example: +91 74984 99969",
+    "whatsapp_link_message": "The product name and link are added to the end on product pages",
     "actions_display_style": "మొబైల్‌లో ఎల్లప్పుడూ ఐకాన్‌లు ఉపయోగించబడతాయి",
     "applies_on_image_only": "చిత్రాలకు మాత్రమే వర్తిస్తుంది",
     "aspect_ratio_adjusted": "కొన్ని లేఅవుట్‌లలో అడ్జస్ట్ చేయబడింది",
@@ -246,6 +255,9 @@
     "show_physical_stores_help": "పికప్‌ను అందించనప్పటికీ, ఉత్పత్తి స్టాక్‌లో ఉన్న భౌతిక స్టోర్‌ఫ్రంట్‌గా మార్క్ చేయబడిన లొకేషన్‌లను కూడా జాబితా చేయండి."
   },
   "names": {
+    "size_guide": "Size guide",
+    "whatsapp": "WhatsApp",
+    "whatsapp_link": "WhatsApp link",
     "column": "నిలువు వరుస",
     "product_title": "ఉత్పత్తి శీర్షిక",
     "custom_liquid": "కస్టమ్ Liquid",
@@ -690,6 +702,18 @@
     "below_media": "మీడియా దిగువన"
   },
   "settings": {
+    "size_guide_link_label": "Link text",
+    "size_guide_product_types": "Product types",
+    "size_guide_product_tag": "Product tag",
+    "size_guide_chart_title": "Chart title",
+    "size_guide_unit_note": "Measurement note",
+    "size_guide_columns": "Columns",
+    "size_guide_rows": "Rows",
+    "size_guide_fit_note": "Fit tip",
+    "whatsapp_number": "WhatsApp number",
+    "whatsapp_message": "Default chat message",
+    "whatsapp_show_floating": "Show floating chat button",
+    "whatsapp_link_message": "Chat message",
     "accordion": "అకార్డియన్",
     "account": "ఖాతా",
     "actions_display_style": "మెనూ స్టైల్",

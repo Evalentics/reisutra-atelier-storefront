@@ -1,0 +1,369 @@
+{% doc %}
+  Size guide
+  Renders a "Size guide" link that opens a modal with a text size chart. The block
+  shows only on products whose product type or tags match its settings, so several
+  size guide blocks (adult, kids, hoodie) can sit in the same product template and
+  each product shows the chart that applies to it.
+
+  Chart rows are entered as plain text: one row per line, cells separated by commas.
+
+  @example
+  Add a "Size guide" block inside product details, set "Product types" to
+  "T-Shirt", and enter rows such as "S, 42, 27".
+{% enddoc %}
+
+{% liquid
+  assign block_settings = block.settings
+  assign product = closest.product
+
+  # Decide whether this chart applies to the current product.
+  assign show_guide = false
+  assign match_types = block_settings.product_types | strip
+  assign match_tag = block_settings.product_tag | strip | downcase
+
+  if match_types == blank and match_tag == blank
+    assign show_guide = true
+  endif
+
+  if product != blank
+    assign product_type = product.type | strip | downcase
+    if match_types != blank and product_type != blank
+      assign type_list = match_types | split: ','
+      for type_entry in type_list
+        assign type_entry_clean = type_entry | strip | downcase
+        if type_entry_clean == product_type
+          assign show_guide = true
+          break
+        endif
+      endfor
+    endif
+
+    if match_tag != blank
+      for tag in product.tags
+        assign tag_clean = tag | strip | downcase
+        if tag_clean == match_tag
+          assign show_guide = true
+          break
+        endif
+      endfor
+    endif
+  endif
+
+  # Parse the chart. Splitting on newlines keeps the textarea format simple for merchants.
+  assign header_cells = block_settings.columns | split: ','
+  assign row_lines = block_settings.rows | newline_to_br | split: '<br />'
+  assign dialog_heading_id = 'SizeGuideHeading-' | append: block.id
+%}
+
+{% if show_guide or request.design_mode %}
+  <script
+    src="{{ 'dialog.js' | asset_url }}"
+    type="module"
+  ></script>
+
+  {% render 'dialog-styles' %}
+
+  <dialog-component
+    class="size-guide spacing-style"
+    style="{% render 'spacing-style', settings: block_settings %}"
+    {{ block.shopify_attributes }}
+  >
+    <button
+      type="button"
+      on:click="/showDialog"
+      class="button button-unstyled size-guide__button"
+      aria-haspopup="dialog"
+    >
+      <svg
+        class="size-guide__icon"
+        aria-hidden="true"
+        focusable="false"
+        xmlns="http://www.w3.org/2000/svg"
+        width="20"
+        height="20"
+        viewBox="0 0 20 20"
+      >
+        {%- render 'icon', icon: 'ruler' -%}
+      </svg>
+      <span>{{ block_settings.link_label | escape }}</span>
+    </button>
+
+    {% unless show_guide %}
+      <p class="size-guide__editor-note">{{ 'content.size_guide_editor_note' | t }}</p>
+    {% endunless %}
+
+    <dialog
+      ref="dialog"
+      class="size-guide__dialog dialog-modal color-custom-popover"
+      scroll-lock
+      aria-labelledby="{{ dialog_heading_id }}"
+    >
+      <h2
+        id="{{ dialog_heading_id }}"
+        class="size-guide__title h4"
+      >
+        {{ block_settings.chart_title | escape }}
+      </h2>
+
+      {% if block_settings.unit_note != blank %}
+        <p class="size-guide__note">{{ block_settings.unit_note | escape }}</p>
+      {% endif %}
+
+      {% if block_settings.rows != blank %}
+        <div class="size-guide__table-wrapper">
+          <table class="size-guide__table">
+            <caption class="visually-hidden">{{ block_settings.chart_title | escape }}</caption>
+            {% if block_settings.columns != blank %}
+              <thead>
+                <tr>
+                  {% for cell in header_cells %}
+                    <th scope="col">{{ cell | strip | escape }}</th>
+                  {% endfor %}
+                </tr>
+              </thead>
+            {% endif %}
+            <tbody>
+              {% for line in row_lines %}
+                {% assign line_clean = line | strip %}
+                {% if line_clean != blank %}
+                  {% assign cells = line_clean | split: ',' %}
+                  <tr>
+                    {% for cell in cells %}
+                      {% if forloop.first %}
+                        <th scope="row">{{ cell | strip | escape }}</th>
+                      {% else %}
+                        <td>{{ cell | strip | escape }}</td>
+                      {% endif %}
+                    {% endfor %}
+                  </tr>
+                {% endif %}
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      {% endif %}
+
+      {% if block_settings.fit_note != blank %}
+        <div class="size-guide__fit rte">{{ block_settings.fit_note }}</div>
+      {% endif %}
+
+      <button
+        type="button"
+        ref="closeButton"
+        on:click="/closeDialog"
+        class="button button-unstyled close-button size-guide__close"
+        aria-label="{{ 'accessibility.close_dialog' | t }}"
+      >
+        {{- 'icon-close.svg' | inline_asset_content -}}
+      </button>
+    </dialog>
+  </dialog-component>
+{% endif %}
+
+{% stylesheet %}
+  .size-guide {
+    display: block;
+  }
+
+  .size-guide__button {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--gap-xs);
+    min-height: 44px;
+    color: var(--color-foreground);
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+    cursor: pointer;
+  }
+
+  .size-guide__icon {
+    flex-shrink: 0;
+  }
+
+  .size-guide__editor-note {
+    margin: 0;
+    font-size: var(--font-size--xs);
+    opacity: var(--opacity-70);
+  }
+
+  .size-guide__dialog {
+    box-shadow: var(--shadow-popover);
+    border: var(--style-border-popover);
+    border-radius: var(--style-border-radius-popover);
+    background-color: var(--color-background);
+    padding: var(--padding-4xl) var(--padding-xl) var(--padding-xl);
+    width: min(100% - 2 * var(--padding-md), 560px);
+    max-height: var(--modal-max-height);
+
+    @media screen and (min-width: 750px) {
+      padding: var(--padding-4xl);
+    }
+  }
+
+  .size-guide__dialog[open] {
+    animation: modalSlideInTop var(--animation-speed) var(--animation-easing) forwards;
+  }
+
+  .size-guide__dialog.dialog-closing {
+    animation: modalSlideOutTop var(--animation-speed) var(--animation-easing) forwards;
+  }
+
+  .size-guide__title {
+    margin-block: 0 var(--margin-sm);
+  }
+
+  .size-guide__note {
+    margin-block: 0 var(--margin-md);
+    opacity: var(--opacity-70);
+  }
+
+  .size-guide__table-wrapper {
+    min-width: 0;
+    overflow-x: auto;
+  }
+
+  .size-guide__table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .size-guide__table th,
+  .size-guide__table td {
+    padding: var(--padding-sm) var(--padding-xs);
+    border-block-end: 1px solid rgb(var(--color-foreground-rgb) / var(--opacity-20));
+  }
+
+  .size-guide__table thead th {
+    font-weight: var(--font-weight-bold, 600);
+    border-block-end-color: var(--color-foreground);
+  }
+
+  .size-guide__table tbody th {
+    font-weight: var(--font-weight-bold, 600);
+  }
+
+  .size-guide__fit {
+    margin-block-start: var(--margin-md);
+  }
+
+  .size-guide__close {
+    top: var(--margin-2xs);
+    inset-inline-end: var(--margin-2xs);
+    opacity: 0.8;
+    animation: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .size-guide__dialog[open],
+    .size-guide__dialog.dialog-closing {
+      animation: none;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "t:names.size_guide",
+  "tag": null,
+  "settings": [
+    {
+      "type": "header",
+      "content": "t:content.size_guide_link"
+    },
+    {
+      "type": "text",
+      "id": "link_label",
+      "label": "t:settings.size_guide_link_label",
+      "default": "Size guide"
+    },
+    {
+      "type": "header",
+      "content": "t:content.size_guide_products"
+    },
+    {
+      "type": "text",
+      "id": "product_types",
+      "label": "t:settings.size_guide_product_types",
+      "info": "t:info.size_guide_product_types"
+    },
+    {
+      "type": "text",
+      "id": "product_tag",
+      "label": "t:settings.size_guide_product_tag",
+      "info": "t:info.size_guide_product_tag"
+    },
+    {
+      "type": "header",
+      "content": "t:content.size_guide_chart"
+    },
+    {
+      "type": "text",
+      "id": "chart_title",
+      "label": "t:settings.size_guide_chart_title",
+      "default": "Size chart"
+    },
+    {
+      "type": "text",
+      "id": "unit_note",
+      "label": "t:settings.size_guide_unit_note",
+      "default": "All measurements are in inches."
+    },
+    {
+      "type": "text",
+      "id": "columns",
+      "label": "t:settings.size_guide_columns",
+      "info": "t:info.size_guide_columns",
+      "default": "Size, Chest, Length"
+    },
+    {
+      "type": "textarea",
+      "id": "rows",
+      "label": "t:settings.size_guide_rows",
+      "info": "t:info.size_guide_rows"
+    },
+    {
+      "type": "richtext",
+      "id": "fit_note",
+      "label": "t:settings.size_guide_fit_note"
+    },
+    {
+      "type": "header",
+      "content": "t:content.padding"
+    },
+    {
+      "type": "range",
+      "id": "padding-block-start",
+      "label": "t:settings.top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding-block-end",
+      "label": "t:settings.bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:names.size_guide",
+      "category": "t:categories.product",
+      "settings": {
+        "link_label": "Size guide",
+        "chart_title": "Size chart",
+        "columns": "Size, Chest, Length",
+        "rows": "S, 40, 27\nM, 42, 28\nL, 44, 29\nXL, 46, 30"
+      }
+    }
+  ]
+}
+{% endschema %}

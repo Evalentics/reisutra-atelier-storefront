@@ -30,6 +30,9 @@
     "text": "ტექსტი"
   },
   "content": {
+    "size_guide_link": "Link",
+    "size_guide_products": "Products",
+    "size_guide_chart": "Chart",
     "visible_if_collection_has_more_products": "ხილვადია, თუ კოლექციას ნაჩვენებზე მეტი პროდუქტი აქვს",
     "advanced": "გაფართოებული",
     "appearance": "იერსახე",
@@ -215,6 +218,12 @@
     "work_quickly_to_ship": "<p>ჩვენ სწრაფად ვიმუშავებთ, რათა შენი შეკვეთა რაც შეიძლება მალე გამოიგზავნოს. შეკვეთის გაგზავნის შემდეგ მიიღებ ელფოსტას დამატებითი ინფორმაციით. მიწოდების დრო შენს ლოკაციაზეა დამოკიდებული.</p>"
   },
   "info": {
+    "size_guide_product_types": "Comma-separated, for example: T-Shirt, Hoodie. Leave this and the tag empty to show on every product.",
+    "size_guide_product_tag": "Also show on products with this tag, for example: size-oversized",
+    "size_guide_columns": "Comma-separated column headings",
+    "size_guide_rows": "One size per line, values separated by commas, for example: M, 42, 28",
+    "whatsapp_number": "Include the country code, for example: +91 74984 99969",
+    "whatsapp_link_message": "The product name and link are added to the end on product pages",
     "actions_display_style": "ხატულები ყოველთვის გამოიყენება მობილურზე",
     "applies_on_image_only": "ვრცელდება მხოლოდ სურათებზე",
     "aspect_ratio_adjusted": "მორგებულია ზოგიერთ განლაგებაში",
@@ -246,6 +255,9 @@
     "show_physical_stores_help": "ასევე ჩამოთვალე ლოკაციები, რომლებიც მონიშნულია, როგორც ფიზიკური ვიტრინა და პროდუქტი მარაგში აქვთ, მაშინაც კი, თუ გატანას არ სთავაზობენ."
   },
   "names": {
+    "size_guide": "Size guide",
+    "whatsapp": "WhatsApp",
+    "whatsapp_link": "WhatsApp link",
     "column": "სვეტი",
     "product_title": "პროდუქტის სათაური",
     "custom_liquid": "მორგებული Liquid",
@@ -690,6 +702,18 @@
     "below_media": "მედიის ქვემოთ"
   },
   "settings": {
+    "size_guide_link_label": "Link text",
+    "size_guide_product_types": "Product types",
+    "size_guide_product_tag": "Product tag",
+    "size_guide_chart_title": "Chart title",
+    "size_guide_unit_note": "Measurement note",
+    "size_guide_columns": "Columns",
+    "size_guide_rows": "Rows",
+    "size_guide_fit_note": "Fit tip",
+    "whatsapp_number": "WhatsApp number",
+    "whatsapp_message": "Default chat message",
+    "whatsapp_show_floating": "Show floating chat button",
+    "whatsapp_link_message": "Chat message",
     "accordion": "აკორდეონი",
     "account": "ანგარიში",
     "actions_display_style": "მენიუს სტილი",

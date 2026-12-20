@@ -335,9 +335,9 @@
           "name": "t:names.social_media_links",
           "settings": {
             "icon_color": "",
-            "facebook_url": "https://www.facebook.com",
+            "facebook_url": "",
             "instagram_url": "https://www.instagram.com/reisutra.official",
-            "youtube_url": "https://www.youtube.com/",
+            "youtube_url": "",
             "tiktok_url": "",
             "twitter_url": "",
             "threads_url": "",

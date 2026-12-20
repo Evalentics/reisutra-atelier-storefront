@@ -1,0 +1,92 @@
+{%- doc -%}
+  Floating WhatsApp chat button, fixed to the bottom corner of every page.
+  Rendered from `layout/theme.liquid`. Shows only when `settings.whatsapp_show_floating`
+  is on and `settings.whatsapp_number` is set. On product pages the message names the
+  product so the shop knows what the customer is asking about.
+
+  @param {object} [product] - The current product on product pages, used in the chat message.
+
+  @example
+  {% render 'whatsapp-float', product: product %}
+{%- enddoc -%}
+{%- liquid
+  assign float_message = settings.whatsapp_message
+  if product != blank
+    assign float_message = settings.whatsapp_message | append: ' (' | append: product.title | append: ')'
+  endif
+-%}
+{%- capture whatsapp_url -%}{%- render 'whatsapp-url', message: float_message -%}{%- endcapture -%}
+{%- assign whatsapp_url = whatsapp_url | strip -%}
+{%- if settings.whatsapp_show_floating and whatsapp_url != blank -%}
+  <a
+    href="{{ whatsapp_url }}"
+    class="whatsapp-float{% if product != blank %} whatsapp-float--product{% endif %}"
+    target="_blank"
+    rel="noopener"
+    aria-label="{{ 'accessibility.whatsapp_chat' | t }}"
+  >
+    <svg
+      aria-hidden="true"
+      focusable="false"
+      xmlns="http://www.w3.org/2000/svg"
+      width="28"
+      height="28"
+      viewBox="0 0 20 20"
+    >
+      {%- render 'icon', icon: 'whatsapp' -%}
+    </svg>
+  </a>
+{%- endif -%}
+
+{% stylesheet %}
+    .whatsapp-float {
+      position: fixed;
+      inset-block-end: calc(var(--margin-lg, 20px) + var(--safe-area-inset-bottom, 0px));
+      inset-inline-end: calc(var(--margin-lg, 20px) + var(--safe-area-inset-right, 0px));
+      z-index: var(--layer-heightened, 10);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background-color: #25d366;
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgb(0 0 0 / 0.2);
+      transition: transform var(--animation-speed, 0.2s) var(--animation-easing, ease);
+    }
+
+    .whatsapp-float svg {
+      fill: currentColor;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.06);
+    }
+
+    .whatsapp-float:focus-visible {
+      outline: 2px solid var(--color-foreground);
+      outline-offset: 3px;
+    }
+
+    /* Clear the sticky add-to-cart bar on mobile product pages */
+    @media screen and (max-width: 749px) {
+      .whatsapp-float--product {
+        inset-block-end: calc(96px + var(--safe-area-inset-bottom, 0px));
+      }
+    }
+
+    [dir='rtl'] .whatsapp-float {
+      inset-inline-end: calc(var(--margin-lg, 20px) + var(--safe-area-inset-left, 0px));
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .whatsapp-float {
+        transition: none;
+      }
+
+      .whatsapp-float:hover {
+        transform: none;
+      }
+    }
+{% endstylesheet %}

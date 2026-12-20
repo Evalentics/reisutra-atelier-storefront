@@ -93,9 +93,55 @@
         "collection_inverse_logo": false,
         "text_color_transparent_collection": ""
       }
+    },
+    "header_announcements": {
+      "type": "header-announcements",
+      "blocks": {
+        "announcement_shipping": {
+          "type": "_announcement",
+          "settings": {
+            "text": "Free shipping on orders above ₹999",
+            "link": "shopify://collections/all",
+            "font": "var(--font-body--family)",
+            "font_size": "0.75rem",
+            "weight": "500",
+            "letter_spacing": "loose",
+            "case": "uppercase",
+            "text_color": "#ffffff"
+          },
+          "blocks": {}
+        },
+        "announcement_custom": {
+          "type": "_announcement",
+          "settings": {
+            "text": "Custom portrait embroidery: message us on WhatsApp",
+            "link": "https://wa.me/917498499969",
+            "font": "var(--font-body--family)",
+            "font_size": "0.75rem",
+            "weight": "500",
+            "letter_spacing": "loose",
+            "case": "uppercase",
+            "text_color": "#ffffff"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "announcement_shipping",
+        "announcement_custom"
+      ],
+      "settings": {
+        "speed": 5,
+        "section_width": "full-width",
+        "background_color": "{{ settings.color_palette.color3 }}",
+        "divider_width": 0,
+        "padding-block-start": 10,
+        "padding-block-end": 10
+      }
     }
   },
   "order": [
+    "header_announcements",
     "header_section"
   ]
 }

@@ -29,6 +29,7 @@
     "slider_label": "Posuvník"
   },
   "accessibility": {
+    "whatsapp_chat": "Chat with us on WhatsApp (opens in a new tab)",
     "play_model": "Přehrát 3D model",
     "play_video": "Přehrát video",
     "unit_price": "Jednotková cena",
@@ -143,6 +144,8 @@
     "back_to_main_menu": "Zpět do hlavní nabídky"
   },
   "content": {
+    "size_guide_editor_note": "This size guide is hidden on this product because its product type and tag don't match the block settings.",
+    "whatsapp_link_editor_note": "Add a WhatsApp number in Theme settings > WhatsApp to show this link.",
     "reviews": "recen.",
     "language": "Jazyk",
     "localization_region_and_language": "Oblast a jazyk",

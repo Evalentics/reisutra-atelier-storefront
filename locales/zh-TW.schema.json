@@ -9,6 +9,9 @@
  */
 {
   "names": {
+    "size_guide": "Size guide",
+    "whatsapp": "WhatsApp",
+    "whatsapp_link": "WhatsApp link",
     "404": "404",
     "colors": "調色盤",
     "custom_section": "自訂區段",
@@ -171,6 +174,18 @@
     "disclosures": "資訊揭露"
   },
   "settings": {
+    "size_guide_product_types": "Product types",
+    "size_guide_product_tag": "Product tag",
+    "size_guide_columns": "Columns",
+    "size_guide_rows": "Rows",
+    "whatsapp_number": "WhatsApp number",
+    "whatsapp_link_message": "Chat message",
+    "size_guide_link_label": "Link text",
+    "size_guide_chart_title": "Chart title",
+    "size_guide_unit_note": "Measurement note",
+    "size_guide_fit_note": "Fit tip",
+    "whatsapp_message": "Default chat message",
+    "whatsapp_show_floating": "Show floating chat button",
     "alignment": "對齊",
     "autoplay": "自動播放",
     "background": "背景",
@@ -870,6 +885,9 @@
     "direction_top_start": "左上"
   },
   "content": {
+    "size_guide_link": "Link",
+    "size_guide_products": "Products",
+    "size_guide_chart": "Chart",
     "advanced": "進階",
     "background_image": "背景圖片",
     "background_video": "背景影片",
@@ -1093,6 +1111,12 @@
     "disclosures": "資訊揭露"
   },
   "info": {
+    "size_guide_product_types": "Comma-separated, for example: T-Shirt, Hoodie. Leave this and the tag empty to show on every product.",
+    "size_guide_product_tag": "Also show on products with this tag, for example: size-oversized",
+    "size_guide_columns": "Comma-separated column headings",
+    "size_guide_rows": "One size per line, values separated by commas, for example: M, 42, 28",
+    "whatsapp_number": "Include the country code, for example: +91 74984 99969",
+    "whatsapp_link_message": "The product name and link are added to the end on product pages",
     "carousel_layout_on_mobile": "在行動裝置上一律使用輪播",
     "video_alt_text": "為使用輔助技術的使用者描述影片",
     "video_autoplay": "影片預設為靜音播放",

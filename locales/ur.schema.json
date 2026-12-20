@@ -30,6 +30,9 @@
     "text": "ٹیکسٹ"
   },
   "content": {
+    "size_guide_link": "Link",
+    "size_guide_products": "Products",
+    "size_guide_chart": "Chart",
     "visible_if_collection_has_more_products": "اگر کلیکشن میں دکھائے گئے پروڈکٹ سے زیادہ پروڈکٹ ہوں تو ظاہر ہوتا ہے",
     "advanced": "ایڈوانسڈ",
     "appearance": "ظاہری شکل",
@@ -215,6 +218,12 @@
     "work_quickly_to_ship": "<p>ہم جلد از جلد آپ کا آرڈر شپ کرنے کے لیے تیزی سے کام کریں گے۔ آپ کا آرڈر شپ ہونے کے بعد، آپ کو مزید معلومات کے ساتھ ایک ای میل موصول ہوگی۔ آپ کے مقام کے لحاظ سے ترسیل کے اوقات مختلف ہو سکتے ہیں۔</p>"
   },
   "info": {
+    "size_guide_product_types": "Comma-separated, for example: T-Shirt, Hoodie. Leave this and the tag empty to show on every product.",
+    "size_guide_product_tag": "Also show on products with this tag, for example: size-oversized",
+    "size_guide_columns": "Comma-separated column headings",
+    "size_guide_rows": "One size per line, values separated by commas, for example: M, 42, 28",
+    "whatsapp_number": "Include the country code, for example: +91 74984 99969",
+    "whatsapp_link_message": "The product name and link are added to the end on product pages",
     "actions_display_style": "موبائل پر ہمیشہ آئیکن استعمال ہوتے ہیں",
     "applies_on_image_only": "صرف تصاویر پر لاگو ہوتا ہے",
     "aspect_ratio_adjusted": "کچھ لے آؤٹ میں ایڈجسٹ کیا گیا",
@@ -246,6 +255,9 @@
     "show_physical_stores_help": "ایسی لوکیشن کو بھی فہرست میں شامل کریں جو فزیکل اسٹور فرنٹ کے طور پر نشان زد ہیں اور جہاں پروڈکٹ اسٹاک میں موجود ہے، چاہے وہ پک اپ کی سہولت فراہم نہ کرتی ہوں۔"
   },
   "names": {
+    "size_guide": "Size guide",
+    "whatsapp": "WhatsApp",
+    "whatsapp_link": "WhatsApp link",
     "column": "کالم",
     "product_title": "پروڈکٹ کا ٹائٹل",
     "custom_liquid": "کسٹم Liquid",
@@ -690,6 +702,18 @@
     "below_media": "میڈیا کے نیچے"
   },
   "settings": {
+    "size_guide_link_label": "Link text",
+    "size_guide_product_types": "Product types",
+    "size_guide_product_tag": "Product tag",
+    "size_guide_chart_title": "Chart title",
+    "size_guide_unit_note": "Measurement note",
+    "size_guide_columns": "Columns",
+    "size_guide_rows": "Rows",
+    "size_guide_fit_note": "Fit tip",
+    "whatsapp_number": "WhatsApp number",
+    "whatsapp_message": "Default chat message",
+    "whatsapp_show_floating": "Show floating chat button",
+    "whatsapp_link_message": "Chat message",
     "accordion": "ایکارڈین",
     "account": "اکاؤنٹ",
     "actions_display_style": "مینو کا اسٹائل",

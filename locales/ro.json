@@ -29,6 +29,7 @@
     "slider_label": "Cursor"
   },
   "accessibility": {
+    "whatsapp_chat": "Chat with us on WhatsApp (opens in a new tab)",
     "play_model": "Redă modelul 3D",
     "play_video": "Redă videoclipul",
     "unit_price": "Preț unitar",
@@ -141,6 +142,8 @@
     "zoom_media": "Fă zoom pe elementul media {{ index }}"
   },
   "content": {
+    "size_guide_editor_note": "This size guide is hidden on this product because its product type and tag don't match the block settings.",
+    "whatsapp_link_editor_note": "Add a WhatsApp number in Theme settings > WhatsApp to show this link.",
     "reviews": "recenzii",
     "language": "Limba",
     "localization_region_and_language": "Regiunea și limba",

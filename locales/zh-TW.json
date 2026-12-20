@@ -29,6 +29,7 @@
     "slider_label": "投影播放器"
   },
   "accessibility": {
+    "whatsapp_chat": "Chat with us on WhatsApp (opens in a new tab)",
     "play_model": "播放 3D 模型",
     "play_video": "播放影片",
     "unit_price": "單價",
@@ -139,6 +140,8 @@
     "back_to_main_menu": "返回主選單"
   },
   "content": {
+    "size_guide_editor_note": "This size guide is hidden on this product because its product type and tag don't match the block settings.",
+    "whatsapp_link_editor_note": "Add a WhatsApp number in Theme settings > WhatsApp to show this link.",
     "reviews": "評論數",
     "no_results_found": "找不到結果",
     "language": "語言",

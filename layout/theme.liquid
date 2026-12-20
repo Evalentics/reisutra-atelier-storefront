@@ -155,6 +155,8 @@
 
     {% render 'search-modal' %}
 
+    {% render 'whatsapp-float', product: product %}
+
     {% if settings.quick_add or settings.mobile_quick_add %}
       {% render 'quick-add-modal' %}
       {% render 'quick-add-form' %}

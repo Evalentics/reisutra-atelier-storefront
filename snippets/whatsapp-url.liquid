@@ -1,0 +1,19 @@
+{%- doc -%}
+  Outputs a wa.me chat URL for the shop WhatsApp number in theme settings
+  (`settings.whatsapp_number`). Outputs nothing when no number is set, so callers
+  can capture the result and skip rendering when it is blank.
+
+  @param {string} [message] - Pre-filled chat message. Falls back to `settings.whatsapp_message`.
+
+  @example
+  {% capture whatsapp_url %}{% render 'whatsapp-url', message: 'Hi, I have a question' %}{% endcapture %}
+{%- enddoc -%}
+{%- liquid
+  # wa.me needs digits only, including the country code.
+  assign whatsapp_digits = settings.whatsapp_number | remove: '+' | remove: ' ' | remove: '-' | remove: '(' | remove: ')' | remove: '.'
+  assign whatsapp_message = message | default: settings.whatsapp_message
+-%}
+{%- if whatsapp_digits != blank -%}
+  {%- comment -%} url_encode turns spaces into "+", which WhatsApp can show literally. A real "+" is already encoded as %2B. {%- endcomment -%}
+  https://wa.me/{{ whatsapp_digits }}{% if whatsapp_message != blank %}?text={{ whatsapp_message | url_encode | replace: '+', '%20' }}{% endif %}
+{%- endif -%}

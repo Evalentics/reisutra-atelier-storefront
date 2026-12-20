@@ -259,7 +259,7 @@
                   "settings": {
                     "heading": "Description",
                     "open_by_default": false,
-                    "icon": "none",
+                    "icon": "shirt",
                     "width": 20
                   },
                   "blocks": {
@@ -298,14 +298,14 @@
                   "settings": {
                     "heading": "Care",
                     "open_by_default": false,
-                    "icon": "none",
+                    "icon": "washing",
                     "width": 20
                   },
                   "blocks": {
                     "text_VdG98J": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>To maintain the beauty and integrity of your purchase, we recommend treating it with care. Simple maintenance practices, such as gentle washing and proper storage, can effectively preserve the longevity of your favorites. We encourage you to refer to the care instructions included with each item, designed to help you keep your purchase in top condition.</p>",
+                        "text": "<ul><li>Turn inside out and wash cold on a gentle cycle, or hand wash.</li><li>Use a mild detergent. No bleach.</li><li>Dry in the shade. Don’t tumble dry.</li><li>Iron on the reverse side. Never iron directly on the embroidery.</li><li>Don’t wring or scrub the embroidered area.</li></ul>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -335,16 +335,16 @@
                 "accordion_row_pLFDcD": {
                   "type": "_accordion-row",
                   "settings": {
-                    "heading": "Design",
+                    "heading": "The craft",
                     "open_by_default": false,
-                    "icon": "none",
+                    "icon": "heart",
                     "width": 20
                   },
                   "blocks": {
                     "text_qLGEN9": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Our dedication to excellence extends beyond materials; it encompasses the artistry and craftsmanship illustrated in every piece we create.</p>",
+                        "text": "<p>Every design is embroidered thread by thread onto premium cotton. Unlike a print, embroidery doesn’t crack or fade, so your piece keeps its texture and colour wash after wash.</p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -370,10 +370,50 @@
                   "block_order": [
                     "text_qLGEN9"
                   ]
+                },
+                "accordion_row_shipping": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Shipping & returns",
+                    "open_by_default": false,
+                    "icon": "truck",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_shipping": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<ul><li>Free shipping on orders above ₹999.</li><li>Prepaid orders only: UPI, cards, net banking, and wallets. Cash on Delivery isn’t available.</li><li>Returns accepted within 7 days of delivery.</li></ul><p>Read the full <a href=\"/policies/shipping-policy\">shipping policy</a> and <a href=\"/policies/refund-policy\">returns policy</a>.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "custom",
+                        "font": "var(--font-subheading--family)",
+                        "font_size": "1.125rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 12,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_shipping"
+                  ]
                 }
               },
               "block_order": [
                 "accordion_row_NdBezV",
+                "accordion_row_shipping",
                 "accordion_row_iJM37V",
                 "accordion_row_pLFDcD"
               ]
@@ -395,6 +435,229 @@
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
               },
+              "blocks": {},
+              "disabled": true
+            },
+            "size_guide_oversized": {
+              "type": "size-guide",
+              "settings": {
+                "link_label": "Size guide",
+                "padding-block-start": 0,
+                "padding-block-end": 8,
+                "product_types": "T-Shirt",
+                "product_tag": "size-oversized",
+                "chart_title": "Oversized T-shirt size chart",
+                "unit_note": "All measurements are in inches, taken with the garment laid flat.",
+                "columns": "Size, Chest, Length, Shoulder",
+                "rows": "S, 42, 27, 20\nM, 44, 28, 21\nL, 46, 29, 22\nXL, 48, 30, 23\nXXL, 50, 31, 24",
+                "fit_note": "<p>Relaxed, drop-shoulder oversized fit. Pick your usual size for the oversized look, or one size down for a closer fit. Still unsure? Message us on WhatsApp and we’ll help you choose.</p>"
+              },
+              "blocks": {}
+            },
+            "size_guide_kids": {
+              "type": "size-guide",
+              "settings": {
+                "link_label": "Size guide",
+                "padding-block-start": 0,
+                "padding-block-end": 8,
+                "product_types": "Kid's Clothing, Kids",
+                "product_tag": "size-kids",
+                "chart_title": "Kids size chart",
+                "unit_note": "All measurements are in inches, taken with the garment laid flat.",
+                "columns": "Age, Chest, Length",
+                "rows": "0-2 years, 20, 13\n2-3 years, 22, 14\n3-4 years, 23, 15\n4-5 years, 24, 16\n5-6 years, 25, 17\n6-7 years, 26, 18\n7-8 years, 27, 19\n8-9 years, 28, 20\n9-10 years, 29, 21\n10-11 years, 30, 22\n11-12 years, 31, 23",
+                "fit_note": "<p>If your child is between sizes, choose the bigger size so it lasts longer.</p>"
+              },
+              "blocks": {}
+            },
+            "size_guide_hoodie": {
+              "type": "size-guide",
+              "settings": {
+                "link_label": "Size guide",
+                "padding-block-start": 0,
+                "padding-block-end": 8,
+                "product_types": "Hoodie, Hoodies, Sweatshirt",
+                "product_tag": "size-hoodie",
+                "chart_title": "Hoodie size chart",
+                "unit_note": "All measurements are in inches, taken with the garment laid flat.",
+                "columns": "Size, Chest, Length, Sleeve",
+                "rows": "S, 42, 26, 24\nM, 44, 27, 25\nL, 46, 28, 26\nXL, 48, 29, 26.5\nXXL, 50, 30, 27",
+                "fit_note": "<p>Relaxed fit. Choose your usual size, or one size up for a roomier look.</p>"
+              },
+              "blocks": {}
+            },
+            "trust_strip": {
+              "type": "group",
+              "name": "Trust strip",
+              "settings": {
+                "content_direction": "column",
+                "gap": 10,
+                "width": "fill",
+                "width_mobile": "fill",
+                "padding-block-start": 4,
+                "padding-block-end": 16
+              },
+              "blocks": {
+                "trust_shipping": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "gap": 10,
+                    "width": "fill",
+                    "width_mobile": "fill"
+                  },
+                  "blocks": {
+                    "icon": {
+                      "type": "icon",
+                      "settings": {
+                        "icon": "truck",
+                        "width": 20
+                      },
+                      "blocks": {}
+                    },
+                    "text": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Free shipping on orders above ₹999</p>",
+                        "width": "100%",
+                        "type_preset": "paragraph",
+                        "alignment": "left"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "icon",
+                    "text"
+                  ]
+                },
+                "trust_returns": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "gap": 10,
+                    "width": "fill",
+                    "width_mobile": "fill"
+                  },
+                  "blocks": {
+                    "icon": {
+                      "type": "icon",
+                      "settings": {
+                        "icon": "return",
+                        "width": 20
+                      },
+                      "blocks": {}
+                    },
+                    "text": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Easy 7-day returns</p>",
+                        "width": "100%",
+                        "type_preset": "paragraph",
+                        "alignment": "left"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "icon",
+                    "text"
+                  ]
+                },
+                "trust_payment": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "gap": 10,
+                    "width": "fill",
+                    "width_mobile": "fill"
+                  },
+                  "blocks": {
+                    "icon": {
+                      "type": "icon",
+                      "settings": {
+                        "icon": "lock",
+                        "width": 20
+                      },
+                      "blocks": {}
+                    },
+                    "text": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Secure prepaid checkout: UPI, cards, net banking, wallets</p>",
+                        "width": "100%",
+                        "type_preset": "paragraph",
+                        "alignment": "left"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "icon",
+                    "text"
+                  ]
+                },
+                "trust_craft": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "gap": 10,
+                    "width": "fill",
+                    "width_mobile": "fill"
+                  },
+                  "blocks": {
+                    "icon": {
+                      "type": "icon",
+                      "settings": {
+                        "icon": "heart",
+                        "width": 20
+                      },
+                      "blocks": {}
+                    },
+                    "text": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Embroidered with care in the Reisutra atelier</p>",
+                        "width": "100%",
+                        "type_preset": "paragraph",
+                        "alignment": "left"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "icon",
+                    "text"
+                  ]
+                }
+              },
+              "block_order": [
+                "trust_shipping",
+                "trust_returns",
+                "trust_payment",
+                "trust_craft"
+              ]
+            },
+            "whatsapp_link": {
+              "type": "whatsapp-link",
+              "settings": {
+                "label": "Questions about size or a custom design? Chat with us",
+                "message": "Hi Reisutra, I have a question about",
+                "padding-block-start": 0,
+                "padding-block-end": 16
+              },
               "blocks": {}
             }
           },
@@ -403,7 +666,12 @@
             "price_a7krng",
             "divider_HrJgFt",
             "variant_picker_R3rGDr",
+            "size_guide_oversized",
+            "size_guide_kids",
+            "size_guide_hoodie",
             "buy_buttons_eYQEYi",
+            "trust_strip",
+            "whatsapp_link",
             "accordion_NKWPiW",
             "disclosures_hFEnPD"
           ]

@@ -18,13 +18,13 @@
     "type_subheading_font": "newsreader_n2",
     "type_heading_font": "newsreader_n2",
     "type_accent_font": "red_hat_text_n4",
-    "type_size_paragraph": "12",
+    "type_size_paragraph": "16",
     "type_line_height_paragraph": "body-loose",
     "type_font_h1": "heading",
     "type_size_h1": "120",
     "type_line_height_h1": "display-tight",
     "type_font_h2": "heading",
-    "type_size_h2": "72",
+    "type_size_h2": "56",
     "type_font_h3": "heading",
     "type_size_h3": "48",
     "type_font_h4": "subheading",
@@ -101,7 +101,10 @@
       "color1": "#383838",
       "color2": "#f2f2f2",
       "color3": "#803B1D"
-    }
+    },
+    "whatsapp_number": "+91 74984 99969",
+    "whatsapp_message": "Hi Reisutra, I have a question",
+    "whatsapp_show_floating": true
   },
   "presets": {
     "Atelier": {
