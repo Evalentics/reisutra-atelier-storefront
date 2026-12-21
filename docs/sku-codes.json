@@ -25,25 +25,85 @@
   },
   "sizes": {},
   "products": {
-    "icarus-halo-embroidered-oversized-t-shirt-v2": { "type": "OVT", "design": "ICARV2" },
-    "icarus-halo-embroidered-oversized-t-shirt": { "type": "OVT", "design": "ICARUS" },
-    "dhairyam-the-courage-within-embroidered-oversized-black-t-shirt": { "type": "OVT", "design": "DHAIRYA" },
-    "custom-baby-clothing-keepsake-varsity-t-shirt-personalised-dad": { "type": "TEE", "design": "DADVAR", "note": "check type: varsity tee, oversized or regular?" },
-    "custom-cat-portrait-embroidered-t-shirt": { "type": "OVT", "design": "CATPRT" },
-    "anya-peekaboo-embroidered-oversized-t-shirt": { "type": "OVT", "design": "ANYA" },
-    "colourpop-frenchie-embroidered-t-shirt": { "type": "OVT", "design": "FRENCHI" },
-    "cream-drumstick-embroidered-oversized-t-shirt": { "type": "OVT", "design": "BEATKPR" },
-    "naruto-ramen-embroidered-oversized-t-shirt": { "type": "OVT", "design": "NARUTO" },
-    "wolves-among-sheep-black-embroidered-oversized-t-shirt": { "type": "OVT", "design": "WOLVES" },
-    "serenity-flight-embroidered-oversized-t-shirt": { "type": "OVT", "design": "SERENE" },
-    "swan-lake-cross-stitch-embroidered-oversized-t-shirt": { "type": "OVT", "design": "SWANLK" },
-    "great-wave-embroidered-oversized-t-shirt": { "type": "OVT", "design": "GRWAVE" },
-    "northern-lights-lighthouse-embroidered-tee": { "type": "OVT", "design": "LIGHTHS", "note": "check type: title says Tee, not Oversized" },
-    "origami-crane-boat-embroidered-half-sleeve-tee": { "type": "HST", "design": "ORIGAMI" },
-    "suryaputra-embroidered-oversized-t-shirt": { "type": "OVT", "design": "SURYA" },
-    "mrityunjay-embroidered-oversized-t-shirt": { "type": "OVT", "design": "MRITYU" },
-    "mama-oversized-embroidered-t-shirt": { "type": "OVT", "design": "MAMA" },
-    "zenitsu-embroidered-oversized-t-shirt": { "type": "OVT", "design": "ZENITSU" },
-    "camp-under-the-stars-premium-embroidered-terry-cotton-t-shirt-navy-blue": { "type": "OVT", "design": "CAMPSTR", "note": "check type: terry cotton tee, oversized?" }
+    "icarus-halo-embroidered-oversized-t-shirt-v2": {
+      "type": "OVT",
+      "design": "ICARV2"
+    },
+    "icarus-halo-embroidered-oversized-t-shirt": {
+      "type": "OVT",
+      "design": "ICARUS"
+    },
+    "dhairyam-the-courage-within-embroidered-oversized-black-t-shirt": {
+      "type": "OVT",
+      "design": "DHAIRYA"
+    },
+    "custom-baby-clothing-keepsake-varsity-t-shirt-personalised-dad": {
+      "type": "OVT",
+      "design": "DADVAR"
+    },
+    "custom-cat-portrait-embroidered-t-shirt": {
+      "type": "OVT",
+      "design": "CATPRT"
+    },
+    "anya-peekaboo-embroidered-oversized-t-shirt": {
+      "type": "OVT",
+      "design": "ANYA"
+    },
+    "colourpop-frenchie-embroidered-t-shirt": {
+      "type": "OVT",
+      "design": "FRENCHI"
+    },
+    "cream-drumstick-embroidered-oversized-t-shirt": {
+      "type": "OVT",
+      "design": "BEATKPR"
+    },
+    "naruto-ramen-embroidered-oversized-t-shirt": {
+      "type": "OVT",
+      "design": "NARUTO"
+    },
+    "wolves-among-sheep-black-embroidered-oversized-t-shirt": {
+      "type": "OVT",
+      "design": "WOLVES"
+    },
+    "serenity-flight-embroidered-oversized-t-shirt": {
+      "type": "OVT",
+      "design": "SERENE"
+    },
+    "swan-lake-cross-stitch-embroidered-oversized-t-shirt": {
+      "type": "OVT",
+      "design": "SWANLK"
+    },
+    "great-wave-embroidered-oversized-t-shirt": {
+      "type": "OVT",
+      "design": "GRWAVE"
+    },
+    "northern-lights-lighthouse-embroidered-tee": {
+      "type": "OVT",
+      "design": "LIGHTHS"
+    },
+    "origami-crane-boat-embroidered-half-sleeve-tee": {
+      "type": "HST",
+      "design": "ORIGAMI"
+    },
+    "suryaputra-embroidered-oversized-t-shirt": {
+      "type": "OVT",
+      "design": "SURYA"
+    },
+    "mrityunjay-embroidered-oversized-t-shirt": {
+      "type": "OVT",
+      "design": "MRITYU"
+    },
+    "mama-oversized-embroidered-t-shirt": {
+      "type": "OVT",
+      "design": "MAMA"
+    },
+    "zenitsu-embroidered-oversized-t-shirt": {
+      "type": "OVT",
+      "design": "ZENITSU"
+    },
+    "camp-under-the-stars-premium-embroidered-terry-cotton-t-shirt-navy-blue": {
+      "type": "OVT",
+      "design": "CAMPSTR"
+    }
   }
 }
