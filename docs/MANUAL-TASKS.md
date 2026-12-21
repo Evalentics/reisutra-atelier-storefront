@@ -42,12 +42,15 @@ Tick items as you go. Items marked **(blocks launch)** must be done before we pu
   - Images: pet portrait before/after first, then the name tee and the kids dress.
   - Theme template: **custom**.
   - Don't add it to your normal collections, so quick-add can't put it in the cart without a quote.
-- [ ] **Add a Size option to adult products (blocks launch).** Import files are ready in
-  `reisutra-media\products\` (made from your export, checked against it):
+- [ ] **Add sizes XS to XXL, with XXL sold out, and new SKUs (blocks launch).** Import files are in
+  `reisutra-media\products\` (made from your export, checked against it). SKU format and codes:
+  `docs/sku-codes.json`. Confirm the codes and the 3 flagged garment types first.
   1. Products > Import > `import-1-test-naruto.csv`, tick "Overwrite products with matching handles".
-     Check the Naruto tee in the admin and on the site (5 sizes per colour, photos and prices intact).
-  2. If it looks right: Products > Import > `import-2-all-active.csv` with the same tick (20 products, 350 variants).
+     Check the Naruto tee: 6 sizes per colour, XXL sold out, SKUs like RS-OVT-NARUTO-BLK-M.
+  2. If it looks right: Products > Import > `import-2-all-active.csv` with the same tick (20 products, 420 variants).
   3. Unlisted, draft, and archived products were left alone.
+- [x] Test import (S to XXL) on the Naruto tee worked. The new file replaces it with XS to XXL.
+- [ ] **Size charts need an XS row** with real measurements.
 - [ ] **Set product weights.** Every variant has 0 g. If shipping rates use weight, set weights
   (bulk editor: Products > select all > Edit products > add the Weight column).
 - [ ] **Fix the kids size order.** Open "Kids' Christmas T-Shirt" > Size option, drag ages into

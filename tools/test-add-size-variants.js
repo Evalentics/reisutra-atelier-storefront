@@ -42,4 +42,24 @@ assert(variants.every((r) => g(r, 'Variant Price') === '999'), 'prices copied to
 assert(g(variants[6], 'Variant SKU') === 'NAR-RST-M', 'SKU gets a size suffix');
 assert(variants.every((r) => g(r, 'Variant Inventory Tracker') === '' && g(r, 'Variant Barcode') === ''), 'default: inventory untracked, barcodes cleared');
 assert(g(variants[7], 'Variant Image') === 'https://cdn/x2.jpg', 'variant image copied to each size of that colour');
+// Second run: XS-XXL, XXL sold out, generated SKUs.
+const codesFile = path.join(dir, 'codes.json');
+fs.writeFileSync(codesFile, JSON.stringify({ prefix: 'RS', colours: { black: 'BLK', rust: 'RST' }, sizes: {}, products: { naruto: { type: 'OVT', design: 'NARUTO' } } }));
+const outFile2 = path.join(dir, 'out2.csv');
+execFileSync('node', [path.join(__dirname, 'add-size-variants.js'), inFile, outFile2, '--sizes', 'XS,S,M,L,XL,XXL', '--out-of-stock', 'XXL', '--sku-codes', codesFile], { encoding: 'utf8' });
+const out2 = parse(fs.readFileSync(outFile2, 'utf8'));
+const v2 = out2.slice(1).filter((r) => g(r, 'Option1 Value'));
+assert(v2.length === 12, `12 variants (2 colours x 6 sizes), got ${v2.length}`);
+const xxl = v2.filter((r) => g(r, 'Option2 Value') === 'XXL');
+assert(xxl.length === 2 && xxl.every((r) => g(r, 'Variant Inventory Tracker') === 'shopify' && g(r, 'Variant Inventory Qty') === '0' && g(r, 'Variant Inventory Policy') === 'deny'), 'XXL is tracked with quantity 0 and policy deny (sold out)');
+assert(v2.filter((r) => g(r, 'Option2 Value') !== 'XXL').every((r) => g(r, 'Variant Inventory Tracker') === ''), 'other sizes stay untracked (always available)');
+assert(g(v2[0], 'Variant SKU') === 'RS-OVT-NARUTO-BLK-XS' && g(v2[11], 'Variant SKU') === 'RS-OVT-NARUTO-RST-XXL', 'SKUs follow PREFIX-TYPE-DESIGN-COLOUR-SIZE');
+assert(new Set(v2.map((r) => g(r, 'Variant SKU'))).size === 12, 'every SKU is unique');
+let missingCodeStops = false;
+try {
+  fs.writeFileSync(codesFile, JSON.stringify({ prefix: 'RS', colours: { black: 'BLK' }, products: { naruto: { type: 'OVT', design: 'NARUTO' } } }));
+  execFileSync('node', [path.join(__dirname, 'add-size-variants.js'), inFile, outFile2, '--sku-codes', codesFile], { encoding: 'utf8', stdio: 'pipe' });
+} catch { missingCodeStops = true; }
+assert(missingCodeStops, 'stops with an error when a colour has no SKU code (rust)');
+
 fs.rmSync(dir, { recursive: true, force: true });

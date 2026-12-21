@@ -19,6 +19,10 @@
 //   --only handle1,handle2     Change only these products
 //   --exclude handle1,handle2  Skip these products
 //   --status active            Change only products with these statuses (comma-separated)
+//   --out-of-stock XXL         Sizes to mark sold out: inventory tracked, quantity 0, stop selling
+//   --sku-codes file.json      Generate SKUs as PREFIX-TYPE-DESIGN-COLOUR-SIZE from a code file
+//                              (see docs/sku-codes.json). Every changed product and colour must
+//                              have a code; the tool stops if one is missing or a SKU repeats.
 //
 // Import: Shopify admin > Products > Import > choose the output file and tick
 // "Overwrite products with matching handles". Test with --only <one handle> first.
@@ -67,6 +71,21 @@ const inventory = flag('inventory', 'untracked');
 const only = new Set((flag('only', '') || '').split(',').filter(Boolean));
 const exclude = new Set((flag('exclude', '') || '').split(',').filter(Boolean));
 const statuses = new Set((flag('status', '') || '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean));
+const outOfStock = new Set((flag('out-of-stock', '') || '').split(',').map((s) => s.trim().toUpperCase()).filter(Boolean));
+const skuCodesFile = flag('sku-codes', '');
+const skuCodes = skuCodesFile ? JSON.parse(fs.readFileSync(skuCodesFile, 'utf8')) : null;
+for (const s of outOfStock) if (!sizes.map((x) => x.toUpperCase()).includes(s)) throw new Error(`--out-of-stock size "${s}" is not in --sizes`);
+
+// SKU from the code file: PREFIX-TYPE-DESIGN-COLOUR-SIZE, e.g. RS-OVT-NARUTO-BLK-M.
+function buildSku(handle, colour, size) {
+  const product = skuCodes.products[handle];
+  if (!product) throw new Error(`No SKU code for product "${handle}" in ${skuCodesFile}`);
+  const colourCode = skuCodes.colours[String(colour).toLowerCase()];
+  if (!colourCode) throw new Error(`No SKU code for colour "${colour}" (product ${handle}) in ${skuCodesFile}`);
+  const sizeCode = (skuCodes.sizes && skuCodes.sizes[size]) || size.toUpperCase();
+  return [skuCodes.prefix, product.type, product.design, colourCode, sizeCode].join('-');
+}
+const usedSkus = new Map();
 
 // ---------- Transform ----------
 const rows = parseCsv(fs.readFileSync(input, 'utf8').replace(/^\uFEFF/, ''));
@@ -115,15 +134,30 @@ for (const [handle, productRows] of byHandle) {
       const copy = s === 0 ? [...r] : header.map((h, i) => (h === 'Handle' || isVariantColumn(h) ? r[i] : ''));
       if (index === 0 && s === 0) copy[C['Option2 Name']] = 'Size';
       copy[C['Option2 Value']] = size;
-      if (C['Variant SKU'] !== undefined && r[C['Variant SKU']]) copy[C['Variant SKU']] = `${r[C['Variant SKU']]}-${size}`;
+      if (C['Variant SKU'] !== undefined) {
+        if (skuCodes) {
+          const sku = buildSku(handle, r[C['Option1 Value']], size);
+          if (usedSkus.has(sku)) throw new Error(`SKU ${sku} would be used twice (${usedSkus.get(sku)} and ${handle})`);
+          usedSkus.set(sku, handle);
+          copy[C['Variant SKU']] = sku;
+        } else if (r[C['Variant SKU']]) {
+          copy[C['Variant SKU']] = `${r[C['Variant SKU']]}-${size}`;
+        }
+      }
       // Barcodes must be unique per variant, so new sizes start without one.
       for (const barcodeColumn of ['Variant Barcode', 'Variant Barcodes']) if (C[barcodeColumn] !== undefined) copy[C[barcodeColumn]] = '';
-      if (inventory === 'untracked') {
-        if (C['Variant Inventory Tracker'] !== undefined) copy[C['Variant Inventory Tracker']] = '';
-        if (C['Variant Inventory Qty'] !== undefined) copy[C['Variant Inventory Qty']] = '';
+      const setInventory = (tracker, qty, policy) => {
+        if (C['Variant Inventory Tracker'] !== undefined) copy[C['Variant Inventory Tracker']] = tracker;
+        if (C['Variant Inventory Qty'] !== undefined) copy[C['Variant Inventory Qty']] = qty;
+        if (policy && C['Variant Inventory Policy'] !== undefined) copy[C['Variant Inventory Policy']] = policy;
+      };
+      if (outOfStock.has(size.toUpperCase())) {
+        // Sold out: tracked with zero stock, and checkout stops when stock runs out.
+        setInventory('shopify', '0', 'deny');
+      } else if (inventory === 'untracked') {
+        setInventory('', '');
       } else if (inventory !== 'copy' && /^\d+$/.test(inventory)) {
-        if (C['Variant Inventory Tracker'] !== undefined) copy[C['Variant Inventory Tracker']] = 'shopify';
-        if (C['Variant Inventory Qty'] !== undefined) copy[C['Variant Inventory Qty']] = inventory;
+        setInventory('shopify', inventory);
       }
       out.push(copy);
       variantCount++;
