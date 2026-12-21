@@ -221,6 +221,7 @@
     "work_quickly_to_ship": "<p>கூடிய விரைவில் உங்கள் ஆர்டரை ஷிப்பிங் செய்ய நாங்கள் துரிதமாகச் செயல்படுவோம். உங்கள் ஆர்டர் ஷிப்பிங் செய்யப்பட்டவுடன், மேலதிகத் தகவல்களுடன் உங்களுக்கு ஒரு மின்னஞ்சல் வரும். டெலிவரி நேரங்கள் உங்கள் இருப்பிடத்தைப் பொறுத்து மாறுபடும்.</p>"
   },
   "info": {
+    "hide_single_option_filters": "A filter appears once at least two of its values have products.",
     "custom_quote_show_price": "Uses the product's price. Change the price in the product admin.",
     "custom_quote_comma_list": "Comma-separated. Leave empty to hide this field.",
     "size_guide_product_types": "Comma-separated, for example: T-Shirt, Hoodie. Leave this and the tag empty to show on every product.",
@@ -426,6 +427,8 @@
     "comparison_slider": "ஒப்பீட்டு ஸ்லைடர்"
   },
   "options": {
+    "sort_options_all": "All",
+    "sort_options_featured_price": "Featured and price",
     "above_carousel": "கரோசலுக்கு மேலே",
     "accent": "ஆக்சென்ட்",
     "all": "அனைத்தும்",
@@ -708,6 +711,8 @@
     "below_media": "மீடியாவுக்குக் கீழே"
   },
   "settings": {
+    "hide_single_option_filters": "Hide filters with only one option",
+    "sort_options": "Sort options",
     "custom_quote_show_price": "Show starting price",
     "custom_quote_price_prefix": "Price prefix",
     "custom_quote_price_note": "Price note",

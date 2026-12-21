@@ -8,6 +8,7 @@
   @param {string} [sort_position] - { 'desktop' | 'mobile' } Used in a data-testID selector for automated testing
   @param {boolean} should_use_select_on_mobile - Whether to render a select element instead of the dropdown, for the mobile drawer
   @param {string} section_id - The section ID
+  @param {string} [allowed_sort_values] - Comma-separated sort values to show (all options when blank)
 {%- enddoc -%}
 
 <sorting-filter-component
@@ -23,6 +24,18 @@
 >
   {% liquid
     assign default_sort_by = results.default_sort_by
+    # Show only the allowed options, in Shopify's order. The current sort is always kept.
+    assign sort_options = results.sort_options
+    if allowed_sort_values != blank
+      assign allowed_list = allowed_sort_values | split: ','
+      assign sort_options = '' | split: ''
+      for option in results.sort_options
+        if allowed_list contains option.value or option.value == sort_by
+          assign one_option = results.sort_options | where: 'value', option.value
+          assign sort_options = sort_options | concat: one_option
+        endif
+      endfor
+    endif
     for option in results.sort_options
       if option.value == sort_by
         assign status = option.name
@@ -44,7 +57,7 @@
           name="sort_by"
           class="sorting-filter__select"
         >
-          {% for option in results.sort_options %}
+          {% for option in sort_options %}
             <option
               value="{{ option.value }}"
               {% if option.value == sort_by %}
@@ -107,7 +120,7 @@
           ref="listbox"
         >
           <div class="sorting-filter__options-inner">
-            {% for option in results.sort_options %}
+            {% for option in sort_options %}
               <label
                 for="sort-option-{{ option.value }}-{{ section_id }}"
               >

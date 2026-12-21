@@ -221,6 +221,7 @@
     "work_quickly_to_ship": "<p>Radićemo brzo da bismo poslali vašu porudžbinu što je pre moguće. Kada porudžbina bude poslata, dobićete imejl sa daljim informacijama. Vreme isporuke se razlikuje u zavisnosti od vaše lokacije.</p>"
   },
   "info": {
+    "hide_single_option_filters": "A filter appears once at least two of its values have products.",
     "custom_quote_show_price": "Uses the product's price. Change the price in the product admin.",
     "custom_quote_comma_list": "Comma-separated. Leave empty to hide this field.",
     "size_guide_product_types": "Comma-separated, for example: T-Shirt, Hoodie. Leave this and the tag empty to show on every product.",
@@ -426,6 +427,8 @@
     "comparison_slider": "Klizač za poređenje"
   },
   "options": {
+    "sort_options_all": "All",
+    "sort_options_featured_price": "Featured and price",
     "above_carousel": "Iznad vrteške",
     "accent": "Akcenat",
     "all": "Sve",
@@ -708,6 +711,8 @@
     "below_media": "Ispod medija"
   },
   "settings": {
+    "hide_single_option_filters": "Hide filters with only one option",
+    "sort_options": "Sort options",
     "custom_quote_show_price": "Show starting price",
     "custom_quote_price_prefix": "Price prefix",
     "custom_quote_price_note": "Price note",

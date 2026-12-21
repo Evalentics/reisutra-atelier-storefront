@@ -221,6 +221,7 @@
     "work_quickly_to_ship": "<p>અમે શક્ય તેટલી વહેલી તકે તમારો ઑર્ડર શિપ કરવા માટે ઝડપથી કામ કરીશું. એકવાર તમારો ઑર્ડર શિપ થઈ જાય, પછી તમને વધુ માહિતી સાથેનો ઇમેઇલ મળશે. ડિલિવરીનો સમય તમારા લોકેશનના આધારે બદલાય છે.</p>"
   },
   "info": {
+    "hide_single_option_filters": "A filter appears once at least two of its values have products.",
     "custom_quote_show_price": "Uses the product's price. Change the price in the product admin.",
     "custom_quote_comma_list": "Comma-separated. Leave empty to hide this field.",
     "size_guide_product_types": "Comma-separated, for example: T-Shirt, Hoodie. Leave this and the tag empty to show on every product.",
@@ -426,6 +427,8 @@
     "comparison_slider": "સરખામણી સ્લાઇડર"
   },
   "options": {
+    "sort_options_all": "All",
+    "sort_options_featured_price": "Featured and price",
     "above_carousel": "કેરોયુઝલની ઉપર",
     "accent": "એક્સેન્ટ",
     "all": "તમામ",
@@ -708,6 +711,8 @@
     "below_media": "મીડિયાની નીચે"
   },
   "settings": {
+    "hide_single_option_filters": "Hide filters with only one option",
+    "sort_options": "Sort options",
     "custom_quote_show_price": "Show starting price",
     "custom_quote_price_prefix": "Price prefix",
     "custom_quote_price_note": "Price note",

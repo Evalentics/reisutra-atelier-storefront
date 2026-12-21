@@ -221,6 +221,7 @@
     "work_quickly_to_ship": "<p>వీలైనంత త్వరగా మీ ఆర్డర్‌ను షిప్ చేయడానికి మేము వేగంగా పని చేస్తాము. మీ ఆర్డర్ షిప్ చేయబడిన తర్వాత, మీరు తదుపరి సమాచారంతో కూడిన ఇమెయిల్‌ను అందుకుంటారు. మీ లొకేషన్‌ను బట్టి డెలివరీ సమయాలు మారుతూ ఉంటాయి.</p>"
   },
   "info": {
+    "hide_single_option_filters": "A filter appears once at least two of its values have products.",
     "custom_quote_show_price": "Uses the product's price. Change the price in the product admin.",
     "custom_quote_comma_list": "Comma-separated. Leave empty to hide this field.",
     "size_guide_product_types": "Comma-separated, for example: T-Shirt, Hoodie. Leave this and the tag empty to show on every product.",
@@ -426,6 +427,8 @@
     "comparison_slider": "పోలిక స్లైడర్"
   },
   "options": {
+    "sort_options_all": "All",
+    "sort_options_featured_price": "Featured and price",
     "above_carousel": "కరోసెల్ పైన",
     "accent": "యాక్సెంట్",
     "all": "అన్నీ",
@@ -708,6 +711,8 @@
     "below_media": "మీడియా దిగువన"
   },
   "settings": {
+    "hide_single_option_filters": "Hide filters with only one option",
+    "sort_options": "Sort options",
     "custom_quote_show_price": "Show starting price",
     "custom_quote_price_prefix": "Price prefix",
     "custom_quote_price_note": "Price note",
