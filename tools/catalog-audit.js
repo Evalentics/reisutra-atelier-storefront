@@ -50,7 +50,7 @@ const titleKey = (title) =>
   title
     .toLowerCase()
     .replace(/\bv\d+\b/g, '')
-    .replace(/[|â€“â€”\-:()]/g, ' ')
+    .replace(/[|–—\-:()]/g, ' ')
     .replace(/\b(embroidered|embroidery|oversized|oversize|t-?shirt|tee|premium|half sleeve)\b/g, '')
     .replace(/\s+/g, ' ')
     .trim();

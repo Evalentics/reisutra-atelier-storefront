@@ -194,7 +194,7 @@
                     "trust_shipping_text": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Free shipping on orders above â‚¹999</p>",
+                        "text": "<p>Free shipping on orders above ₹999</p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -363,7 +363,7 @@
                     "text_VdG98J": {
                       "type": "text",
                       "settings": {
-                        "text": "<ul><li>Turn inside out and wash cold on a gentle cycle, or hand wash.</li><li>Use a mild detergent. No bleach.</li><li>Dry in the shade. Donâ€™t tumble dry.</li><li>Iron on the reverse side. Never iron directly on the embroidery.</li><li>Donâ€™t wring or scrub the embroidered area.</li></ul>",
+                        "text": "<ul><li>Turn inside out and wash cold on a gentle cycle, or hand wash.</li><li>Use a mild detergent. No bleach.</li><li>Dry in the shade. Don’t tumble dry.</li><li>Iron on the reverse side. Never iron directly on the embroidery.</li><li>Don’t wring or scrub the embroidered area.</li></ul>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -590,7 +590,7 @@
                 "step_3_body": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Your piece is embroidered in our atelier and shipped to your door. Free shipping above â‚¹999.</p>",
+                    "text": "<p>Your piece is embroidered in our atelier and shipped to your door. Free shipping above ₹999.</p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "center",
@@ -644,7 +644,7 @@
         "subheading": {
           "type": "text",
           "settings": {
-            "text": "<p>Every piece starts with a photo and a story. Here are a few weâ€™ve made.</p>",
+            "text": "<p>Every piece starts with a photo and a story. Here are a few we’ve made.</p>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "center",
@@ -880,7 +880,7 @@
                 "faq_mockup": {
                   "type": "_accordion-row",
                   "settings": {
-                    "heading": "Can I see the design before itâ€™s stitched?",
+                    "heading": "Can I see the design before it’s stitched?",
                     "open_by_default": false,
                     "icon": "none",
                     "width": 20
