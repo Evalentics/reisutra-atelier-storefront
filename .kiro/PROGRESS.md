@@ -16,8 +16,13 @@ Read this file first when resuming work in a new Kiro session.
   sections, locales), compare by content (count added `disabled` keys), bring user edits into the code.
 
 ## Releases
-- **Reisutra 2.2 (188346040620) is LIVE** (published by the user after v2.2.0). Its JSON matched
-  `release-2.3` when checked before the qa-2.3 push.
+- **v2.3.0 (2026-12-22): LIVE.** `release-2.3` merged into `main` at 8133fef, tag `v2.3.0`, GitHub
+  release. Theme "Reisutra 2.3 (main 8133fef)", ID 188347220268, PUBLISHED by me with
+  `shopify theme publish --force` at the user's request, after confirming its JSON,
+  `assets/app-links.js`, and `layout/theme.liquid` were identical to the phone-tested qa-2.3.
+  Public site verified served by 188347220268. Rollback: publish Reisutra 2.2 (188346040620).
+  Branch `release-2.3` still exists, level with `main`.
+- Reisutra 2.2 (188346040620) was live before v2.3.0.
 - **QA build qa-2.3:** unpublished theme "qa-2.3", ID 188346827052, from `release-2.3` at 17a8133
   (git tag `qa-2.3`). Only change vs live: app links open in the same tab on phones
   (`assets/app-links.js`). JSON identical to live. Waiting for the user's phone test.
