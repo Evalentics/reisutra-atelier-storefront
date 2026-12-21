@@ -325,6 +325,58 @@
         "gap_between_elements": 24
       }
     },
+    "shop_for": {
+      "type": "collection-links",
+      "blocks": {
+        "link": {
+          "type": "_collection-link",
+          "static": true,
+          "settings": {
+            "show_count": true
+          },
+          "blocks": {
+            "title": {
+              "type": "_inline-collection-title",
+              "static": true,
+              "settings": {
+                "font": "var(--font-heading--family)",
+                "weight": "",
+                "line_height": "normal",
+                "letter_spacing": "loose",
+                "case": "none"
+              },
+              "blocks": {}
+            },
+            "image": {
+              "type": "_image",
+              "static": true,
+              "settings": {
+                "height": "medium",
+                "ratio": "portrait",
+                "border_radius": 16
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": []
+        }
+      },
+      "name": "t:names.collection_links",
+      "settings": {
+        "collection_list": [
+          "men",
+          "women",
+          "kids"
+        ],
+        "layout": "spotlight",
+        "section_width": "page-width",
+        "alignment": "right",
+        "image_position": "left",
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 64,
+        "padding-block-end": 64
+      }
+    },
     "collection_links_Ut4aMz": {
       "type": "collection-links",
       "blocks": {
@@ -352,7 +404,7 @@
               "static": true,
               "settings": {
                 "height": "medium",
-                "ratio": "square",
+                "ratio": "portrait",
                 "border_radius": 16
               },
               "blocks": {}
@@ -686,7 +738,7 @@
         "collection": "fresh-of-the-loom",
         "layout_type": "grid",
         "carousel_on_mobile": false,
-        "max_products": 8,
+        "max_products": 16,
         "columns": 4,
         "mobile_columns": "2",
         "mobile_card_size": "60cqw",
@@ -708,7 +760,8 @@
         "image": {
           "type": "image",
           "settings": {
-            "link": "",
+            "image": "shopify://shop_images/2F7C92CC-58FB-4574-B0E9-C3289F283D53_cccadc19-0887-4d15-a28f-db20f3283a15.png",
+            "link": "shopify://products/custom-embroidery",
             "image_ratio": "portrait",
             "width": "custom",
             "custom_width": 45,
@@ -1077,6 +1130,7 @@
           "block_order": []
         }
       },
+      "disabled": true,
       "name": "t:names.featured_product",
       "settings": {
         "product": "naruto-ramen-embroidered-oversized-t-shirt",
@@ -1144,6 +1198,7 @@
         "text_69C6UJ",
         "text_hzq6cM"
       ],
+      "disabled": true,
       "name": "t:names.hero",
       "settings": {
         "media_type_1": "image",
@@ -1262,7 +1317,7 @@
             "label": "Our story",
             "link": "/pages/about-us",
             "open_in_new_tab": false,
-            "style_class": "button-secondary",
+            "style_class": "button",
             "custom_button_background": "{{ settings.color_palette.foreground }}",
             "custom_button_text": "{{ settings.color_palette.background }}",
             "custom_button_border": "{{ settings.color_palette.background }}",
@@ -1473,6 +1528,7 @@
         "group_Q6JxNp",
         "comparison_slider_YEKHnD"
       ],
+      "disabled": true,
       "name": "t:names.section",
       "settings": {
         "content_direction": "row",
@@ -1617,58 +1673,6 @@
         "border_opacity": 100,
         "border_color": "",
         "border_radius": 0,
-        "padding-block-start": 64,
-        "padding-block-end": 64
-      }
-    },
-    "shop_for": {
-      "type": "collection-links",
-      "blocks": {
-        "link": {
-          "type": "_collection-link",
-          "static": true,
-          "settings": {
-            "show_count": true
-          },
-          "blocks": {
-            "title": {
-              "type": "_inline-collection-title",
-              "static": true,
-              "settings": {
-                "font": "var(--font-heading--family)",
-                "weight": "",
-                "line_height": "normal",
-                "letter_spacing": "loose",
-                "case": "none"
-              },
-              "blocks": {}
-            },
-            "image": {
-              "type": "_image",
-              "static": true,
-              "settings": {
-                "height": "medium",
-                "ratio": "square",
-                "border_radius": 16
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": []
-        }
-      },
-      "name": "t:names.collection_links",
-      "settings": {
-        "collection_list": [
-          "men",
-          "women",
-          "kids"
-        ],
-        "layout": "spotlight",
-        "section_width": "page-width",
-        "alignment": "left",
-        "image_position": "left",
-        "background_color": "{{ settings.color_palette.background }}",
         "padding-block-start": 64,
         "padding-block-end": 64
       }
