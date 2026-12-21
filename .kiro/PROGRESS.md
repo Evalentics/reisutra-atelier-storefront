@@ -3,15 +3,23 @@
 Read this file first when resuming work in a new Kiro session.
 
 ## Branch workflow (agreed with the user)
-- `main`: stable code. Phases 1 to 5 and the logo were merged at `e619935`.
-  Merging into `main` does NOT publish anything; publishing is a separate step.
-- `develop`: the single working branch for all new work.
-- Ask the user before every merge of `develop` into `main`. Propose a merge when a feature
-  is finished, Theme Check passes, and the preview checks pass. Use fast-forward merges.
-- Old branches `phase-1`, `phase-2`, `phase-3-5` were fully merged and deleted.
+- `main`: stable code. All work merged at `f71b3d1`. Merging into `main` does NOT publish anything.
+- `develop` was merged and deleted at the user's request. For the next piece of work, create a
+  new single feature branch from `main` and ask before merging it back.
+- Ask the user before every merge into `main`. Propose a merge when a feature is finished,
+  Theme Check passes, and the preview checks pass. Use fast-forward merges.
+
+## Test theme (unpublished)
+- "Reisutra 2.0 (main f71b3d1)", ID 188336439596, created with `shopify theme push --unpublished`.
+- Preview: https://1ykmyw-x0.myshopify.com/?preview_theme_id=188336439596
+- Editor: https://1ykmyw-x0.myshopify.com/admin/themes/188336439596/editor
+- Verified: home, FAQ and About templates, collection render on it; uploaded files match `main`.
+  Product pages returned 429 (rate limit) to scripted checks; same code renders in the local preview.
+- The user publishes it from Online Store > Themes. Atelier 1.4 (#187120648492) stays as the backup.
+- If changes are made in this theme's editor, pull them into the code before any new push.
 
 ## Current state (last session)
-- Work branch: `develop`. Pushed to GitHub.
+- Branch: `main`. No feature branch open.
 - Merged into `main` with user approval: palette (off-white + charcoal, terracotta accent),
   WhatsApp product-link fix, charcoal logo, and the user's editor edit (hero subtitle colour = color2).
 - Editor changes do NOT sync back automatically. Before every merge, pull the dev theme's JSON
