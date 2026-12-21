@@ -29,7 +29,7 @@
           "blocks": {
             "brand": {
               "type": "group",
-              "name": "Brand and newsletter",
+              "name": "Brand",
               "settings": {
                 "width": "custom",
                 "width_mobile": "fill",
@@ -62,72 +62,11 @@
                     "text_color": "rgba(250,247,242,0.72)"
                   },
                   "blocks": {}
-                },
-                "newsletter_title": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<h2>Join the atelier</h2>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "left",
-                    "type_preset": "h6",
-                    "text_color": "#FAE7CA",
-                    "padding-block-start": 12
-                  },
-                  "blocks": {}
-                },
-                "newsletter_body": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>New drops and early access, straight to your inbox.</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "left",
-                    "type_preset": "paragraph",
-                    "text_color": "rgba(250,247,242,0.72)"
-                  },
-                  "blocks": {}
-                },
-                "newsletter": {
-                  "type": "email-signup",
-                  "name": "t:names.email_signup",
-                  "settings": {
-                    "width": "fill",
-                    "custom_width": 100,
-                    "heading": "",
-                    "heading_text_color": "",
-                    "heading_preset": "h3",
-                    "border_style": "underline",
-                    "input_style": "custom",
-                    "border_width": 1,
-                    "border_radius": 100,
-                    "input_background_color": "rgba(0,0,0,0)",
-                    "input_text_color": "{{ settings.color_palette.background }}",
-                    "input_border_color": "rgba(250,247,242,0.6)",
-                    "input_type_preset": "paragraph",
-                    "style_class": "button-unstyled",
-                    "custom_button_background": "{{ settings.color_palette.foreground }}",
-                    "custom_button_text": "{{ settings.color_palette.background }}",
-                    "custom_button_border": "{{ settings.color_palette.background }}",
-                    "link_text_color": "",
-                    "display_type": "arrow",
-                    "label": "Join",
-                    "integrated_button": false,
-                    "button_type_preset": "paragraph",
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
                 }
               },
               "block_order": [
                 "logo",
-                "tagline",
-                "newsletter_title",
-                "newsletter_body",
-                "newsletter"
+                "tagline"
               ]
             },
             "links": {
@@ -303,52 +242,12 @@
                 "email_icon",
                 "email_label"
               ]
-            },
-            "hours": {
-              "type": "group",
-              "settings": {
-                "width": "fit-content",
-                "width_mobile": "fill",
-                "content_direction": "row",
-                "vertical_on_mobile": false,
-                "horizontal_alignment": "flex-start",
-                "vertical_alignment": "center",
-                "gap": 8
-              },
-              "blocks": {
-                "hours_icon": {
-                  "type": "icon",
-                  "settings": {
-                    "icon": "stopwatch",
-                    "width": 18,
-                    "link": "",
-                    "open_in_new_tab": false
-                  },
-                  "blocks": {}
-                },
-                "hours_label": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>10 AM to 6 PM. We reply within 24 hours.</p>",
-                    "width": "fit-content",
-                    "max_width": "normal",
-                    "alignment": "left",
-                    "type_preset": "paragraph"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "hours_icon",
-                "hours_label"
-              ]
             }
           },
           "block_order": [
             "title",
             "whatsapp",
-            "email",
-            "hours"
+            "email"
           ]
         },
         "trust": {
