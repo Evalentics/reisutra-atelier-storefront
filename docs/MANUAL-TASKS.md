@@ -127,7 +127,12 @@ Tick items as you go. Items marked **(blocks launch)** must be done before we pu
   `reisutra-logo-horizontal-charcoal.png` (upload it first). Keep the cream inverse logo.
 - [ ] Review the new colours in the preview and approve or ask for changes.
 
-## I. Launch (after the above)
+## I. Launch
+
+- [x] **v2.0.0 published** on 2026-12-21 as "Reisutra 2.0 (main f71b3d1)". Atelier 1.4 is the backup.
+  Items above that are still open now affect the live site, so do the launch blockers first.
+
+## I-old. Launch plan (kept for reference)
 
 I'll merge `phase-3-5` into `main`, push it to a new unpublished theme, and you review it there.
 Then you publish it from Online Store > Themes. Your current live theme stays as a backup.

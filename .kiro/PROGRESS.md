@@ -18,8 +18,14 @@ Read this file first when resuming work in a new Kiro session.
 - The user publishes it from Online Store > Themes. Atelier 1.4 (#187120648492) stays as the backup.
 - If changes are made in this theme's editor, pull them into the code before any new push.
 
+## Releases
+- **v2.0.0 (2026-12-21): LIVE.** Theme "Reisutra 2.0 (main f71b3d1)", ID 188336439596, published by
+  the user. Backup: Atelier 1.4 (#187120648492), unpublished. Live theme JSON verified identical to `main`
+  after publishing. Git tag `v2.0.0`, GitHub release, notes in `CHANGELOG.md`.
+- Baseline tag `v1.4-baseline` = commit 7805945 (original pull of Atelier 1.4).
+
 ## Current state (last session)
-- Branch: `main`. No feature branch open.
+- Branch: `main`. No feature branch open. v2.0.0 is live.
 - Merged into `main` with user approval: palette (off-white + charcoal, terracotta accent),
   WhatsApp product-link fix, charcoal logo, and the user's editor edit (hero subtitle colour = color2).
 - Editor changes do NOT sync back automatically. Before every merge, pull the dev theme's JSON
