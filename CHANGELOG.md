@@ -3,6 +3,17 @@
 Versions follow `MAJOR.MINOR.PATCH`. Version 1.4 is the original Atelier theme the shop ran before
 this repository (tagged as the baseline commit `7805945`).
 
+## v2.1.0 (in progress, branch `release-2.1`)
+
+### Shop by wearer
+- Main navigation moves to Men / Women / Kids / Custom Orders. The themes (Otaku, Divine, Origin,
+  Keepsakes) stay as the second layer: collection tiles, filters, and a Collections menu item.
+- Homepage: new "Shop for" tiles (Men, Women, Kids) under the value strip.
+- New `collection.women` template: the standard collection page with a fit tip
+  ("most women choose one size down").
+- Product content: wearer tags. Unisex tees are tagged Men and Women; MAMA Women; DAD Men;
+  kids products Kids. Custom Embroidery stays under Custom Orders.
+
 ## v2.0.0 (2026-12-21)
 
 First release from this repository. Published as the live theme **Reisutra 2.0 (main f71b3d1)**,

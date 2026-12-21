@@ -76,11 +76,13 @@ function seoDescription(p) {
 
 function tags(p) {
   if (p.tags) return p.tags;
+  // Wearer tags (Men, Women, Kids) drive the shop-by-wearer collections.
+  const wearer = p.wearer || [];
   const garment = { OVT: 'Oversized T-Shirt', HST: 'Half-Sleeve T-Shirt', KDT: 'Kids T-Shirt' }[p.type];
   const technique = p.technique === 'Cross-Stitch' ? ['Embroidered', 'Cross-Stitch'] : [p.technique];
   const fabric = p.kids ? (pick(p, 'fabric', null) ? '180 GSM Cotton' : null) : '240 GSM French Terry Cotton';
   // The category tag and "Fresh Off the Loom" drive the automated collections.
-  return [p.category, p.freshOffTheLoom ? 'Fresh Off the Loom' : null, garment, ...technique, fabric, p.kids ? 'Kids' : 'Unisex', p.personalised ? 'Personalised' : null].filter(Boolean);
+  return [...new Set([p.category, p.freshOffTheLoom ? 'Fresh Off the Loom' : null, garment, ...technique, fabric, p.kids ? 'Kids' : 'Unisex', ...wearer, p.personalised ? 'Personalised' : null].filter(Boolean))];
 }
 
 const colourName = (v) => String(v).split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');

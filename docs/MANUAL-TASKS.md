@@ -127,6 +127,27 @@ Tick items as you go. Items marked **(blocks launch)** must be done before we pu
   `reisutra-logo-horizontal-charcoal.png` (upload it first). Keep the cream inverse logo.
 - [ ] Review the new colours in the preview and approve or ask for changes.
 
+## v2.1 Shop by wearer (do these in the admin; no CSV import needed)
+
+- [ ] **Tag products** (Products, then filter, select all, More actions > Add tags):
+  1. Filter Tagged with `Unisex`, select all, add tags `Men, Women` (18 products incl. MAMA and DAD).
+  2. MAMA Keepsake: remove tag `Men`. DAD Keepsake Varsity: remove tag `Women`.
+  3. Kids products already have the `Kids` tag. Nothing to do.
+- [ ] **Create 3 automated collections** with these exact handles (the homepage tiles use them):
+  | Title | Handle | Condition |
+  |---|---|---|
+  | Men | `men` | Tag is equal to `Men` |
+  | Women | `women` | Tag is equal to `Women` |
+  | Kids | `kids` | Tag is equal to `Kids` |
+  Add a collection image to each. On **Women**, set Theme template to **women**.
+  Sort: Men and Women "Manually", with DAD first on Men and MAMA first on Women.
+- [ ] **Main menu** (Online Store > Navigation > Main menu): Men, Women, Kids, Custom Orders
+  (-> Custom Embroidery), Collections (with Otaku, Divine, Origin, Keepsakes, Fresh Off the Loom
+  nested under it), About, FAQ.
+- [ ] **Filters** (Search & Discovery app > Filters): add a Tag filter limited to Otaku, Divine,
+  Origin, Keepsakes, so the Men and Women pages can be filtered by theme. Keep Size and Colour.
+- [ ] Tell me when done. I'll check the "Shop for" tiles and pages, then ask to merge `release-2.1`.
+
 ## I. Launch
 
 - [x] **v2.0.0 published** on 2026-12-21 as "Reisutra 2.0 (main f71b3d1)". Atelier 1.4 is the backup.

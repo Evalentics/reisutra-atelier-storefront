@@ -33,7 +33,11 @@
         "7": "Lilac oversized T-shirt with Naruto ramen embroidery on the chest",
         "8": "Lilac Naruto ramen embroidered T-shirt on a hanger outdoors",
         "9": "Close-up of the Naruto ramen embroidery on off-white, rust, black, and lilac"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "anya-peekaboo-embroidered-oversized-t-shirt",
@@ -54,7 +58,11 @@
         "4": "Close-up of the Anya Forger embroidery on black",
         "5": "Off-white oversized T-shirt with Anya Forger torn-paper embroidery",
         "6": "Close-up of the Anya Forger embroidery on off-white"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "zenitsu-embroidered-oversized-t-shirt",
@@ -78,7 +86,11 @@
         "7": "Off-white Zenitsu embroidered T-shirt on a hanger outdoors",
         "8": "Man wearing the black Zenitsu embroidered oversized T-shirt",
         "9": "Oversized T-shirt size chart with chest, body length, and sleeve length"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "mrityunjay-embroidered-oversized-t-shirt",
@@ -102,7 +114,11 @@
         "6": "Black oversized T-shirt with cream Trishul and Mrityunjay embroidery",
         "7": "Man wearing the black Mrityunjay Trishul embroidered oversized T-shirt",
         "8": "Oversized T-shirt size chart with chest, body length, and sleeve length"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "suryaputra-embroidered-oversized-t-shirt",
@@ -125,7 +141,11 @@
         "5": "Off-white oversized T-shirt with red sun and gold Suryaputra embroidery",
         "6": "Off-white Suryaputra embroidered T-shirt on a hanger outdoors",
         "7": "Oversized T-shirt size chart with chest, body length, and sleeve length"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "icarus-halo-embroidered-oversized-t-shirt-v2",
@@ -154,7 +174,11 @@
         "11": "Icarus Halo T-shirt front and back embroidery in off-white, rust, black, and lilac",
         "12": "Icarus Halo T-shirt front and back embroidery in off-white, rust, black, and lilac",
         "13": "Oversized T-shirt size chart with chest, body length, and sleeve length"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "great-wave-embroidered-oversized-t-shirt",
@@ -177,7 +201,11 @@
         "6": "Off-white oversized T-shirt with Great Wave embroidery on the chest",
         "7": "Off-white Great Wave embroidered T-shirt on a hanger outdoors",
         "8": "Oversized T-shirt size chart with chest, body length, and sleeve length"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "northern-lights-lighthouse-embroidered-tee",
@@ -197,7 +225,11 @@
         "3": "Lilac oversized T-shirt with northern lights lighthouse embroidery on the chest",
         "4": "Off-white oversized T-shirt with northern lights lighthouse embroidery on the chest",
         "5": "Rust oversized T-shirt with northern lights lighthouse embroidery on the chest"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "camp-under-the-stars-premium-embroidered-terry-cotton-t-shirt-navy-blue",
@@ -222,7 +254,11 @@
         "8": "Rust Camp Under the Stars T-shirt on a hanger outdoors",
         "9": "Oversized T-shirt size chart with chest, body length, and sleeve length",
         "10": "Close-up of the embroidered tent, campfire, pine trees, and moon"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "serenity-flight-embroidered-oversized-t-shirt",
@@ -247,7 +283,11 @@
         "8": "Close-up of a blue swallow embroidered on the chest",
         "9": "Close-up of the blue swallow embroidery with spread wings",
         "10": "Oversized T-shirt size chart with chest, body length, and sleeve length"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "swan-lake-cross-stitch-embroidered-oversized-t-shirt",
@@ -271,7 +311,11 @@
         "7": "Black oversized T-shirt with Swan Lake cross-stitch embroidery on the chest",
         "8": "Off-white oversized T-shirt with Swan Lake cross-stitch embroidery on the chest",
         "9": "Oversized T-shirt size chart with chest, body length, and sleeve length"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "origami-crane-boat-embroidered-half-sleeve-tee",
@@ -294,7 +338,11 @@
         "6": "Black half-sleeve T-shirt with origami icon embroidery across the chest",
         "7": "Black origami embroidered T-shirt on a hanger outdoors",
         "8": "Oversized T-shirt size chart with chest, body length, and sleeve length"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "dhairyam-the-courage-within-embroidered-oversized-black-t-shirt",
@@ -314,7 +362,11 @@
         "2": "Lilac oversized T-shirt with a red heart in a jar and Dhairyam embroidery",
         "3": "Rust oversized T-shirt with a red heart in a jar and Dhairyam embroidery",
         "4": "Off-white oversized T-shirt with a red heart in a jar and Dhairyam embroidery"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "wolves-among-sheep-black-embroidered-oversized-t-shirt",
@@ -337,7 +389,11 @@
         "6": "Rust oversized T-shirt with Wolves Among Sheep embroidery",
         "7": "Rust Wolves Among Sheep T-shirt on a hanger outdoors",
         "8": "Oversized T-shirt size chart with chest, body length, and sleeve length"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "cream-drumstick-embroidered-oversized-t-shirt",
@@ -360,7 +416,11 @@
         "6": "Front of the black T-shirt with a drum-kit heartbeat line embroidery",
         "7": "Back of the lilac T-shirt with a fist gripping drumsticks embroidery",
         "8": "Front of the lilac T-shirt with a drum-kit heartbeat line embroidery"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "colourpop-frenchie-embroidered-t-shirt",
@@ -377,7 +437,11 @@
       "alt": {
         "1": "Off-white oversized T-shirt with a colourful French bulldog embroidery",
         "2": "Close-up of the French bulldog embroidery in navy, lilac, green, and red thread"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "mama-oversized-embroidered-t-shirt",
@@ -403,7 +467,10 @@
         "6": "Rust MAMA appliqué T-shirt on a hanger outdoors",
         "7": "Off-white oversized T-shirt with MAMA appliqué letters and Since 2025",
         "8": "Off-white MAMA appliqué T-shirt on a hanger outdoors"
-      }
+      },
+      "wearer": [
+        "Women"
+      ]
     },
     {
       "handle": "custom-baby-clothing-keepsake-varsity-t-shirt-personalised-dad",
@@ -425,7 +492,10 @@
         "2": "Off-white oversized T-shirt with varsity DAD appliqué and Since 2025",
         "3": "Rust oversized T-shirt with varsity DAD appliqué and Since 2025",
         "4": "Folded black T-shirt beside cream baby clothes used for the appliqué"
-      }
+      },
+      "wearer": [
+        "Men"
+      ]
     },
     {
       "handle": "custom-cat-portrait-embroidered-t-shirt",
@@ -444,7 +514,11 @@
       "alt": {
         "1": "Off-white oversized T-shirt with an embroidered cat portrait in a red heart",
         "2": "Customer's cat photo beside the finished embroidered cat portrait"
-      }
+      },
+      "wearer": [
+        "Men",
+        "Women"
+      ]
     },
     {
       "handle": "personalized-kids-gifts-custom-embroidery-thoughtful-keepsakes",
@@ -471,7 +545,10 @@
         "2": "Reisutra gift box tied with a brown satin ribbon",
         "3": "Black kids T-shirt embroidered with Big Brother and a personalised name",
         "4": "Personalised Big Brother T-shirt packed in a Reisutra gift box"
-      }
+      },
+      "wearer": [
+        "Kids"
+      ]
     },
     {
       "handle": "kids-christmas-t-shirt",
@@ -497,7 +574,10 @@
         "4": "Black kids T-shirt with Winnie the Pooh Christmas embroidery",
         "5": "White kids T-shirt with a Christmas teddy bear and stars embroidery",
         "6": "Black kids T-shirt with a rocking horse embroidery"
-      }
+      },
+      "wearer": [
+        "Kids"
+      ]
     },
     {
       "handle": "custom-embroidery",
@@ -538,7 +618,8 @@
         "1": "Customer's cat photo beside the finished embroidered cat portrait on an off-white T-shirt",
         "2": "Kids denim dress with a personalised name and pet portrait appliqué",
         "3": "Reisutra gift box tied with a brown satin ribbon"
-      }
+      },
+      "wearer": []
     }
   ],
   "unchanged": {

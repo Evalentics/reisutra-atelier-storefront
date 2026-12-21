@@ -25,7 +25,16 @@ Read this file first when resuming work in a new Kiro session.
 - Baseline tag `v1.4-baseline` = commit 7805945 (original pull of Atelier 1.4).
 
 ## Current state (last session)
-- Branch: `main`. No feature branch open. v2.0.0 is live.
+- v2.0.0 is live. Product import `import-3-sizes-and-content.csv` was imported (verified on the store).
+- Feature branch `release-2.1` (from `main` at v2.0.0): shop by wearer.
+  - Done in code: wearer tags in `docs/product-content.json`, homepage `shop_for` section
+    (collections `men`, `women`, `kids`), `templates/collection.women.json` with a fit tip.
+  - Waiting on the user (see "v2.1" in `docs/MANUAL-TASKS.md`): bulk tags, 3 collections with those
+    handles, main menu, filters. Tags are applied with admin bulk actions, not a CSV, to avoid
+    re-importing photos.
+  - After that: verify tiles in the preview, ask to merge into `main`, push unpublished
+    "Reisutra 2.1", tag `v2.1.0`, release.
+- Photo clean-up (flat lays only, remove hanger and model shots): ON HOLD by the user.
 - Merged into `main` with user approval: palette (off-white + charcoal, terracotta accent),
   WhatsApp product-link fix, charcoal logo, and the user's editor edit (hero subtitle colour = color2).
 - Editor changes do NOT sync back automatically. Before every merge, pull the dev theme's JSON

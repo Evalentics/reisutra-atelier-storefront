@@ -21,7 +21,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Otaku
 - **SEO title** (53 chars): Naruto Ramen Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (136 chars): Naruto ramen embroidered oversized T-shirt in 240 GSM French terry cotton. Threadwork that won't crack or fade. Free shipping over ₹999.
-- **Tags:** Otaku, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Otaku, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Men, Women
 - **Description:** 108 words
 
 > Bring a little ninja energy to everyday wear. Naruto, mid-bowl of his favourite ramen, is embroidered at the centre of the chest in bright, detailed threadwork, made for fans who like their anime stitched, not printed.
@@ -56,7 +56,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Otaku
 - **SEO title** (52 chars): Anya Forger Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (134 chars): Anya Forger embroidered oversized T-shirt in 240 GSM French terry cotton. Spy x Family threadwork that lasts. Free shipping over ₹999.
-- **Tags:** Otaku, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Otaku, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Men, Women
 - **Description:** 94 words
 
 > A little Anya, a lot of personality. Spy x Family's favourite telepath peeks out from a torn-paper frame, stitched in playful, textured detail.
@@ -88,7 +88,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Otaku
 - **SEO title** (48 chars): Zenitsu Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (130 chars): Zenitsu embroidered oversized T-shirt in 240 GSM French terry cotton. Demon Slayer threadwork that lasts. Free shipping over ₹999.
-- **Tags:** Otaku, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Otaku, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Men, Women
 - **Description:** 100 words
 
 > Unleash the lightning. Zenitsu Agatsuma strikes his Thunder Breathing stance in rich, multi-layered embroidery, with every crackle of lightning and fold of his haori picked out in thread.
@@ -123,7 +123,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Divine
 - **SEO title** (59 chars): Mrityunjay Trishul Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (124 chars): Mrityunjay Trishul embroidered oversized T-shirt in 240 GSM French terry cotton. Raised threadwork. Free shipping over ₹999.
-- **Tags:** Divine, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Divine, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Men, Women
 - **Description:** 112 words
 
 > Strength, stitched. The sacred Trishul and the word "मृत्युंजय" are embroidered in raised thread on the chest, for a piece that feels as powerful as it looks.
@@ -160,7 +160,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Divine
 - **SEO title** (51 chars): Suryaputra Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (122 chars): Suryaputra embroidered oversized T-shirt in 240 GSM French terry cotton. Red and gold threadwork. Free shipping over ₹999.
-- **Tags:** Divine, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Divine, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Men, Women
 - **Description:** 115 words
 
 > Carry the light of the sun. A stylised sun and the word "सूर्यपुत्र" glow on the chest in rich red and metallic gold thread.
@@ -196,7 +196,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Divine
 - **SEO title** (52 chars): Icarus Halo Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (126 chars): Icarus Halo embroidered oversized T-shirt in 240 GSM French terry cotton. Fine monochrome threadwork. Free shipping over ₹999.
-- **Tags:** Divine, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Divine, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Men, Women
 - **Description:** 129 words
 
 > A little mythology for every day. A winged Icarus falls across the front in fine monochrome thread, and a small Icarus in a golden halo sits at the back of the neck.
@@ -238,7 +238,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Origin
 - **SEO title** (51 chars): Great Wave Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (128 chars): Great Wave embroidered oversized T-shirt in 240 GSM French terry cotton. Ukiyo-e art in layered thread. Free shipping over ₹999.
-- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Men, Women
 - **Description:** 97 words
 
 > Calm sky, rising wave. Inspired by Japanese ukiyo-e art, this wave is built in layered, directional thread that gives the water real movement.
@@ -272,7 +272,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Origin
 - **SEO title** (53 chars): Northern Lights Lighthouse Embroidered Tee | Reisutra
 - **SEO description** (133 chars): Northern Lights lighthouse embroidered oversized T-shirt in 240 GSM French terry cotton. Layered threadwork. Free shipping over ₹999.
-- **Tags:** Origin, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Men, Women
 - **Description:** 99 words
 
 > Where the sky glows and the light keeps watch. A lone lighthouse stands on a rocky shore as the northern lights ripple overhead, every part stitched with its own texture.
@@ -303,7 +303,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Origin
 - **SEO title** (47 chars): Camp Under the Stars Embroidered Tee | Reisutra
 - **SEO description** (137 chars): Camp Under the Stars embroidered oversized T-shirt in 240 GSM French terry cotton. Outdoor scene in rich thread. Free shipping over ₹999.
-- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Men, Women
 - **Description:** 98 words
 
 > Adventure, stitched into every thread. Pine trees, a cosy tent, a glowing campfire, and a moonlit sky capture the magic of a quiet night outdoors.
@@ -339,7 +339,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Origin
 - **SEO title** (56 chars): Serenity Flight Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (127 chars): Serenity Flight embroidered oversized T-shirt in 240 GSM French terry cotton. Blue swallow threadwork. Free shipping over ₹999.
-- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Men, Women
 - **Description:** 86 words
 
 > Step into calm. A flight of swallows glides across the chest in layered shades of blue: light, graceful, and full of movement.
@@ -375,7 +375,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Origin
 - **SEO title** (49 chars): Swan Lake Cross-Stitch Embroidered Tee | Reisutra
 - **SEO description** (131 chars): Swan Lake cross-stitch embroidered oversized T-shirt in 240 GSM French terry cotton. Classic cross-stitch. Free shipping over ₹999.
-- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, Cross-Stitch, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, Cross-Stitch, 240 GSM French Terry Cotton, Unisex, Men, Women
 - **Description:** 97 words
 
 > Quiet water, soft feathers, stitched one X at a time. The whole scene is built from tiny cross-stitches, for a look that feels nostalgic and modern at once.
@@ -410,7 +410,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Origin
 - **SEO title** (52 chars): Origami Crane & Boat Embroidered Half-Sleeve T-Shirt
 - **SEO description** (130 chars): Origami crane & boat embroidered half-sleeve T-shirt in 240 GSM French terry cotton. Textured threadwork. Free shipping over ₹999.
-- **Tags:** Origin, Fresh Off the Loom, Half-Sleeve T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Fresh Off the Loom, Half-Sleeve T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Men, Women
 - **Description:** 97 words
 
 > Fold. Stitch. Wear. Inspired by the quiet art of paper folding, four origami icons are embroidered in a cross-hatch fill that gives every fold real texture.
@@ -444,7 +444,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Origin
 - **SEO title** (49 chars): Dhairyam Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (122 chars): Dhairyam embroidered oversized T-shirt in 240 GSM French terry cotton. Heart-in-a-jar threadwork. Free shipping over ₹999.
-- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Men, Women
 - **Description:** 119 words
 
 > Some strengths are built quietly. A red anatomical heart, kept safe in a glass jar, sits beside the Sanskrit word "धैर्यम्", a reminder to protect your heart and keep your courage close.
@@ -477,7 +477,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Origin
 - **SEO title** (59 chars): Wolves Among Sheep Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (132 chars): Wolves Among Sheep embroidered oversized T-shirt in 240 GSM French terry cotton. Bold statement threadwork. Free shipping over ₹999.
-- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Men, Women
 - **Description:** 81 words
 
 > Stand apart from the flock. A single red wolf among white sheep, with bold lettering above, for those who'd rather lead than follow.
@@ -511,7 +511,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Keepsakes
 - **SEO title** (52 chars): Beat Keeper Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (133 chars): Beat Keeper drummer embroidered oversized T-shirt in 240 GSM French terry cotton. Front and back threadwork. Free shipping over ₹999.
-- **Tags:** Keepsakes, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Keepsakes, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Men, Women
 - **Description:** 95 words
 
 > Keep the beat alive. Made for drummers, musicians, and anyone who lives by the rhythm, with embroidery on both the front and the back.
@@ -545,7 +545,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Origin
 - **SEO title** (59 chars): Colourpop Frenchie Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (139 chars): Colourpop Frenchie embroidered oversized T-shirt in 240 GSM French terry cotton. Expressive, colourful threadwork. Free shipping over ₹999.
-- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Men, Women
 - **Description:** 89 words
 
 > Art meets streetwear. This Frenchie portrait mixes loose, expressive stitching with bright pops of colour, for a tee that says a lot without a word.
@@ -573,7 +573,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Keepsakes
 - **SEO title** (51 chars): MAMA Keepsake Appliqué Oversized T-Shirt | Reisutra
 - **SEO description** (128 chars): MAMA keepsake appliqué oversized T-shirt in 240 GSM French terry cotton. Made from your baby's clothes. Free shipping over ₹999.
-- **Tags:** Keepsakes, Oversized T-Shirt, Appliqué, 240 GSM French Terry Cotton, Unisex, Personalised
+- **Tags:** Keepsakes, Oversized T-Shirt, Appliqué, 240 GSM French Terry Cotton, Unisex, Women, Personalised
 - **Description:** 138 words
 
 > Not just a T-shirt: a piece of your little one's story. The bold MAMA letters are made from your baby's outgrown clothes, giving those tiny outfits a new life you can wear every day.
@@ -610,7 +610,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Keepsakes
 - **SEO title** (58 chars): DAD Keepsake Varsity Appliqué Oversized T-Shirt | Reisutra
 - **SEO description** (135 chars): DAD keepsake varsity appliqué oversized T-shirt in 240 GSM French terry cotton. Made from your baby's clothes. Free shipping over ₹999.
-- **Tags:** Keepsakes, Fresh Off the Loom, Oversized T-Shirt, Appliqué, 240 GSM French Terry Cotton, Unisex, Personalised
+- **Tags:** Keepsakes, Fresh Off the Loom, Oversized T-Shirt, Appliqué, 240 GSM French Terry Cotton, Unisex, Men, Personalised
 - **Description:** 122 words
 
 > Some little clothes hold the biggest memories. We turn your baby's outgrown outfits into varsity-style DAD letters, so every letter carries a piece of your family's story.
@@ -643,7 +643,7 @@ Generated from `docs/product-content.json`. 22 products.
 - **Category:** Keepsakes
 - **SEO title** (60 chars): Custom Cat Portrait Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (132 chars): Custom cat portrait embroidered oversized T-shirt in 240 GSM French terry cotton. Stitched from your photo. Free shipping over ₹999.
-- **Tags:** Keepsakes, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Personalised
+- **Tags:** Keepsakes, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Men, Women, Personalised
 - **Description:** 122 words
 
 > A little love, stitched forever. We embroider your cat's portrait from your own photo, so you can keep your companion close every day.
