@@ -257,7 +257,7 @@
                         "answer_6": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Shipping is free on orders above ₹999. Orders below ₹999 have a shipping fee of [₹ AMOUNT], shown at checkout.</p>",
+                            "text": "<p>Within India, shipping is free on orders above ₹999. Orders below ₹999 have a flat shipping fee of ₹99. For international orders, the shipping cost is shown at checkout.</p>",
                             "width": "100%",
                             "max_width": "normal",
                             "alignment": "left",
@@ -296,7 +296,7 @@
                         "answer_7": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Ready-to-wear orders are dispatched within [X] business days. Custom pieces take [X] business days to stitch after you approve your mockup. Delivery usually takes [X] to [X] business days after dispatch, depending on your location.</p>",
+                            "text": "<p>Ready-to-wear orders are dispatched within 2 to 3 business days. Custom pieces take 5 to 7 business days to stitch after you approve your mockup, and are then dispatched. Within India, delivery usually takes 3 to 7 business days after dispatch. International delivery times are shown at checkout.</p>",
                             "width": "100%",
                             "max_width": "normal",
                             "alignment": "left",
@@ -361,12 +361,92 @@
                       "block_order": [
                         "answer_8"
                       ]
+                    },
+                    "faq_international": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "Do you ship outside India?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_6_intl": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Yes, we ship internationally. Shipping costs and delivery times are shown at checkout. Customs duties and import taxes, if any, are paid by the customer.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_6_intl"
+                      ]
+                    },
+                    "faq_damaged": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "What if my parcel arrives damaged?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_6_damaged": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Please contact us within 48 hours of delivery with clear photos of the parcel and the product, and we’ll make it right. See our <a href=\"/pages/return-exchange-amp-refund\">exchange &amp; refund policy</a>.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_6_damaged"
+                      ]
                     }
                   },
                   "block_order": [
                     "row_9_0",
                     "row_10_1",
-                    "row_11_2"
+                    "row_11_2",
+                    "faq_international",
+                    "faq_damaged"
                   ]
                 }
               },
@@ -1047,7 +1127,7 @@
                 "body": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>We’re available 10 AM to 6 PM and aim to reply within 24 hours.</p>",
+                    "text": "<p>We aim to reply within 24 hours.</p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
