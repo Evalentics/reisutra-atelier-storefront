@@ -5,8 +5,8 @@ Read this file first when resuming work in a new Kiro session.
 ## Branch workflow (agreed with the user)
 - `main`: stable code. Everything through v2.2.0 is merged (main at 1074601, tag `v2.2.0` at 7950078).
   Merging into `main` does NOT publish anything.
-- **Current working branch: `release-2.3`** (created from `main` at 1074601 for the next work).
-  `release-2.1`, `develop`, and the phase branches were fully merged and deleted.
+- **Current working branch: `release-2.4`** (created from `main` at 64d8cdd, after v2.3.0).
+  `release-2.3`, `release-2.1`, `develop`, and the phase branches were fully merged and deleted.
 - One feature branch at a time. Ask the user before every merge into `main`. Propose a merge when
   the work is finished, Theme Check and `tools/check-schema-values.js` pass, and the preview checks
   pass. Use fast-forward merges. When the user asks, delete the merged branch and start a new one.
@@ -21,7 +21,7 @@ Read this file first when resuming work in a new Kiro session.
   `shopify theme publish --force` at the user's request, after confirming its JSON,
   `assets/app-links.js`, and `layout/theme.liquid` were identical to the phone-tested qa-2.3.
   Public site verified served by 188347220268. Rollback: publish Reisutra 2.2 (188346040620).
-  Branch `release-2.3` still exists, level with `main`.
+  Branch `release-2.3` was then deleted; `release-2.4` is the new working branch.
 - Reisutra 2.2 (188346040620) was live before v2.3.0.
 - **QA build qa-2.3:** unpublished theme "qa-2.3", ID 188346827052, from `release-2.3` at 17a8133
   (git tag `qa-2.3`). Only change vs live: app links open in the same tab on phones
@@ -95,7 +95,7 @@ Read this file first when resuming work in a new Kiro session.
 - User will review all phases at once. Their to-do list: `docs/MANUAL-TASKS.md`.
 - Live theme untouched. Nothing published.
 - Local preview server stops when Kiro restarts. Start it again with the command under "Local preview".
-- To resume: `git checkout release-2.3`, start the preview, then continue from `docs/MANUAL-TASKS.md`.
+- To resume: `git checkout release-2.4`, start the preview, then continue from `docs/MANUAL-TASKS.md`.
 - Publishing plan once approved: merge the feature branch into `main`, then
   `shopify theme push --unpublished` to a NEW theme for a final check, then publish from the admin.
   Never push directly to the live theme ID.
