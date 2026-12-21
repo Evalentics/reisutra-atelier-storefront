@@ -48,6 +48,13 @@ Read this file first when resuming work in a new Kiro session.
     products in Fresh off the loom, custom order image linked to Custom Embroidery, solid Our story
     button) were pulled into `release-2.1` at 8d4d19a. Branch JSON = live theme JSON (103 files).
     Next: ask to merge `release-2.1` into `main`, tag `v2.1.0`, GitHub release.
+  - **Footer redesign (on `release-2.1`, after qa-2.1; NOT live, NOT merged; user said don't merge yet):**
+    charcoal footer built from theme blocks in `sections/footer-group.json`; logo section disabled.
+    Store menus footer-shop, footer-collections, footer-help were created (unused by the live theme).
+    Defaults chosen because the user skipped the questions: no address shown (open item), hours
+    "10 AM to 6 PM" (no days), newsletter kept, charcoal colour.
+  - Always run `node tools/check-schema-values.js . sections/footer-group.json` (or any changed
+    JSON) before pushing: Shopify rejects out-of-step range values that Theme Check misses.
   - After that: verify tiles in the preview, ask to merge into `main`, push unpublished
     "Reisutra 2.1", tag `v2.1.0`, release.
 - Photo clean-up (flat lays only, remove hanger and model shots): ON HOLD by the user.

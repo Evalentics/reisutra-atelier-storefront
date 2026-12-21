@@ -5,6 +5,15 @@ this repository (tagged as the baseline commit `7805945`).
 
 ## v2.1.0 (in progress, branch `release-2.1`)
 
+### Footer (after qa-2.1)
+- New charcoal footer: cream logo and tagline, "Join the atelier" newsletter, Shop / Collections /
+  Help menus (collapsible on mobile), Talk to us (WhatsApp, email, hours), promises with payment
+  icons, and the copyright, policy, and social row. The large logo section is disabled.
+- New store menus `footer-shop`, `footer-collections`, `footer-help` (created with
+  `tools/footer-menus-2.1.js`). FAQ and Shipping links are added once those pages exist.
+- `tools/check-schema-values.js` validates range and select values in theme JSON, which Theme Check
+  does not catch but Shopify rejects on upload.
+
 ### Shop by wearer
 - Main navigation moves to Men / Women / Kids / Custom Orders. The themes (Otaku, Divine, Origin,
   Keepsakes) stay as the second layer: collection tiles, filters, and a Collections menu item.
