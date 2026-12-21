@@ -37,18 +37,18 @@
           "type": "_product-media-gallery",
           "static": true,
           "settings": {
-            "media_presentation": "grid",
+            "media_presentation": "carousel",
             "media_columns": "one",
             "image_gap": 0,
             "large_first_image": false,
             "icons_style": "arrow",
-            "slideshow_controls_style": "counter",
-            "slideshow_mobile_controls_style": "counter",
+            "slideshow_controls_style": "thumbnails",
+            "slideshow_mobile_controls_style": "dots",
             "thumbnail_position": "left",
-            "thumbnail_width": 57,
+            "thumbnail_width": 64,
             "thumbnail_radius": 0,
             "aspect_ratio": "1/1.25",
-            "constrain_to_viewport": false,
+            "constrain_to_viewport": true,
             "media_fit": "cover",
             "media_radius": 0,
             "extend_media": true,
@@ -488,177 +488,382 @@
             },
             "trust_strip": {
               "type": "group",
-              "name": "Trust strip",
               "settings": {
-                "content_direction": "column",
-                "gap": 10,
                 "width": "fill",
                 "width_mobile": "fill",
+                "content_direction": "column",
+                "gap": 10,
                 "padding-block-start": 4,
-                "padding-block-end": 16
+                "padding-block-end": 12
               },
               "blocks": {
-                "trust_shipping": {
+                "row_1": {
                   "type": "group",
                   "settings": {
+                    "width": "fill",
+                    "width_mobile": "fill",
                     "content_direction": "row",
                     "vertical_on_mobile": false,
-                    "horizontal_alignment": "flex-start",
-                    "vertical_alignment": "center",
-                    "gap": 10,
-                    "width": "fill",
-                    "width_mobile": "fill"
+                    "horizontal_alignment": "space-between",
+                    "vertical_alignment": "flex-start",
+                    "align_baseline": false,
+                    "gap": 10
                   },
                   "blocks": {
-                    "icon": {
-                      "type": "icon",
+                    "a": {
+                      "type": "group",
                       "settings": {
-                        "icon": "truck",
-                        "width": 20
+                        "width": "fill",
+                        "width_mobile": "fill",
+                        "content_direction": "column",
+                        "horizontal_alignment_flex_direction_column": "flex-start",
+                        "vertical_alignment_flex_direction_column": "flex-start",
+                        "gap": 6,
+                        "height": "fill",
+                        "background_color": "{{ settings.color_palette.color2 }}",
+                        "border_radius": 6,
+                        "padding-block-start": 14,
+                        "padding-block-end": 14,
+                        "padding-inline-start": 14,
+                        "padding-inline-end": 14
                       },
-                      "blocks": {}
+                      "blocks": {
+                        "icon": {
+                          "type": "icon",
+                          "settings": {
+                            "icon": "truck",
+                            "width": 22
+                          },
+                          "blocks": {}
+                        },
+                        "title": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p><strong>Complimentary Shipping</strong></p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-body--family)",
+                            "font_size": "0.875rem",
+                            "line_height": "normal",
+                            "padding-block-start": 4
+                          },
+                          "blocks": {}
+                        },
+                        "body": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Enjoy free shipping on orders above ₹999.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-body--family)",
+                            "font_size": "0.75rem",
+                            "line_height": "normal"
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "icon",
+                        "title",
+                        "body"
+                      ]
                     },
-                    "text": {
-                      "type": "text",
+                    "b": {
+                      "type": "group",
                       "settings": {
-                        "text": "<p>Free shipping on orders above ₹999</p>",
-                        "width": "100%",
-                        "type_preset": "paragraph",
-                        "alignment": "left"
+                        "width": "fill",
+                        "width_mobile": "fill",
+                        "content_direction": "column",
+                        "horizontal_alignment_flex_direction_column": "flex-start",
+                        "vertical_alignment_flex_direction_column": "flex-start",
+                        "gap": 6,
+                        "height": "fill",
+                        "background_color": "{{ settings.color_palette.color2 }}",
+                        "border_radius": 6,
+                        "padding-block-start": 14,
+                        "padding-block-end": 14,
+                        "padding-inline-start": 14,
+                        "padding-inline-end": 14
                       },
-                      "blocks": {}
+                      "blocks": {
+                        "b_icon": {
+                          "type": "icon",
+                          "settings": {
+                            "icon": "return",
+                            "width": 22
+                          },
+                          "blocks": {}
+                        },
+                        "b_title": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p><strong>Shop With Confidence</strong></p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-body--family)",
+                            "font_size": "0.875rem",
+                            "line_height": "normal",
+                            "padding-block-start": 4
+                          },
+                          "blocks": {}
+                        },
+                        "b_body": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Easy 7-day exchanges for a worry-free experience.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-body--family)",
+                            "font_size": "0.75rem",
+                            "line_height": "normal"
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "b_icon",
+                        "b_title",
+                        "b_body"
+                      ]
                     }
                   },
                   "block_order": [
-                    "icon",
-                    "text"
+                    "a",
+                    "b"
                   ]
                 },
-                "trust_returns": {
+                "row_2": {
                   "type": "group",
                   "settings": {
+                    "width": "fill",
+                    "width_mobile": "fill",
                     "content_direction": "row",
                     "vertical_on_mobile": false,
-                    "horizontal_alignment": "flex-start",
-                    "vertical_alignment": "center",
-                    "gap": 10,
-                    "width": "fill",
-                    "width_mobile": "fill"
+                    "horizontal_alignment": "space-between",
+                    "vertical_alignment": "flex-start",
+                    "align_baseline": false,
+                    "gap": 10
                   },
                   "blocks": {
-                    "trust_returns_icon": {
-                      "type": "icon",
+                    "row_2_a": {
+                      "type": "group",
                       "settings": {
-                        "icon": "return",
-                        "width": 20
+                        "width": "fill",
+                        "width_mobile": "fill",
+                        "content_direction": "column",
+                        "horizontal_alignment_flex_direction_column": "flex-start",
+                        "vertical_alignment_flex_direction_column": "flex-start",
+                        "gap": 6,
+                        "height": "fill",
+                        "background_color": "{{ settings.color_palette.color2 }}",
+                        "border_radius": 6,
+                        "padding-block-start": 14,
+                        "padding-block-end": 14,
+                        "padding-inline-start": 14,
+                        "padding-inline-end": 14
                       },
-                      "blocks": {}
+                      "blocks": {
+                        "row_2_a_icon": {
+                          "type": "icon",
+                          "settings": {
+                            "icon": "lock",
+                            "width": 22
+                          },
+                          "blocks": {}
+                        },
+                        "row_2_a_title": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p><strong>Safe & Secure Checkout</strong></p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-body--family)",
+                            "font_size": "0.875rem",
+                            "line_height": "normal",
+                            "padding-block-start": 4
+                          },
+                          "blocks": {}
+                        },
+                        "row_2_a_body": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Pay securely with UPI, cards and net banking.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-body--family)",
+                            "font_size": "0.75rem",
+                            "line_height": "normal"
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "row_2_a_icon",
+                        "row_2_a_title",
+                        "row_2_a_body"
+                      ]
                     },
-                    "trust_returns_text": {
-                      "type": "text",
+                    "row_2_b": {
+                      "type": "group",
                       "settings": {
-                        "text": "<p>Easy 7-day exchanges</p>",
-                        "width": "100%",
-                        "type_preset": "paragraph",
-                        "alignment": "left"
+                        "width": "fill",
+                        "width_mobile": "fill",
+                        "content_direction": "column",
+                        "horizontal_alignment_flex_direction_column": "flex-start",
+                        "vertical_alignment_flex_direction_column": "flex-start",
+                        "gap": 6,
+                        "height": "fill",
+                        "background_color": "{{ settings.color_palette.color2 }}",
+                        "border_radius": 6,
+                        "padding-block-start": 14,
+                        "padding-block-end": 14,
+                        "padding-inline-start": 14,
+                        "padding-inline-end": 14
                       },
-                      "blocks": {}
+                      "blocks": {
+                        "row_2_b_icon": {
+                          "type": "icon",
+                          "settings": {
+                            "icon": "heart",
+                            "width": 22
+                          },
+                          "blocks": {}
+                        },
+                        "row_2_b_title": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p><strong>Crafted, Never Printed</strong></p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-body--family)",
+                            "font_size": "0.875rem",
+                            "line_height": "normal",
+                            "padding-block-start": 4
+                          },
+                          "blocks": {}
+                        },
+                        "row_2_b_body": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Every design is brought to life with detailed embroidery.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-body--family)",
+                            "font_size": "0.75rem",
+                            "line_height": "normal"
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "row_2_b_icon",
+                        "row_2_b_title",
+                        "row_2_b_body"
+                      ]
                     }
                   },
                   "block_order": [
-                    "trust_returns_icon",
-                    "trust_returns_text"
-                  ]
-                },
-                "trust_payment": {
-                  "type": "group",
-                  "settings": {
-                    "content_direction": "row",
-                    "vertical_on_mobile": false,
-                    "horizontal_alignment": "flex-start",
-                    "vertical_alignment": "center",
-                    "gap": 10,
-                    "width": "fill",
-                    "width_mobile": "fill"
-                  },
-                  "blocks": {
-                    "trust_payment_icon": {
-                      "type": "icon",
-                      "settings": {
-                        "icon": "lock",
-                        "width": 20
-                      },
-                      "blocks": {}
-                    },
-                    "trust_payment_text": {
-                      "type": "text",
-                      "settings": {
-                        "text": "<p>Secure prepaid checkout: UPI, cards, net banking, wallets</p>",
-                        "width": "100%",
-                        "type_preset": "paragraph",
-                        "alignment": "left"
-                      },
-                      "blocks": {}
-                    }
-                  },
-                  "block_order": [
-                    "trust_payment_icon",
-                    "trust_payment_text"
-                  ]
-                },
-                "trust_craft": {
-                  "type": "group",
-                  "settings": {
-                    "content_direction": "row",
-                    "vertical_on_mobile": false,
-                    "horizontal_alignment": "flex-start",
-                    "vertical_alignment": "center",
-                    "gap": 10,
-                    "width": "fill",
-                    "width_mobile": "fill"
-                  },
-                  "blocks": {
-                    "trust_craft_icon": {
-                      "type": "icon",
-                      "settings": {
-                        "icon": "heart",
-                        "width": 20
-                      },
-                      "blocks": {}
-                    },
-                    "trust_craft_text": {
-                      "type": "text",
-                      "settings": {
-                        "text": "<p>Embroidered with care in the Reisutra atelier</p>",
-                        "width": "100%",
-                        "type_preset": "paragraph",
-                        "alignment": "left"
-                      },
-                      "blocks": {}
-                    }
-                  },
-                  "block_order": [
-                    "trust_craft_icon",
-                    "trust_craft_text"
+                    "row_2_a",
+                    "row_2_b"
                   ]
                 }
               },
               "block_order": [
-                "trust_shipping",
-                "trust_returns",
-                "trust_payment",
-                "trust_craft"
-              ]
+                "row_1",
+                "row_2"
+              ],
+              "name": "Trust cards"
             },
-            "whatsapp_link": {
-              "type": "whatsapp-link",
+            "whatsapp_card": {
+              "type": "group",
               "settings": {
-                "label": "Questions about size or a custom design? Chat with us",
-                "message": "Hi Reisutra, I have a question about",
-                "padding-block-start": 0,
-                "padding-block-end": 16
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "gap": 12,
+                "border": "solid",
+                "border_width": 1,
+                "border_opacity": 30,
+                "border_radius": 6,
+                "padding-block-start": 12,
+                "padding-block-end": 12,
+                "padding-inline-start": 14,
+                "padding-inline-end": 14
               },
-              "blocks": {}
+              "blocks": {
+                "whatsapp_card_icon": {
+                  "type": "icon",
+                  "settings": {
+                    "icon": "whatsapp",
+                    "width": 26
+                  },
+                  "blocks": {}
+                },
+                "content": {
+                  "type": "group",
+                  "settings": {
+                    "width": "fill",
+                    "width_mobile": "fill",
+                    "content_direction": "column",
+                    "gap": 0,
+                    "horizontal_alignment_flex_direction_column": "flex-start"
+                  },
+                  "blocks": {
+                    "content_title": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>We're Just a Message Away</strong></p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "custom",
+                        "font": "var(--font-body--family)",
+                        "font_size": "0.875rem",
+                        "line_height": "normal"
+                      },
+                      "blocks": {}
+                    },
+                    "link": {
+                      "type": "whatsapp-link",
+                      "settings": {
+                        "label": "Need sizing help or a custom design? Talk to us",
+                        "message": "Hi Reisutra, I have a question about",
+                        "padding-block-start": 0,
+                        "padding-block-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "content_title",
+                    "link"
+                  ]
+                }
+              },
+              "block_order": [
+                "whatsapp_card_icon",
+                "content"
+              ],
+              "name": "WhatsApp card"
             }
           },
           "block_order": [
@@ -671,7 +876,7 @@
             "size_guide_hoodie",
             "buy_buttons_eYQEYi",
             "trust_strip",
-            "whatsapp_link",
+            "whatsapp_card",
             "accordion_NKWPiW",
             "disclosures_hFEnPD"
           ]
@@ -978,10 +1183,227 @@
         "padding-block-start": 48,
         "padding-block-end": 48
       }
+    },
+    "reisutra_difference": {
+      "type": "section",
+      "blocks": {
+        "heading": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>The Reisutra difference</h2>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "h4",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal"
+          },
+          "blocks": {}
+        },
+        "features": {
+          "type": "group",
+          "settings": {
+            "width": "fill",
+            "width_mobile": "fill",
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "space-between",
+            "vertical_alignment": "flex-start",
+            "gap": 32
+          },
+          "blocks": {
+            "quality": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "horizontal_alignment_flex_direction_column": "center",
+                "gap": 8,
+                "padding-inline-start": 8,
+                "padding-inline-end": 8
+              },
+              "blocks": {
+                "icon": {
+                  "type": "icon",
+                  "settings": {
+                    "icon": "shirt",
+                    "width": 28
+                  },
+                  "blocks": {}
+                },
+                "title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>Quality You Can Feel</h3>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h5",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal"
+                  },
+                  "blocks": {}
+                },
+                "body": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Premium cotton. Thoughtful details. Lasting comfort.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "paragraph",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "icon",
+                "title",
+                "body"
+              ]
+            },
+            "embroidery": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "horizontal_alignment_flex_direction_column": "center",
+                "gap": 8,
+                "padding-inline-start": 8,
+                "padding-inline-end": 8
+              },
+              "blocks": {
+                "embroidery_icon": {
+                  "type": "icon",
+                  "settings": {
+                    "icon": "star",
+                    "width": 28
+                  },
+                  "blocks": {}
+                },
+                "embroidery_title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>Embroidery That Lasts</h3>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h5",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal"
+                  },
+                  "blocks": {}
+                },
+                "embroidery_body": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Intricate threadwork with attention to every stitch.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "paragraph",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "embroidery_icon",
+                "embroidery_title",
+                "embroidery_body"
+              ]
+            },
+            "packed": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "horizontal_alignment_flex_direction_column": "center",
+                "gap": 8,
+                "padding-inline-start": 8,
+                "padding-inline-end": 8
+              },
+              "blocks": {
+                "packed_icon": {
+                  "type": "icon",
+                  "settings": {
+                    "icon": "box",
+                    "width": 28
+                  },
+                  "blocks": {}
+                },
+                "packed_title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>Packed With Care</h3>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h5",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal"
+                  },
+                  "blocks": {}
+                },
+                "packed_body": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Carefully prepared and packed before it reaches you.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "paragraph",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "packed_icon",
+                "packed_title",
+                "packed_body"
+              ]
+            }
+          },
+          "block_order": [
+            "quality",
+            "embroidery",
+            "packed"
+          ]
+        }
+      },
+      "block_order": [
+        "heading",
+        "features"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 28,
+        "section_width": "page-width",
+        "background_color": "{{ settings.color_palette.color2 }}",
+        "padding-block-start": 56,
+        "padding-block-end": 56
+      }
     }
   },
   "order": [
     "main",
+    "reisutra_difference",
     "product_recommendations_qnzPkn"
   ]
 }
