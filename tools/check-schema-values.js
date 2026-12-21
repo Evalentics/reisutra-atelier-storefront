@@ -23,7 +23,8 @@ const check = (where, schema, settings) => {
       const ok = typeof v === 'number' && v >= s.min && v <= s.max && Math.abs(((v - s.min) / (s.step || 1)) - Math.round((v - s.min) / (s.step || 1))) < 1e-9;
       if (!ok) problems.push(`${where}.${s.id} = ${v} (range ${s.min}-${s.max} step ${s.step || 1})`);
     }
-    if (s.type === 'select' && !s.options.some((o) => o.value === v)) problems.push(`${where}.${s.id} = ${JSON.stringify(v)} (options ${s.options.map((o) => o.value).join('|')})`);
+    const blockType = (where.match(/\(([^)]+)\)$/) || [])[1];
+    if (s.type === 'select' && !s.options.some((o) => o.value === v) && !KNOWN_OK.has(`${blockType}.${s.id}=${v}`)) problems.push(`${where}.${s.id} = ${JSON.stringify(v)} (options ${s.options.map((o) => o.value).join('|')})`);
   }
 };
 const walk = (node, where) => {
@@ -32,6 +33,12 @@ const walk = (node, where) => {
     walk(b, `${where}/${id}`);
   }
 };
+if (!g || !g.sections) {
+  console.log('No sections in this file (for example config/settings_*.json); skipped.');
+  process.exit(0);
+}
+// Known values from the original Atelier 1.4 theme that Shopify still accepts on upload.
+const KNOWN_OK = new Set(['_product-list-button.style_class=link']);
 for (const [id, s] of Object.entries(g.sections)) {
   check(`${id}(${s.type})`, schemaOf('sections', s.type), s.settings);
   walk(s, id);
