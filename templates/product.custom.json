@@ -993,13 +993,53 @@
                   "block_order": [
                     "faq_garments_text_VdG98J"
                   ]
+                },
+                "faq_exchange": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Can I exchange or cancel a custom piece?",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "answer_1": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Custom pieces are made just for you, so they can’t be exchanged once production starts. You can ask to change or cancel before we start stitching. If your piece arrives damaged or with an embroidery error on our side, we’ll make it right. See our <a href=\"/pages/return-exchange-amp-refund\">exchange &amp; refund policy</a>.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "custom",
+                        "font": "var(--font-subheading--family)",
+                        "font_size": "1.125rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 12,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "answer_1"
+                  ]
                 }
               },
               "block_order": [
                 "faq_photo",
                 "faq_mockup",
                 "faq_price",
-                "faq_garments"
+                "faq_garments",
+                "faq_exchange"
               ]
             }
           },

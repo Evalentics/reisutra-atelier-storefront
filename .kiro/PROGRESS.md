@@ -3,11 +3,12 @@
 Read this file first when resuming work in a new Kiro session.
 
 ## Current state (last session)
-- Work branch: `phase-2` (contains Phase 1 + Phase 2). Pushed to GitHub. Not merged into `main`.
+- Work branch: `phase-3-5` (contains Phases 1 to 5). Pushed to GitHub. Not merged into `main`.
+- User will review all phases at once. Their to-do list: `docs/MANUAL-TASKS.md`.
 - Live theme untouched. Nothing published.
 - Local preview server stopped. Start it again with the command under "Local preview".
-- To resume: `git checkout phase-2`, start the preview, then continue from "Waiting on the user".
-- Publishing plan once approved: merge `phase-1` and `phase-2` into `main`, then
+- To resume: `git checkout phase-3-5`, start the preview, then continue from `docs/MANUAL-TASKS.md`.
+- Publishing plan once approved: merge `phase-3-5` into `main`, then
   `shopify theme push --unpublished` to a NEW theme for a final check, then publish from the admin.
   Never push directly to the live theme ID.
 
@@ -75,6 +76,25 @@ Then open http://127.0.0.1:9292.
 - Photos: originals in `reisutra-media/custom-work`, upload-ready copies in
   `reisutra-media/custom-work/upload` (name photo rotated upright and resized).
 - Preview any product with the template: `/products/<handle>?view=custom`.
+
+## Phases 3-5 changes (branch `phase-3-5`, built on `phase-2`)
+- Facts found on the live site: returns policy page `/pages/return-exchange-amp-refund`
+  (7-day EXCHANGES, no change-of-mind refunds, personalised items not exchangeable after
+  production starts, customer pays voluntary exchange shipping), support email
+  sales@reisutra.com, hours 10 AM-6 PM, reply within 24h. About Us has the founders' story.
+  Shopify policies: shipping and terms 404, refund and contact info empty.
+- Copy fixes: "7-day returns" -> "7-day exchanges"; product page links now go to the returns
+  page and `/pages/faq` (old `/policies/...` links were broken). Custom page FAQ gained an
+  exchange/cancel question.
+- Homepage (`templates/index.json`): hero casing fix, value marquee, collection tiles
+  (Otaku, Origin, Divine, Keepsakes, Hoodies), "Fresh off the loom" product list, custom order
+  section (image empty until upload), craft quote section, Instagram section.
+- New page templates: `page.faq.json` (6 topics, [BRACKETED] delivery placeholders),
+  `page.about.json` (page content + values + call to action).
+- Links to `/products/custom-embroidery` assume that product handle.
+- Phase 5 tools (not uploaded to Shopify; see `.shopifyignore`):
+  `tools/catalog-audit.js` -> `docs/catalog-cleanup.md`; `tools/add-size-variants.js`
+  (+ `tools/test-add-size-variants.js`, 11 passing checks); `docs/policies/shipping-policy.md`.
 
 ## Waiting on the user (Phase 2)
 - Create product "Custom Embroidery" (price 1899, template "custom", not in shop collections).

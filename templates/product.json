@@ -374,7 +374,7 @@
                 "accordion_row_shipping": {
                   "type": "_accordion-row",
                   "settings": {
-                    "heading": "Shipping & returns",
+                    "heading": "Shipping & exchanges",
                     "open_by_default": false,
                     "icon": "truck",
                     "width": 20
@@ -383,7 +383,7 @@
                     "text_shipping": {
                       "type": "text",
                       "settings": {
-                        "text": "<ul><li>Free shipping on orders above ₹999.</li><li>Prepaid orders only: UPI, cards, net banking, and wallets. Cash on Delivery isn’t available.</li><li>Returns accepted within 7 days of delivery.</li></ul><p>Read the full <a href=\"/policies/shipping-policy\">shipping policy</a> and <a href=\"/policies/refund-policy\">returns policy</a>.</p>",
+                        "text": "<ul><li>Free shipping on orders above ₹999.</li><li>Prepaid orders only: UPI, cards, net banking, and wallets. Cash on Delivery isn’t available.</li><li>Exchange unworn, unwashed pieces with their tags within 7 days of delivery.</li><li>Personalised pieces can’t be exchanged once production starts, unless they arrive damaged or incorrect.</li></ul><p>Read our <a href=\"/pages/return-exchange-amp-refund\">exchange &amp; refund policy</a> or the <a href=\"/pages/faq\">FAQ</a>.</p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -557,7 +557,7 @@
                     "trust_returns_text": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Easy 7-day returns</p>",
+                        "text": "<p>Easy 7-day exchanges</p>",
                         "width": "100%",
                         "type_preset": "paragraph",
                         "alignment": "left"

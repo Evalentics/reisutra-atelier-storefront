@@ -1,0 +1,102 @@
+# Manual tasks for the shop owner
+
+Everything here happens in the Shopify admin or needs a decision from you. Theme work for
+Phases 1 to 5 is done on branch `phase-3-5` and is waiting for your review in the local preview.
+
+Tick items as you go. Items marked **(blocks launch)** must be done before we publish.
+
+## A. Review (do this first)
+
+- [ ] **Review everything in the preview** and send one list of changes.
+  - Homepage: http://127.0.0.1:9292
+  - Product page: http://127.0.0.1:9292/products/naruto-ramen-embroidered-oversized-t-shirt
+  - Kids product: http://127.0.0.1:9292/products/kids-christmas-t-shirt
+  - Custom order page: http://127.0.0.1:9292/products/custom-cat-portrait-embroidered-t-shirt?view=custom
+  - FAQ page: http://127.0.0.1:9292/pages/about-us?view=faq
+  - About page: http://127.0.0.1:9292/pages/about-us?view=about
+- [ ] **Test the custom quote form once**: pick options, tap "Get a quote on WhatsApp", and check the message in WhatsApp.
+
+## B. Information I need from you
+
+- [ ] **Size measurements in inches (blocks launch).** The size charts show placeholder numbers.
+  - Oversized tee S to XXL: chest, length, shoulder
+  - Half-sleeve tee, if it fits differently
+  - Hoodie S to XXL: chest, length, sleeve
+  - Kids by age: chest, length
+- [ ] **Delivery facts (blocks launch).** Used in the FAQ page and the shipping policy:
+  - Dispatch time for ready-to-wear, in business days
+  - Stitching time for custom pieces after mockup approval
+  - Typical delivery time after dispatch
+  - Shipping fee for orders under ₹999
+  - Do you ship outside India?
+- [ ] **Inventory:** are ready-to-wear tees made to order, or do you hold stock per size?
+  This decides how the Size option tool sets inventory.
+- [ ] **More work photos:** a human portrait, a couple design, and a logo.
+
+## C. Products (Shopify admin > Products)
+
+- [ ] **Create the "Custom Embroidery" product (blocks launch)**
+  - Title: Custom Embroidery. Handle must be `custom-embroidery`, because the homepage,
+    About page, and FAQ link to `/products/custom-embroidery`.
+  - Price: ₹1,899. The page shows this as "Starting from". Change it any time.
+  - Images: pet portrait before/after first, then the name tee and the kids dress.
+  - Theme template: **custom**.
+  - Don't add it to your normal collections, so quick-add can't put it in the cart without a quote.
+- [ ] **Add a Size option to adult products (blocks launch).** 20 adult products have only Color.
+  1. Products > Export > All products > CSV for Excel, Numbers, or other spreadsheet programs.
+  2. Put the file in `c:\workspace\codebase` and tell me; I'll run `tools/add-size-variants.js`.
+     I'll test it on one product first.
+  3. Import the result with "Overwrite products with matching handles" ticked.
+- [ ] **Fix the kids size order.** Open "Kids' Christmas T-Shirt" > Size option, drag ages into
+  order (0-2, 2-3, ... 11-12 years), and use one spelling ("years").
+- [ ] **Merge the duplicate Icarus Halo products.** Keep one (V2 has 13 photos), move the best photos,
+  draft the other, and add a redirect in Online Store > Navigation > URL redirects.
+- [ ] **Round odd prices** (suggestions are in `docs/catalog-cleanup.md`): ₹1,870, ₹1,267, ₹1,432, ₹1,559, ₹1,439.
+- [ ] **Fix titles:** "Naruto Ramen Embroidered Oversize" -> "Oversized". Consider dropping the "|" in four titles.
+- [ ] **Fix tags:** split the one long tag on "Kids' Christmas T-Shirt" into separate tags; fix "Personlized" -> "Personalized".
+- [ ] **Add alt text to product images.** None of the 157 images have it. Example:
+  "Black oversized tee with gold Naruto ramen embroidery on the chest".
+- [ ] **Lengthen short descriptions:** Naruto Ramen (396 characters) and Wolves Among Sheep (304).
+- [ ] **Set product types** for hoodies ("Hoodie") so the hoodie size chart appears automatically.
+  For tees that aren't oversized (e.g. the half-sleeve tee), use a different type such as "Regular T-Shirt".
+
+## D. Collections (Products > Collections)
+
+- [ ] **Rename "Fresh Of The Loom" to "Fresh Off the Loom".** Keep the handle; the homepage uses it.
+- [ ] **Add a collection image** to Otaku, Origin, Divine, Keepsakes, and Hoodies. The homepage tiles use them.
+- [ ] **Add short descriptions** to Divine, Origin, Hoodies, and T-Shirts.
+- [ ] **Hoodies and Utsav have 1 product each.** Add more, or hide them from menus until you do.
+
+## E. Pages (Online Store > Pages)
+
+- [ ] **Create an "FAQ" page** with handle `faq` and template **faq**. The content box can stay empty.
+  Then replace the [BRACKETED] delivery values in the theme editor (FAQ template > Shipping).
+- [ ] **About Us:** set its template to **about**. Your story stays as it is.
+
+## F. Policies (Settings > Policies)
+
+- [ ] **Shipping policy (blocks launch):** currently missing (404). Paste the draft from
+  `docs/policies/shipping-policy.md` after filling in the bracketed values.
+- [ ] **Refund policy:** currently empty. Paste the text from your page "Return, Exchange & Refund"
+  so it also shows at checkout.
+- [ ] **Terms of service:** currently missing. Use Shopify's template and review it.
+- [ ] **Contact information:** currently empty. Add business name, address, email, and phone.
+  Indian e-commerce rules expect this to be visible.
+
+## G. Navigation (Online Store > Navigation)
+
+- [ ] **Main menu:** add "Custom Orders" -> Custom Embroidery product, "FAQ" -> FAQ page,
+  and "About" -> About Us.
+- [ ] **Footer menus:** add FAQ, Shipping policy, and Return, Exchange & Refund.
+
+## H. Apps and settings
+
+- [ ] **Install Judge.me** (free plan). Import any existing reviews. Then I'll place stars and widgets.
+- [ ] **Currency format:** Settings > Store details > Currency display. Change "Rs." to "₹".
+- [ ] **Upload the 3 photos** from `reisutra-media\custom-work\upload\` to Content > Files.
+  Then I'll put them in the custom page showcase and the homepage custom order section.
+
+## I. Launch (after the above)
+
+I'll merge `phase-3-5` into `main`, push it to a new unpublished theme, and you review it there.
+Then you publish it from Online Store > Themes. Your current live theme stays as a backup.

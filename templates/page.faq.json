@@ -1,0 +1,1130 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "blocks": {
+        "heading": {
+          "type": "text",
+          "name": "t:names.title",
+          "settings": {
+            "text": "<h1>{{ closest.page.title }}</h1>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h2",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "page-content": {
+          "type": "page-content",
+          "settings": {
+            "text_color": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading",
+        "page-content"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "gap": 32,
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 40,
+        "padding-block-end": 32
+      }
+    },
+    "faq_body": {
+      "type": "section",
+      "blocks": {
+        "content": {
+          "type": "group",
+          "settings": {
+            "width": "custom",
+            "width_mobile": "fill",
+            "content_direction": "column",
+            "gap": 16,
+            "custom_width": 75
+          },
+          "blocks": {
+            "topic_1": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "gap": 8,
+                "padding-block-end": 24
+              },
+              "blocks": {
+                "title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h2>Orders and payment</h2>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h4"
+                  },
+                  "blocks": {}
+                },
+                "list": {
+                  "type": "accordion",
+                  "name": "t:names.accordion",
+                  "settings": {
+                    "icon": "caret",
+                    "dividers": true,
+                    "divider_color": "{{ settings.color_palette.color2 }}",
+                    "type_preset": "h6",
+                    "background_color": "",
+                    "text_color": "",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_color": "",
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "row_4_0": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "How can I pay?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_2": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>We accept prepaid payments only: UPI, credit and debit cards, net banking, and wallets. Cash on Delivery isn’t available.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_2"
+                      ]
+                    },
+                    "row_5_1": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "Can I change or cancel my order?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_3": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Contact us as soon as possible on WhatsApp (+91 74984 99969) or at <a href=\"mailto:sales@reisutra.com\">sales@reisutra.com</a>. We can usually change an order before it ships. Personalised orders can be changed or cancelled only before production starts.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_3"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "row_4_0",
+                    "row_5_1"
+                  ]
+                }
+              },
+              "block_order": [
+                "title",
+                "list"
+              ]
+            },
+            "topic_2": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "gap": 8,
+                "padding-block-end": 24
+              },
+              "blocks": {
+                "topic_2_title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h2>Shipping</h2>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h4"
+                  },
+                  "blocks": {}
+                },
+                "topic_2_list": {
+                  "type": "accordion",
+                  "name": "t:names.accordion",
+                  "settings": {
+                    "icon": "caret",
+                    "dividers": true,
+                    "divider_color": "{{ settings.color_palette.color2 }}",
+                    "type_preset": "h6",
+                    "background_color": "",
+                    "text_color": "",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_color": "",
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "row_9_0": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "How much is shipping?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_6": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Shipping is free on orders above ₹999. Orders below ₹999 have a shipping fee of [₹ AMOUNT], shown at checkout.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_6"
+                      ]
+                    },
+                    "row_10_1": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "How long does delivery take?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_7": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Ready-to-wear orders are dispatched within [X] business days. Custom pieces take [X] business days to stitch after you approve your mockup. Delivery usually takes [X] to [X] business days after dispatch, depending on your location.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_7"
+                      ]
+                    },
+                    "row_11_2": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "How do I track my order?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_8": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>We email you tracking details once your order ships. You can also message us on WhatsApp with your order number.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_8"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "row_9_0",
+                    "row_10_1",
+                    "row_11_2"
+                  ]
+                }
+              },
+              "block_order": [
+                "topic_2_title",
+                "topic_2_list"
+              ]
+            },
+            "topic_3": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "gap": 8,
+                "padding-block-end": 24
+              },
+              "blocks": {
+                "topic_3_title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h2>Exchanges and returns</h2>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h4"
+                  },
+                  "blocks": {}
+                },
+                "topic_3_list": {
+                  "type": "accordion",
+                  "name": "t:names.accordion",
+                  "settings": {
+                    "icon": "caret",
+                    "dividers": true,
+                    "divider_color": "{{ settings.color_palette.color2 }}",
+                    "type_preset": "h6",
+                    "background_color": "",
+                    "text_color": "",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_color": "",
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "row_17_0": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "Can I exchange my order?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_12": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Yes. Ready-to-wear pieces can be exchanged for another size or an eligible product within 7 days of delivery. They must be unworn, unwashed, and have their original tags and packaging. Exchanges depend on stock.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_12"
+                      ]
+                    },
+                    "row_18_1": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "Do you offer refunds?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_13": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Change-of-mind refunds aren’t part of our standard policy. If your order arrives damaged, defective, or different from what you ordered, we’ll arrange a replacement, repair, exchange, or refund.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_13"
+                      ]
+                    },
+                    "row_19_2": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "Can personalised pieces be exchanged?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_14": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Personalised and custom pieces are made just for you, so they can’t be exchanged once production starts, unless they arrive damaged or with an error on our side.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_14"
+                      ]
+                    },
+                    "row_20_3": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "Who pays shipping for an exchange?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_15": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>For a size or change-of-mind exchange, you pay the return and reshipping charges. If we sent a damaged, defective, or wrong item, we cover the shipping.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_15"
+                      ]
+                    },
+                    "row_21_4": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "How do I request an exchange?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_16": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Email <a href=\"mailto:sales@reisutra.com\">sales@reisutra.com</a> with your order number, the reason, and photos if relevant. Please wait for our instructions before sending anything back. Read the full <a href=\"/pages/return-exchange-amp-refund\">exchange &amp; refund policy</a>.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_16"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "row_17_0",
+                    "row_18_1",
+                    "row_19_2",
+                    "row_20_3",
+                    "row_21_4"
+                  ]
+                }
+              },
+              "block_order": [
+                "topic_3_title",
+                "topic_3_list"
+              ]
+            },
+            "topic_4": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "gap": 8,
+                "padding-block-end": 24
+              },
+              "blocks": {
+                "topic_4_title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h2>Sizing and fit</h2>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h4"
+                  },
+                  "blocks": {}
+                },
+                "topic_4_list": {
+                  "type": "accordion",
+                  "name": "t:names.accordion",
+                  "settings": {
+                    "icon": "caret",
+                    "dividers": true,
+                    "divider_color": "{{ settings.color_palette.color2 }}",
+                    "type_preset": "h6",
+                    "background_color": "",
+                    "text_color": "",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_color": "",
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "row_24_0": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "How do I find my size?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_22": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Every product page has a size guide. Our oversized tees have a relaxed, drop-shoulder fit. Choose your usual size for the oversized look, or one size down for a closer fit.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_22"
+                      ]
+                    },
+                    "row_25_1": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "I’m between sizes. What should I do?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_23": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Message us on WhatsApp with your height and the size you usually wear, and we’ll help you choose.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_23"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "row_24_0",
+                    "row_25_1"
+                  ]
+                }
+              },
+              "block_order": [
+                "topic_4_title",
+                "topic_4_list"
+              ]
+            },
+            "topic_5": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "gap": 8,
+                "padding-block-end": 24
+              },
+              "blocks": {
+                "topic_5_title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h2>Custom orders</h2>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h4"
+                  },
+                  "blocks": {}
+                },
+                "topic_5_list": {
+                  "type": "accordion",
+                  "name": "t:names.accordion",
+                  "settings": {
+                    "icon": "caret",
+                    "dividers": true,
+                    "divider_color": "{{ settings.color_palette.color2 }}",
+                    "type_preset": "h6",
+                    "background_color": "",
+                    "text_color": "",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_color": "",
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "row_29_0": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "How do I order a custom piece?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_26": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Open <a href=\"/products/custom-embroidery\">Custom Orders</a>, choose your design type and garment, and tap “Get a quote on WhatsApp”. Send us your photo in the chat, and we’ll reply with a mockup and the final price.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_26"
+                      ]
+                    },
+                    "row_30_1": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "What can you embroider?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_27": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Human and pet portraits, couples, names and text, and logos, on T-shirts, hoodies, and kidswear.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_27"
+                      ]
+                    },
+                    "row_31_2": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "Will I see the design before it’s stitched?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_28": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Yes. We send a mockup on WhatsApp and start stitching only after you approve it. Please check spelling, dates, colours, and placement carefully before approving.</p>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_28"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "row_29_0",
+                    "row_30_1",
+                    "row_31_2"
+                  ]
+                }
+              },
+              "block_order": [
+                "topic_5_title",
+                "topic_5_list"
+              ]
+            },
+            "topic_6": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "gap": 8,
+                "padding-block-end": 24
+              },
+              "blocks": {
+                "topic_6_title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h2>Care</h2>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h4"
+                  },
+                  "blocks": {}
+                },
+                "topic_6_list": {
+                  "type": "accordion",
+                  "name": "t:names.accordion",
+                  "settings": {
+                    "icon": "caret",
+                    "dividers": true,
+                    "divider_color": "{{ settings.color_palette.color2 }}",
+                    "type_preset": "h6",
+                    "background_color": "",
+                    "text_color": "",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_color": "",
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "row_33_0": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "How do I wash embroidered clothes?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "answer_32": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<ul><li>Turn inside out and wash cold on a gentle cycle, or hand wash.</li><li>Use a mild detergent. No bleach.</li><li>Dry in the shade. Don’t tumble dry.</li><li>Iron on the reverse side. Never iron directly on the embroidery.</li></ul>",
+                            "width": "100%",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-subheading--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 12,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "answer_32"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "row_33_0"
+                  ]
+                }
+              },
+              "block_order": [
+                "topic_6_title",
+                "topic_6_list"
+              ]
+            },
+            "contact": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "gap": 12,
+                "padding-block-start": 16
+              },
+              "blocks": {
+                "contact_title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h2>Still have a question?</h2>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h4"
+                  },
+                  "blocks": {}
+                },
+                "body": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>We’re available 10 AM to 6 PM and aim to reply within 24 hours.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "paragraph"
+                  },
+                  "blocks": {}
+                },
+                "buttons": {
+                  "type": "group",
+                  "settings": {
+                    "width": "fill",
+                    "width_mobile": "fill",
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "gap": 12
+                  },
+                  "blocks": {
+                    "whatsapp": {
+                      "type": "button",
+                      "settings": {
+                        "label": "Chat on WhatsApp",
+                        "link": "https://wa.me/917498499969",
+                        "style_class": "button",
+                        "open_in_new_tab": true
+                      },
+                      "blocks": {}
+                    },
+                    "email": {
+                      "type": "button",
+                      "settings": {
+                        "label": "Email us",
+                        "link": "mailto:sales@reisutra.com",
+                        "style_class": "button-secondary"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "whatsapp",
+                    "email"
+                  ]
+                }
+              },
+              "block_order": [
+                "contact_title",
+                "body",
+                "buttons"
+              ]
+            }
+          },
+          "block_order": [
+            "topic_1",
+            "topic_2",
+            "topic_3",
+            "topic_4",
+            "topic_5",
+            "topic_6",
+            "contact"
+          ]
+        }
+      },
+      "block_order": [
+        "content"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "gap": 16,
+        "section_width": "page-width",
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 0,
+        "padding-block-end": 80
+      }
+    }
+  },
+  "order": [
+    "main",
+    "faq_body"
+  ]
+}

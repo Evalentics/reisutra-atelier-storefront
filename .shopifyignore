@@ -1,0 +1,4 @@
+# Repository files that are not part of the theme. Shopify CLI skips these on dev, push, and pull.
+.kiro/**
+docs/**
+tools/**

@@ -1,0 +1,338 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "blocks": {
+        "heading": {
+          "type": "text",
+          "name": "t:names.title",
+          "settings": {
+            "text": "<h1>{{ closest.page.title }}</h1>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h2",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "page-content": {
+          "type": "page-content",
+          "settings": {
+            "text_color": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading",
+        "page-content"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "gap": 32,
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 40,
+        "padding-block-end": 48
+      }
+    },
+    "values": {
+      "type": "section",
+      "blocks": {
+        "heading": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>What we stand for</h2>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "h3"
+          },
+          "blocks": {}
+        },
+        "row": {
+          "type": "group",
+          "settings": {
+            "width": "fill",
+            "width_mobile": "fill",
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "space-between",
+            "vertical_alignment": "flex-start",
+            "gap": 32
+          },
+          "blocks": {
+            "personal": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "horizontal_alignment_flex_direction_column": "center",
+                "gap": 10,
+                "padding-inline-start": 8,
+                "padding-inline-end": 8
+              },
+              "blocks": {
+                "icon": {
+                  "type": "icon",
+                  "settings": {
+                    "icon": "heart",
+                    "width": 28
+                  },
+                  "blocks": {}
+                },
+                "title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>Personal by design</h3>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h5"
+                  },
+                  "blocks": {}
+                },
+                "body": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Names, portraits, and memories turned into something you can wear and give.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "paragraph"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "icon",
+                "title",
+                "body"
+              ]
+            },
+            "craft": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "horizontal_alignment_flex_direction_column": "center",
+                "gap": 10,
+                "padding-inline-start": 8,
+                "padding-inline-end": 8
+              },
+              "blocks": {
+                "craft_icon": {
+                  "type": "icon",
+                  "settings": {
+                    "icon": "star",
+                    "width": 28
+                  },
+                  "blocks": {}
+                },
+                "craft_title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>Craftsmanship made visible</h3>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h5"
+                  },
+                  "blocks": {}
+                },
+                "craft_body": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Detailed embroidery that keeps its texture and colour wash after wash.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "paragraph"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "craft_icon",
+                "craft_title",
+                "craft_body"
+              ]
+            },
+            "quality": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "horizontal_alignment_flex_direction_column": "center",
+                "gap": 10,
+                "padding-inline-start": 8,
+                "padding-inline-end": 8
+              },
+              "blocks": {
+                "quality_icon": {
+                  "type": "icon",
+                  "settings": {
+                    "icon": "shirt",
+                    "width": 28
+                  },
+                  "blocks": {}
+                },
+                "quality_title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>Premium essentials</h3>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h5"
+                  },
+                  "blocks": {}
+                },
+                "quality_body": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Heavyweight cotton tees, hoodies, and kidswear made to be worn for years.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "paragraph"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "quality_icon",
+                "quality_title",
+                "quality_body"
+              ]
+            }
+          },
+          "block_order": [
+            "personal",
+            "craft",
+            "quality"
+          ]
+        }
+      },
+      "block_order": [
+        "heading",
+        "row"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 24,
+        "section_width": "page-width",
+        "background_color": "{{ settings.color_palette.color2 }}",
+        "padding-block-start": 72,
+        "padding-block-end": 72
+      }
+    },
+    "cta": {
+      "type": "section",
+      "blocks": {
+        "heading": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Have a story to stitch?</h2>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "h3"
+          },
+          "blocks": {}
+        },
+        "body": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Tell us about it, and we’ll turn it into something you can wear.</p>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "paragraph"
+          },
+          "blocks": {}
+        },
+        "buttons": {
+          "type": "group",
+          "settings": {
+            "width": "fit-content",
+            "width_mobile": "fit-content",
+            "content_direction": "row",
+            "vertical_on_mobile": false,
+            "horizontal_alignment": "center",
+            "gap": 12
+          },
+          "blocks": {
+            "custom": {
+              "type": "button",
+              "settings": {
+                "label": "Start a custom order",
+                "link": "/products/custom-embroidery",
+                "style_class": "button"
+              },
+              "blocks": {}
+            },
+            "shop": {
+              "type": "button",
+              "settings": {
+                "label": "Shop the collection",
+                "link": "/collections/all",
+                "style_class": "button-secondary"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "custom",
+            "shop"
+          ]
+        }
+      },
+      "block_order": [
+        "heading",
+        "body",
+        "buttons"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 72,
+        "padding-block-end": 72
+      }
+    }
+  },
+  "order": [
+    "main",
+    "values",
+    "cta"
+  ]
+}
