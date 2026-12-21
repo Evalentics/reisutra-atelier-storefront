@@ -708,7 +708,7 @@
         "image": {
           "type": "image",
           "settings": {
-            "link": "/products/custom-embroidery",
+            "link": "",
             "image_ratio": "portrait",
             "width": "custom",
             "custom_width": 45,
@@ -723,8 +723,7 @@
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
-            "padding-inline-end": 0,
-            "image": "shopify://shop_images/2F7C92CC-58FB-4574-B0E9-C3289F283D53_cccadc19-0887-4d15-a28f-db20f3283a15.png"
+            "padding-inline-end": 0
           },
           "blocks": {}
         },
@@ -770,7 +769,7 @@
             "eyebrow": {
               "type": "text",
               "settings": {
-                "text": "<p><a href=\"/products/custom-embroidery\" title=\"Custom embroidery\">Custom embroidery</a></p>",
+                "text": "<p>Custom embroidery</p>",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
