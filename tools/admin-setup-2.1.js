@@ -9,9 +9,11 @@
 //   node tools/admin-setup-2.1.js            dry run: prints the plan, changes nothing
 //   node tools/admin-setup-2.1.js --apply    applies the plan (backs up the current menu first)
 //
-// Needs SHOPIFY_ADMIN_TOKEN (custom app token) with scopes: read_products, write_products,
-// read_online_store_navigation, write_online_store_navigation, read_publications, write_publications.
-// The token is read from the environment only and never printed.
+// Credentials, from the environment only (never printed):
+//   SHOPIFY_CLIENT_ID + SHOPIFY_CLIENT_SECRET  Dev Dashboard app; exchanged for a 24-hour token, or
+//   SHOPIFY_ADMIN_TOKEN                        legacy custom app admin token.
+// Scopes: read_products, write_products, read_online_store_navigation,
+// write_online_store_navigation, read_publications, write_publications.
 'use strict';
 
 const fs = require('fs');
@@ -19,7 +21,29 @@ const path = require('path');
 
 const STORE = process.env.SHOPIFY_STORE || '1ykmyw-x0.myshopify.com';
 const API = `https://${STORE}/admin/api/2025-01/graphql.json`;
-const TOKEN = process.env.SHOPIFY_ADMIN_TOKEN;
+let TOKEN = process.env.SHOPIFY_ADMIN_TOKEN;
+const REQUIRED_SCOPES = ['write_products', 'write_online_store_navigation', 'write_publications'];
+
+// Dev Dashboard apps have no admin token. Exchange the client ID and secret for a 24-hour token
+// (client credentials grant). The secret and the token stay in memory and are never printed.
+async function tokenFromClientCredentials() {
+  const { SHOPIFY_CLIENT_ID: id, SHOPIFY_CLIENT_SECRET: secret } = process.env;
+  if (!id || !secret) return null;
+  const res = await fetch(`https://${STORE}/admin/oauth/access_token`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded', Accept: 'application/json' },
+    body: new URLSearchParams({ grant_type: 'client_credentials', client_id: id, client_secret: secret }),
+  });
+  const body = await res.json().catch(() => ({}));
+  if (!res.ok || !body.access_token) {
+    throw new Error(`Token request failed (HTTP ${res.status}): ${body.error_description || body.error || body.errors || 'no details'}`);
+  }
+  const granted = String(body.scope || '').split(',').map((s) => s.trim()).filter(Boolean);
+  const missing = REQUIRED_SCOPES.filter((s) => !granted.includes(s));
+  console.log(`Got a 24-hour token. Scopes granted: ${granted.join(', ') || '(none)'}`);
+  if (missing.length) throw new Error(`The app is missing scopes: ${missing.join(', ')}. Add them to a new app version, release it, and approve it on the store.`);
+  return body.access_token;
+}
 const APPLY = process.argv.includes('--apply');
 const ROOT = path.join(__dirname, '..');
 
@@ -61,7 +85,8 @@ const collectionByHandle = async (handle) =>
   (await gql(`query($q:String!){ collections(first:1, query:$q){ nodes{ id handle title templateSuffix sortOrder ruleSet{ rules{ column relation condition } } } } }`, { q: `handle:'${handle}'` })).collections.nodes.find((c) => c.handle === handle) || null;
 
 (async () => {
-  if (!TOKEN) throw new Error('SHOPIFY_ADMIN_TOKEN is not set. Create the custom app token and set it in your environment, then restart the terminal.');
+  if (!TOKEN) TOKEN = await tokenFromClientCredentials();
+  if (!TOKEN) throw new Error('No credentials. Set SHOPIFY_CLIENT_ID and SHOPIFY_CLIENT_SECRET (Dev Dashboard app) or SHOPIFY_ADMIN_TOKEN in your environment, then restart the terminal.');
   console.log(`${APPLY ? 'APPLY' : 'DRY RUN (nothing will change)'} on ${STORE}\n`);
   const content = JSON.parse(fs.readFileSync(path.join(ROOT, 'docs', 'product-content.json'), 'utf8'));
   const products = new Map();
