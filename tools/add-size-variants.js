@@ -18,6 +18,7 @@
 //              <number>        track inventory and set this quantity on every size
 //   --only handle1,handle2     Change only these products
 //   --exclude handle1,handle2  Skip these products
+//   --status active            Change only products with these statuses (comma-separated)
 //
 // Import: Shopify admin > Products > Import > choose the output file and tick
 // "Overwrite products with matching handles". Test with --only <one handle> first.
@@ -65,6 +66,7 @@ const sizes = flag('sizes', 'S,M,L,XL,XXL').split(',').map((s) => s.trim()).filt
 const inventory = flag('inventory', 'untracked');
 const only = new Set((flag('only', '') || '').split(',').filter(Boolean));
 const exclude = new Set((flag('exclude', '') || '').split(',').filter(Boolean));
+const statuses = new Set((flag('status', '') || '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean));
 
 // ---------- Transform ----------
 const rows = parseCsv(fs.readFileSync(input, 'utf8').replace(/^\uFEFF/, ''));
@@ -97,6 +99,7 @@ for (const [handle, productRows] of byHandle) {
   const reason =
     (only.size && !only.has(handle) && 'not in --only') ||
     (exclude.has(handle) && 'excluded') ||
+    (statuses.size && C.Status !== undefined && !statuses.has(String(first[C.Status]).toLowerCase()) && `status is ${first[C.Status] || 'blank'}`) ||
     (/size|age/i.test(opt1) && 'already has a size option') ||
     (opt2 && `already has a second option (${opt2})`) ||
     ((/kid/i.test(type) || /kid/i.test(title)) && 'kids product (needs age sizes, add by hand)') ||
@@ -113,7 +116,8 @@ for (const [handle, productRows] of byHandle) {
       if (index === 0 && s === 0) copy[C['Option2 Name']] = 'Size';
       copy[C['Option2 Value']] = size;
       if (C['Variant SKU'] !== undefined && r[C['Variant SKU']]) copy[C['Variant SKU']] = `${r[C['Variant SKU']]}-${size}`;
-      if (C['Variant Barcode'] !== undefined) copy[C['Variant Barcode']] = '';
+      // Barcodes must be unique per variant, so new sizes start without one.
+      for (const barcodeColumn of ['Variant Barcode', 'Variant Barcodes']) if (C[barcodeColumn] !== undefined) copy[C[barcodeColumn]] = '';
       if (inventory === 'untracked') {
         if (C['Variant Inventory Tracker'] !== undefined) copy[C['Variant Inventory Tracker']] = '';
         if (C['Variant Inventory Qty'] !== undefined) copy[C['Variant Inventory Qty']] = '';
