@@ -3,20 +3,17 @@
 Read this file first when resuming work in a new Kiro session.
 
 ## Branch workflow (agreed with the user)
-- `main`: stable code. All work merged at `f71b3d1`. Merging into `main` does NOT publish anything.
-- `develop` was merged and deleted at the user's request. For the next piece of work, create a
-  new single feature branch from `main` and ask before merging it back.
-- Ask the user before every merge into `main`. Propose a merge when a feature is finished,
-  Theme Check passes, and the preview checks pass. Use fast-forward merges.
-
-## Test theme (unpublished)
-- "Reisutra 2.0 (main f71b3d1)", ID 188336439596, created with `shopify theme push --unpublished`.
-- Preview: https://1ykmyw-x0.myshopify.com/?preview_theme_id=188336439596
-- Editor: https://1ykmyw-x0.myshopify.com/admin/themes/188336439596/editor
-- Verified: home, FAQ and About templates, collection render on it; uploaded files match `main`.
-  Product pages returned 429 (rate limit) to scripted checks; same code renders in the local preview.
-- The user publishes it from Online Store > Themes. Atelier 1.4 (#187120648492) stays as the backup.
-- If changes are made in this theme's editor, pull them into the code before any new push.
+- `main`: stable code. Everything through v2.2.0 is merged (main at 1074601, tag `v2.2.0` at 7950078).
+  Merging into `main` does NOT publish anything.
+- **Current working branch: `release-2.3`** (created from `main` at 1074601 for the next work).
+  `release-2.1`, `develop`, and the phase branches were fully merged and deleted.
+- One feature branch at a time. Ask the user before every merge into `main`. Propose a merge when
+  the work is finished, Theme Check and `tools/check-schema-values.js` pass, and the preview checks
+  pass. Use fast-forward merges. When the user asks, delete the merged branch and start a new one.
+- QA builds: push the branch as an unpublished theme (`qa-X.Y`), tag it `qa-X.Y`. Releases: merge
+  into `main`, tag `vX.Y.0`, GitHub release, push "Reisutra X.Y (main <sha>)" unpublished.
+- Before ANY push: pull the live theme's and the dev theme's editable JSON (config, templates,
+  sections, locales), compare by content (count added `disabled` keys), bring user edits into the code.
 
 ## Releases
 - **v2.2.0 (2026-12-21): RELEASED, publish pending.** `release-2.1` merged into `main` (fast-forward)
@@ -87,8 +84,8 @@ Read this file first when resuming work in a new Kiro session.
 - User will review all phases at once. Their to-do list: `docs/MANUAL-TASKS.md`.
 - Live theme untouched. Nothing published.
 - Local preview server stops when Kiro restarts. Start it again with the command under "Local preview".
-- To resume: `git checkout develop`, start the preview, then continue from `docs/MANUAL-TASKS.md`.
-- Publishing plan once approved: merge `develop` into `main`, then
+- To resume: `git checkout release-2.3`, start the preview, then continue from `docs/MANUAL-TASKS.md`.
+- Publishing plan once approved: merge the feature branch into `main`, then
   `shopify theme push --unpublished` to a NEW theme for a final check, then publish from the admin.
   Never push directly to the live theme ID.
 
