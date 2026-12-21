@@ -12,7 +12,10 @@ Read this file first when resuming work in a new Kiro session.
 
 ## Current state (last session)
 - Work branch: `develop`. Pushed to GitHub.
-- On `develop`, not yet in `main`: off-white + charcoal palette with terracotta accent.
+- Merged into `main` with user approval: palette (off-white + charcoal, terracotta accent),
+  WhatsApp product-link fix, charcoal logo, and the user's editor edit (hero subtitle colour = color2).
+- Editor changes do NOT sync back automatically. Before every merge, pull the dev theme's JSON
+  (`shopify theme pull --theme 188316025132 --only ...`), compare by content, and bring in real edits.
 - User will review all phases at once. Their to-do list: `docs/MANUAL-TASKS.md`.
 - Live theme untouched. Nothing published.
 - Local preview server stops when Kiro restarts. Start it again with the command under "Local preview".
