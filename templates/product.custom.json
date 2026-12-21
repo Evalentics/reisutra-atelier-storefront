@@ -119,7 +119,8 @@
               "type": "custom-quote-form",
               "settings": {
                 "padding-block-start": 8,
-                "padding-block-end": 24
+                "padding-block-end": 24,
+                "help_text": "<p>WhatsApp opens with your details filled in. Attach your photo there. We confirm the final price, and after your 50% advance we send your mockup within 24 hours.</p>"
               },
               "blocks": {}
             },
@@ -157,7 +158,7 @@
                     "text": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Mockup shared on WhatsApp before we stitch</p>",
+                        "text": "<p>Mockup on WhatsApp within 24 hours of your advance</p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -194,7 +195,7 @@
                     "trust_shipping_text": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Free shipping on orders above ₹999</p>",
+                        "text": "<p>Free shipping across India</p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -473,7 +474,7 @@
                 "title": {
                   "type": "text",
                   "settings": {
-                    "text": "<h3>Choose and send</h3>",
+                    "text": "<h3>Share your idea</h3>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "center",
@@ -484,7 +485,7 @@
                 "body": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Pick your design type and garment above, then send us your photo on WhatsApp.</p>",
+                    "text": "<p>Choose your design and garment above, then send your photo on WhatsApp. We confirm the final price, and you pay a 50% advance.</p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "center",
@@ -526,7 +527,7 @@
                 "step_2_title": {
                   "type": "text",
                   "settings": {
-                    "text": "<h3>Approve your mockup</h3>",
+                    "text": "<h3>Get your mockup</h3>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "center",
@@ -537,7 +538,7 @@
                 "step_2_body": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>We send you a mockup and the final price on WhatsApp. Nothing is stitched until you approve.</p>",
+                    "text": "<p>We send your mockup on WhatsApp within 24 hours of the advance.</p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "center",
@@ -579,7 +580,7 @@
                 "step_3_title": {
                   "type": "text",
                   "settings": {
-                    "text": "<h3>We stitch and ship</h3>",
+                    "text": "<h3>Approve and pay the balance</h3>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "center",
@@ -590,7 +591,7 @@
                 "step_3_body": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Your piece is embroidered in our atelier and shipped to your door. Free shipping above ₹999.</p>",
+                    "text": "<p>Approve the mockup and pay the remaining 50%. Stitching starts only after this.</p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "center",
@@ -604,12 +605,66 @@
                 "step_3_title",
                 "step_3_body"
               ]
+            },
+            "step_4": {
+              "type": "group",
+              "settings": {
+                "width": "fill",
+                "width_mobile": "fill",
+                "content_direction": "column",
+                "horizontal_alignment_flex_direction_column": "center",
+                "gap": 8,
+                "padding-inline-start": 8,
+                "padding-inline-end": 8
+              },
+              "blocks": {
+                "step_4_number": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>04</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h3",
+                    "font": "var(--font-heading--family)"
+                  },
+                  "blocks": {}
+                },
+                "step_4_title": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>We stitch and deliver</h3>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h5"
+                  },
+                  "blocks": {}
+                },
+                "step_4_body": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Your piece is stitched in our atelier and delivered within 7 to 10 days of approval. Free shipping across India.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "paragraph"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "step_4_number",
+                "step_4_title",
+                "step_4_body"
+              ]
             }
           },
           "block_order": [
             "step_1",
             "step_2",
-            "step_3"
+            "step_3",
+            "step_4"
           ]
         }
       },
@@ -880,7 +935,7 @@
                 "faq_mockup": {
                   "type": "_accordion-row",
                   "settings": {
-                    "heading": "Can I see the design before it’s stitched?",
+                    "heading": "Will I see the design before it’s stitched?",
                     "open_by_default": false,
                     "icon": "none",
                     "width": 20
@@ -889,7 +944,7 @@
                     "faq_mockup_text_VdG98J": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Yes. We send you a mockup on WhatsApp and only start stitching after you approve it.</p>",
+                        "text": "<ul><li>Send your photo on WhatsApp, and we’ll confirm the final price.</li><li>We make your mockup after the 50% advance payment, within 24 hours.</li><li>Stitching starts only after you approve the mockup and pay the remaining 50%.</li><li>Delivery takes 7 to 10 days after approval.</li></ul>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -928,7 +983,7 @@
                     "faq_price_text_VdG98J": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Simple designs start from the price shown above. Detailed portraits, couples, and larger designs cost more. We confirm the final price on WhatsApp before you pay.</p>",
+                        "text": "<p>Simple designs start from the price shown above. Detailed portraits, couples, and larger designs cost more. We confirm the final price on WhatsApp. You pay 50% as an advance before we make your mockup, and the remaining 50% when you approve it.</p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -997,7 +1052,7 @@
                 "faq_exchange": {
                   "type": "_accordion-row",
                   "settings": {
-                    "heading": "Can I exchange or cancel a custom piece?",
+                    "heading": "Can I exchange or get a refund on a custom piece?",
                     "open_by_default": false,
                     "icon": "none",
                     "width": 20
@@ -1006,7 +1061,7 @@
                     "answer_1": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Custom pieces are made just for you, so they can’t be exchanged once production starts. You can ask to change or cancel before we start stitching. If your piece arrives damaged or with an embroidery error on our side, we’ll make it right. See our <a href=\"/pages/return-exchange-amp-refund\">exchange &amp; refund policy</a>.</p>",
+                        "text": "<p>Personalised and custom pieces are made just for you, so they can’t be exchanged or refunded, unless they arrive damaged or different from the approved design. For damage, send one full unboxing video on WhatsApp (+91 74984 99969) within 48 hours of delivery. See our <a href=\"/pages/return-exchange-amp-refund\">exchange &amp; refund policy</a>.</p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",

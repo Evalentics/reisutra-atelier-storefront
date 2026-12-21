@@ -274,7 +274,7 @@
             "promises": {
               "type": "text",
               "settings": {
-                "text": "<p>Free shipping above ₹999 · Easy 7-day exchanges · Secure prepaid checkout</p>",
+                "text": "<p>Free shipping across India · Easy 7-day size exchanges · Secure prepaid checkout</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",

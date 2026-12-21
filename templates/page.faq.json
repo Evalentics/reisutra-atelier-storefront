@@ -257,7 +257,7 @@
                         "answer_6": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Within India, shipping is free on orders above ₹999. Orders below ₹999 have a flat shipping fee of ₹99. For international orders, the shipping cost is shown at checkout.</p>",
+                            "text": "<p>Shipping is free on every order across India. For international orders, the shipping cost is shown at checkout.</p>",
                             "width": "100%",
                             "max_width": "normal",
                             "alignment": "left",
@@ -296,7 +296,7 @@
                         "answer_7": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Ready-to-wear orders are dispatched within 2 to 3 business days. Custom pieces take 5 to 7 business days to stitch after you approve your mockup, and are then dispatched. Within India, delivery usually takes 3 to 7 business days after dispatch. International delivery times are shown at checkout.</p>",
+                            "text": "<p>Ready-to-wear orders are dispatched within 2 to 3 business days, and delivery across India usually takes 3 to 7 business days after dispatch. Custom pieces are delivered within 7 to 10 days of mockup approval, including delivery. International delivery times are shown at checkout.</p>",
                             "width": "100%",
                             "max_width": "normal",
                             "alignment": "left",
@@ -413,7 +413,7 @@
                         "answer_6_damaged": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Please contact us within 48 hours of delivery with clear photos of the parcel and the product, and we’ll make it right. See our <a href=\"/pages/return-exchange-amp-refund\">exchange &amp; refund policy</a>.</p>",
+                            "text": "<ul><li>Please record one unboxing video while opening the sealed parcel.</li><li>The shipping label must be visible in the video, and it must be one continuous video with no cuts.</li><li>Send the video on WhatsApp (+91 74984 99969) within 48 hours of delivery.</li><li>After checking the video, we’ll send you a replacement.</li><li>Photos alone aren’t accepted as proof. Without an unboxing video, a damage claim may be rejected.</li></ul>",
                             "width": "100%",
                             "max_width": "normal",
                             "alignment": "left",
@@ -500,7 +500,7 @@
                     "row_17_0": {
                       "type": "_accordion-row",
                       "settings": {
-                        "heading": "Can I exchange my order?",
+                        "heading": "Do you offer refunds or exchanges?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -509,7 +509,7 @@
                         "answer_12": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Yes. Ready-to-wear pieces can be exchanged for another size or an eligible product within 7 days of delivery. They must be unworn, unwashed, and have their original tags and packaging. Exchanges depend on stock.</p>",
+                            "text": "<ul><li><strong>Exchange:</strong> size exchange only, within 7 days of delivery. The tee must be unworn, unwashed, and have its tags.</li><li><strong>Refunds:</strong> no refunds for a change of mind or for ordering the wrong size.</li><li><strong>Damaged or wrong product:</strong> send one full unboxing video within 48 hours of delivery. We’ll replace or refund it after checking.</li><li><strong>Personalised and custom tees:</strong> no exchange or refund, unless the piece is damaged or different from the approved design.</li></ul>",
                             "width": "100%",
                             "max_width": "normal",
                             "alignment": "left",
@@ -536,84 +536,6 @@
                         "answer_12"
                       ]
                     },
-                    "row_18_1": {
-                      "type": "_accordion-row",
-                      "settings": {
-                        "heading": "Do you offer refunds?",
-                        "open_by_default": false,
-                        "icon": "none",
-                        "width": 20
-                      },
-                      "blocks": {
-                        "answer_13": {
-                          "type": "text",
-                          "settings": {
-                            "text": "<p>Change-of-mind refunds aren’t part of our standard policy. If your order arrives damaged, defective, or different from what you ordered, we’ll arrange a replacement, repair, exchange, or refund.</p>",
-                            "width": "100%",
-                            "max_width": "normal",
-                            "alignment": "left",
-                            "type_preset": "custom",
-                            "font": "var(--font-subheading--family)",
-                            "font_size": "1.125rem",
-                            "line_height": "normal",
-                            "letter_spacing": "normal",
-                            "case": "none",
-                            "wrap": "pretty",
-                            "text_color": "",
-                            "background": false,
-                            "background_color": "#00000026",
-                            "corner_radius": 0,
-                            "padding-block-start": 12,
-                            "padding-block-end": 0,
-                            "padding-inline-start": 0,
-                            "padding-inline-end": 0
-                          },
-                          "blocks": {}
-                        }
-                      },
-                      "block_order": [
-                        "answer_13"
-                      ]
-                    },
-                    "row_19_2": {
-                      "type": "_accordion-row",
-                      "settings": {
-                        "heading": "Can personalised pieces be exchanged?",
-                        "open_by_default": false,
-                        "icon": "none",
-                        "width": 20
-                      },
-                      "blocks": {
-                        "answer_14": {
-                          "type": "text",
-                          "settings": {
-                            "text": "<p>Personalised and custom pieces are made just for you, so they can’t be exchanged once production starts, unless they arrive damaged or with an error on our side.</p>",
-                            "width": "100%",
-                            "max_width": "normal",
-                            "alignment": "left",
-                            "type_preset": "custom",
-                            "font": "var(--font-subheading--family)",
-                            "font_size": "1.125rem",
-                            "line_height": "normal",
-                            "letter_spacing": "normal",
-                            "case": "none",
-                            "wrap": "pretty",
-                            "text_color": "",
-                            "background": false,
-                            "background_color": "#00000026",
-                            "corner_radius": 0,
-                            "padding-block-start": 12,
-                            "padding-block-end": 0,
-                            "padding-inline-start": 0,
-                            "padding-inline-end": 0
-                          },
-                          "blocks": {}
-                        }
-                      },
-                      "block_order": [
-                        "answer_14"
-                      ]
-                    },
                     "row_20_3": {
                       "type": "_accordion-row",
                       "settings": {
@@ -626,7 +548,7 @@
                         "answer_15": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>For a size or change-of-mind exchange, you pay the return and reshipping charges. If we sent a damaged, defective, or wrong item, we cover the shipping.</p>",
+                            "text": "<p>For a size exchange, you pay the return and reshipping charges. If the mistake is ours, we pay.</p>",
                             "width": "100%",
                             "max_width": "normal",
                             "alignment": "left",
@@ -665,7 +587,7 @@
                         "answer_16": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Email <a href=\"mailto:sales@reisutra.com\">sales@reisutra.com</a> with your order number, the reason, and photos if relevant. Please wait for our instructions before sending anything back. Read the full <a href=\"/pages/return-exchange-amp-refund\">exchange &amp; refund policy</a>.</p>",
+                            "text": "<p>Email <a href=\"mailto:sales@reisutra.com\">sales@reisutra.com</a> or WhatsApp us on <a href=\"https://wa.me/917498499969\">+91 74984 99969</a> with your order number and the reason. For a damaged or wrong product, send one full unboxing video within 48 hours of delivery. Please wait for our instructions before sending anything back. Read the full <a href=\"/pages/return-exchange-amp-refund\">exchange &amp; refund policy</a>.</p>",
                             "width": "100%",
                             "max_width": "normal",
                             "alignment": "left",
@@ -695,8 +617,6 @@
                   },
                   "block_order": [
                     "row_17_0",
-                    "row_18_1",
-                    "row_19_2",
                     "row_20_3",
                     "row_21_4"
                   ]
@@ -893,7 +813,7 @@
                         "answer_26": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Open <a href=\"/products/custom-embroidery\">Custom Orders</a>, choose your design type and garment, and tap “Get a quote on WhatsApp”. Send us your photo in the chat, and we’ll reply with a mockup and the final price.</p>",
+                            "text": "<p>Open <a href=\"/products/custom-embroidery\">Custom Orders</a>, choose your design type and garment, and tap “Get a quote on WhatsApp”. Send us your photo in the chat, and we’ll confirm the final price. You pay a 50% advance, we send your mockup within 24 hours, and you pay the remaining 50% when you approve it.</p>",
                             "width": "100%",
                             "max_width": "normal",
                             "alignment": "left",
@@ -932,7 +852,7 @@
                         "answer_27": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Human and pet portraits, couples, names and text, and logos, on T-shirts, hoodies, and kidswear.</p>",
+                            "text": "<p>Human and pet portraits, couples, names, and logos, on T-shirts, hoodies, and kidswear.</p>",
                             "width": "100%",
                             "max_width": "normal",
                             "alignment": "left",
@@ -971,7 +891,7 @@
                         "answer_28": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Yes. We send a mockup on WhatsApp and start stitching only after you approve it. Please check spelling, dates, colours, and placement carefully before approving.</p>",
+                            "text": "<ul><li>Send your photo on WhatsApp, and we’ll confirm the final price.</li><li>We make your mockup after the 50% advance payment, within 24 hours.</li><li>Stitching starts only after you approve the mockup and pay the remaining 50%.</li><li>Delivery takes 7 to 10 days after approval.</li></ul>",
                             "width": "100%",
                             "max_width": "normal",
                             "alignment": "left",

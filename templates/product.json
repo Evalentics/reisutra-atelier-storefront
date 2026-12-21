@@ -383,7 +383,7 @@
                     "text_shipping": {
                       "type": "text",
                       "settings": {
-                        "text": "<ul><li>Free shipping on orders above ₹999.</li><li>Prepaid orders only: UPI, cards, net banking, and wallets. Cash on Delivery isn’t available.</li><li>Exchange unworn, unwashed pieces with their tags within 7 days of delivery.</li><li>Personalised pieces can’t be exchanged once production starts, unless they arrive damaged or incorrect.</li></ul><p>Read our <a href=\"/pages/return-exchange-amp-refund\">exchange &amp; refund policy</a> or the <a href=\"/pages/faq\">FAQ</a>.</p>",
+                        "text": "<ul><li>Free shipping on every order across India. International shipping is calculated at checkout.</li><li>Prepaid orders only: UPI, cards, net banking, and wallets.</li><li>Size exchange within 7 days of delivery, for unworn, unwashed tees with their tags.</li><li>Damaged or wrong product: send one full unboxing video on WhatsApp within 48 hours of delivery.</li><li>Personalised and custom tees can’t be exchanged or refunded, unless damaged or different from the approved design.</li></ul><p>Read our <a href=\"/pages/return-exchange-amp-refund\">exchange &amp; refund policy</a> or the <a href=\"/pages/faq\">FAQ</a>.</p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -554,7 +554,7 @@
                         "body": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Enjoy free shipping on orders above ₹999.</p>",
+                            "text": "<p>Enjoy free shipping on every order across India.</p>",
                             "width": "100%",
                             "max_width": "normal",
                             "alignment": "left",
@@ -616,7 +616,7 @@
                         "b_body": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Easy 7-day exchanges for a worry-free experience.</p>",
+                            "text": "<p>Easy 7-day size exchanges for a worry-free experience.</p>",
                             "width": "100%",
                             "max_width": "normal",
                             "alignment": "left",

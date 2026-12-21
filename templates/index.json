@@ -127,7 +127,7 @@
         "v1": {
           "type": "text",
           "settings": {
-            "text": "<p>Free shipping above ₹999</p>",
+            "text": "<p>Free shipping across India</p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
@@ -199,7 +199,7 @@
         "v3": {
           "type": "text",
           "settings": {
-            "text": "<p>Easy 7-day exchanges</p>",
+            "text": "<p>Easy 7-day size exchanges</p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
