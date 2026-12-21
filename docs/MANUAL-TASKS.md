@@ -133,7 +133,9 @@ Tick items as you go. Items marked **(blocks launch)** must be done before we pu
 (published, Women uses the women template, DAD and MAMA first), and the main menu
 (FAQ left out until the page exists; Hoodies kept under Collections). Still to do:
 - [ ] Search & Discovery > Filters: Tag filter limited to Otaku, Divine, Origin, Keepsakes.
-- [ ] Create the FAQ page (handle `faq`, template faq), then ask me to add FAQ to the menu.
+- [x] FAQ page created (handle `faq`, template faq), **hidden** until the updated FAQ template is live.
+- [x] Shipping policy set in Settings > Policies (live at /policies/shipping-policy).
+- [ ] Decide when to show the FAQ page, then add FAQ and Shipping to the footer Help and main menus.
 - [ ] Optional: replace the Men/Women/Kids collection images (they use product photos).
 
 The steps below are kept for reference.

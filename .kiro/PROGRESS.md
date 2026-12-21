@@ -53,6 +53,14 @@ Read this file first when resuming work in a new Kiro session.
     Store menus footer-shop, footer-collections, footer-help were created (unused by the live theme).
     Defaults chosen because the user skipped the questions: no address shown (open item), hours
     "10 AM to 6 PM" (no days), newsletter kept, charcoal colour.
+  - Delivery facts (from the user): dispatch 2-3 business days; custom 5-7 after mockup approval;
+    India delivery 3-7 business days; Rs 99 under Rs 999 (free above, India only - assumed);
+    international ships, cost and time at checkout, customer pays duties (assumed); damage
+    reported within 48 hours with photos; no support hours shown anywhere.
+  - Applied with `tools/pages-policies-2.1.js --apply`: Shipping policy LIVE; FAQ page created
+    HIDDEN (handle faq, template faq) because the live theme still has the old FAQ template with
+    [X] placeholders. Publish it (`--publish-faq` creates visible; or tick Visible in admin) once
+    the updated template is live. App now also has write_online_store_pages, write_legal_policies.
   - Always run `node tools/check-schema-values.js . sections/footer-group.json` (or any changed
     JSON) before pushing: Shopify rejects out-of-step range values that Theme Check misses.
   - After that: verify tiles in the preview, ask to merge into `main`, push unpublished
