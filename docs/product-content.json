@@ -502,7 +502,7 @@
     {
       "handle": "custom-embroidery",
       "new": true,
-      "category": null,
+      "category": "Keepsakes",
       "type": "CUS",
       "technique": "Embroidered",
       "personalised": true,
@@ -520,6 +520,7 @@
       "seoFabric": "",
       "seoHook": "Portraits, pets, names, and logos stitched from your photo. Mockup before we stitch.",
       "tags": [
+        "Keepsakes",
         "Custom",
         "Personalised",
         "Embroidered"

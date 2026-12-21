@@ -9,9 +9,8 @@ Generated from `docs/product-content.json`. 22 products.
 | Otaku | Naruto Ramen Embroidered Oversized T-Shirt<br>Anya Forger Embroidered Oversized T-Shirt<br>Zenitsu Embroidered Oversized T-Shirt |
 | Divine | Mrityunjay Trishul Embroidered Oversized T-Shirt<br>Suryaputra Embroidered Oversized T-Shirt<br>Icarus Halo Embroidered Oversized T-Shirt |
 | Origin | Great Wave Embroidered Oversized T-Shirt<br>Northern Lights Lighthouse Embroidered Oversized T-Shirt<br>Camp Under the Stars Embroidered Oversized T-Shirt<br>Serenity Flight Embroidered Oversized T-Shirt<br>Swan Lake Cross-Stitch Embroidered Oversized T-Shirt<br>Origami Crane & Boat Embroidered Half-Sleeve T-Shirt<br>Dhairyam Embroidered Oversized T-Shirt<br>Wolves Among Sheep Embroidered Oversized T-Shirt<br>Colourpop Frenchie Embroidered Oversized T-Shirt |
-| Keepsakes | Beat Keeper Embroidered Oversized T-Shirt<br>MAMA Keepsake Appliqué Oversized T-Shirt<br>DAD Keepsake Varsity Appliqué Oversized T-Shirt<br>Custom Cat Portrait Embroidered Oversized T-Shirt<br>Personalised Kids' Embroidered Keepsake |
+| Keepsakes | Beat Keeper Embroidered Oversized T-Shirt<br>MAMA Keepsake Appliqué Oversized T-Shirt<br>DAD Keepsake Varsity Appliqué Oversized T-Shirt<br>Custom Cat Portrait Embroidered Oversized T-Shirt<br>Personalised Kids' Embroidered Keepsake<br>Custom Embroidery |
 | Utsav | Kids' Christmas Embroidered T-Shirt |
-| null | Custom Embroidery |
 
 ---
 
@@ -734,10 +733,10 @@ Generated from `docs/product-content.json`. 22 products.
 - **Was:** (new product)
 - **Price:** ₹1899 (shown as "Starting from") | **SKU:** RS-CUS-CUSTOM | **Theme template:** set to "custom" after import
 - **URL (unchanged):** /products/custom-embroidery
-- **Category:** null
+- **Category:** Keepsakes
 - **SEO title** (48 chars): Custom Embroidered T-Shirts & Hoodies | Reisutra
 - **SEO description** (150 chars): Custom embroidered T-shirts and hoodies. Portraits, pets, names, and logos stitched from your photo. Mockup before we stitch. Free shipping over ₹999.
-- **Tags:** Custom, Personalised, Embroidered
+- **Tags:** Keepsakes, Custom, Personalised, Embroidered
 - **Description:** 158 words
 
 > Your story, stitched. Send us a photo of someone you love, your pet, a name, or your logo, and we'll turn it into detailed embroidery on a piece made just for you.
