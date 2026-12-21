@@ -447,9 +447,9 @@
                 "product_types": "T-Shirt",
                 "product_tag": "size-oversized",
                 "chart_title": "Oversized T-shirt size chart",
-                "unit_note": "All measurements are in inches, taken with the garment laid flat.",
-                "columns": "Size, Chest, Length, Shoulder",
-                "rows": "S, 42, 27, 20\nM, 44, 28, 21\nL, 46, 29, 22\nXL, 48, 30, 23\nXXL, 50, 31, 24",
+                "unit_note": "All measurements are in inches.",
+                "columns": "Size, Chest, Body length, Sleeve length",
+                "rows": "XS, 40, 27, 8\nS, 42, 28, 8\nM, 44, 29, 9\nL, 46, 30, 9\nXL, 48, 31, 10\nXXL, 50, 32, 10",
                 "fit_note": "<p>Relaxed, drop-shoulder oversized fit. Pick your usual size for the oversized look, or one size down for a closer fit. Still unsure? Message us on WhatsApp and we’ll help you choose.</p>"
               },
               "blocks": {}

@@ -21,7 +21,19 @@
       "embroidery": "Naruto enjoying a bowl of ramen, stitched at the centre of the chest. It won't crack, peel, or fade.",
       "style": "Wear it with relaxed jeans, joggers, or cargo shorts. A great gift for anime fans.",
       "seoLead": "Naruto ramen embroidered oversized T-shirt",
-      "seoHook": "Threadwork that won't crack or fade."
+      "seoHook": "Threadwork that won't crack or fade.",
+      "freshOffTheLoom": false,
+      "alt": {
+        "1": "Rust oversized T-shirt with Naruto ramen embroidery on the chest",
+        "2": "Rust Naruto ramen embroidered T-shirt on a hanger outdoors",
+        "3": "Black oversized T-shirt with Naruto ramen embroidery on the chest",
+        "4": "Black Naruto ramen embroidered T-shirt on a hanger outdoors",
+        "5": "Off-white oversized T-shirt with Naruto ramen embroidery on the chest",
+        "6": "Off-white Naruto ramen embroidered T-shirt on a hanger outdoors",
+        "7": "Lilac oversized T-shirt with Naruto ramen embroidery on the chest",
+        "8": "Lilac Naruto ramen embroidered T-shirt on a hanger outdoors",
+        "9": "Close-up of the Naruto ramen embroidery on off-white, rust, black, and lilac"
+      }
     },
     {
       "handle": "anya-peekaboo-embroidered-oversized-t-shirt",
@@ -33,7 +45,16 @@
       "embroidery": "Anya Forger with her pink hair and green eyes, framed by a torn-paper effect on the front.",
       "style": "Wear it with denim shorts or wide-leg jeans. A fun gift for Spy x Family fans.",
       "seoLead": "Anya Forger embroidered oversized T-shirt",
-      "seoHook": "Spy x Family threadwork that lasts."
+      "seoHook": "Spy x Family threadwork that lasts.",
+      "freshOffTheLoom": true,
+      "alt": {
+        "1": "Lilac oversized T-shirt with Anya Forger peeking through torn-paper embroidery",
+        "2": "Close-up of the Anya Forger embroidery with pink hair and green eyes on lilac",
+        "3": "Black oversized T-shirt with Anya Forger torn-paper embroidery",
+        "4": "Close-up of the Anya Forger embroidery on black",
+        "5": "Off-white oversized T-shirt with Anya Forger torn-paper embroidery",
+        "6": "Close-up of the Anya Forger embroidery on off-white"
+      }
     },
     {
       "handle": "zenitsu-embroidered-oversized-t-shirt",
@@ -45,7 +66,19 @@
       "embroidery": "Zenitsu in his signature combat stance, with electric-blue lightning, on the front. It won't crack, peel, or fade.",
       "style": "Layer it under an open shirt or wear it with cargos. Made for Demon Slayer fans.",
       "seoLead": "Zenitsu embroidered oversized T-shirt",
-      "seoHook": "Demon Slayer threadwork that lasts."
+      "seoHook": "Demon Slayer threadwork that lasts.",
+      "freshOffTheLoom": false,
+      "alt": {
+        "1": "Rust oversized T-shirt with Zenitsu lightning embroidery on the chest",
+        "2": "Rust Zenitsu embroidered T-shirt on a hanger outdoors",
+        "3": "Lilac oversized T-shirt with Zenitsu lightning embroidery on the chest",
+        "4": "Black oversized T-shirt with Zenitsu lightning embroidery on the chest",
+        "5": "Black Zenitsu embroidered T-shirt on a hanger outdoors",
+        "6": "Off-white oversized T-shirt with Zenitsu lightning embroidery on the chest",
+        "7": "Off-white Zenitsu embroidered T-shirt on a hanger outdoors",
+        "8": "Man wearing the black Zenitsu embroidered oversized T-shirt",
+        "9": "Oversized T-shirt size chart with chest, body length, and sleeve length"
+      }
     },
     {
       "handle": "mrityunjay-embroidered-oversized-t-shirt",
@@ -58,7 +91,18 @@
       "embroidery": "The Trishul and \"मृत्युंजय\" in Devanagari, in raised thread at the centre of the chest.",
       "style": "Pair it with black denim or cargos for clean, everyday streetwear.",
       "seoLead": "Mrityunjay Trishul embroidered oversized T-shirt",
-      "seoHook": "Raised threadwork."
+      "seoHook": "Raised threadwork.",
+      "freshOffTheLoom": true,
+      "alt": {
+        "1": "Off-white oversized T-shirt with navy Trishul and Mrityunjay embroidery",
+        "2": "Off-white Mrityunjay Trishul T-shirt on a hanger outdoors",
+        "3": "Rust Mrityunjay Trishul T-shirt on a hanger outdoors",
+        "4": "Rust oversized T-shirt with cream Trishul and Mrityunjay embroidery",
+        "5": "Black Mrityunjay Trishul T-shirt on a hanger outdoors",
+        "6": "Black oversized T-shirt with cream Trishul and Mrityunjay embroidery",
+        "7": "Man wearing the black Mrityunjay Trishul embroidered oversized T-shirt",
+        "8": "Oversized T-shirt size chart with chest, body length, and sleeve length"
+      }
     },
     {
       "handle": "suryaputra-embroidered-oversized-t-shirt",
@@ -71,7 +115,17 @@
       "embroidery": "A stylised sun and \"सूर्यपुत्र\" in Devanagari, in raised red and metallic gold thread on the chest.",
       "style": "Wear it with dark denim or relaxed trousers for a bold, festive-ready look.",
       "seoLead": "Suryaputra embroidered oversized T-shirt",
-      "seoHook": "Red and gold threadwork."
+      "seoHook": "Red and gold threadwork.",
+      "freshOffTheLoom": true,
+      "alt": {
+        "1": "Black oversized T-shirt with red sun and gold Suryaputra embroidery",
+        "2": "Black Suryaputra embroidered T-shirt on a hanger outdoors",
+        "3": "Rust oversized T-shirt with red sun and gold Suryaputra embroidery",
+        "4": "Rust Suryaputra embroidered T-shirt on a hanger outdoors",
+        "5": "Off-white oversized T-shirt with red sun and gold Suryaputra embroidery",
+        "6": "Off-white Suryaputra embroidered T-shirt on a hanger outdoors",
+        "7": "Oversized T-shirt size chart with chest, body length, and sleeve length"
+      }
     },
     {
       "handle": "icarus-halo-embroidered-oversized-t-shirt-v2",
@@ -79,12 +133,28 @@
       "type": "OVT",
       "technique": "Embroidered",
       "title": "Icarus Halo Embroidered Oversized T-Shirt",
-      "intro": "A little mythology for every day. A winged Icarus is embroidered in fine monochrome thread inside a golden halo, a reminder to dream big and fly anyway.",
+      "intro": "A little mythology for every day. A winged Icarus falls across the front in fine monochrome thread, and a small Icarus in a golden halo sits at the back of the neck.",
       "meaning": "In Greek myth, Icarus flew on wings of feathers and wax. His story is about ambition, daring, and the pull of the sun.",
-      "embroidery": "A winged figure in detailed monochrome thread, framed by a golden-yellow halo on the chest.",
+      "embroidery": "A falling winged Icarus in detailed monochrome thread on the front, and a small Icarus in a golden halo at the back neck.",
       "style": "Pair it with denim or cargos for an easy, understated look.",
       "seoLead": "Icarus Halo embroidered oversized T-shirt",
-      "seoHook": "Fine monochrome threadwork."
+      "seoHook": "Fine monochrome threadwork.",
+      "freshOffTheLoom": true,
+      "alt": {
+        "1": "Black oversized T-shirt with falling Icarus embroidery on the front",
+        "2": "Close-up of the monochrome Icarus embroidery on black",
+        "3": "Back of the black T-shirt with a small Icarus in a golden halo at the neck",
+        "4": "Close-up of the Icarus and golden halo embroidery on the back",
+        "5": "Off-white oversized T-shirt with falling Icarus embroidery on the front",
+        "6": "Back of the off-white T-shirt with the Icarus halo emblem at the neck",
+        "7": "Rust oversized T-shirt with falling Icarus embroidery on the front",
+        "8": "Back of the rust T-shirt with the Icarus halo emblem at the neck",
+        "9": "Back of the lilac T-shirt with the Icarus halo emblem at the neck",
+        "10": "Lilac oversized T-shirt with falling Icarus embroidery on the front",
+        "11": "Icarus Halo T-shirt front and back embroidery in off-white, rust, black, and lilac",
+        "12": "Icarus Halo T-shirt front and back embroidery in off-white, rust, black, and lilac",
+        "13": "Oversized T-shirt size chart with chest, body length, and sleeve length"
+      }
     },
     {
       "handle": "great-wave-embroidered-oversized-t-shirt",
@@ -96,7 +166,18 @@
       "embroidery": "A towering wave with white foam, tiny fishing boats, and Mount Fuji, breaking out of a navy frame on the chest.",
       "style": "Wear it with light denim or chinos. A great pick for art and ocean lovers.",
       "seoLead": "Great Wave embroidered oversized T-shirt",
-      "seoHook": "Ukiyo-e art in layered thread."
+      "seoHook": "Ukiyo-e art in layered thread.",
+      "freshOffTheLoom": true,
+      "alt": {
+        "1": "Rust oversized T-shirt with Great Wave embroidery on the chest",
+        "2": "Rust Great Wave embroidered T-shirt on a hanger outdoors",
+        "3": "Black oversized T-shirt with Great Wave embroidery on the chest",
+        "4": "Black Great Wave embroidered T-shirt on a hanger outdoors",
+        "5": "Lilac oversized T-shirt with Great Wave embroidery on the chest",
+        "6": "Off-white oversized T-shirt with Great Wave embroidery on the chest",
+        "7": "Off-white Great Wave embroidered T-shirt on a hanger outdoors",
+        "8": "Oversized T-shirt size chart with chest, body length, and sleeve length"
+      }
     },
     {
       "handle": "northern-lights-lighthouse-embroidered-tee",
@@ -108,7 +189,15 @@
       "embroidery": "A lighthouse under teal, green, violet, and magenta northern lights, in a navy-bordered frame on the chest.",
       "style": "Wear it with jeans and a light jacket for evening plans or travel days.",
       "seoLead": "Northern Lights lighthouse embroidered oversized T-shirt",
-      "seoHook": "Layered threadwork."
+      "seoHook": "Layered threadwork.",
+      "freshOffTheLoom": false,
+      "alt": {
+        "1": "Black oversized T-shirt with northern lights lighthouse embroidery on the chest",
+        "2": "Black northern lights lighthouse T-shirt on a hanger outdoors",
+        "3": "Lilac oversized T-shirt with northern lights lighthouse embroidery on the chest",
+        "4": "Off-white oversized T-shirt with northern lights lighthouse embroidery on the chest",
+        "5": "Rust oversized T-shirt with northern lights lighthouse embroidery on the chest"
+      }
     },
     {
       "handle": "camp-under-the-stars-premium-embroidered-terry-cotton-t-shirt-navy-blue",
@@ -120,7 +209,20 @@
       "embroidery": "A night campsite with pine trees, a tent, a campfire, and a moonlit sky. It won't crack, peel, or fade.",
       "style": "Made for road trips, weekend getaways, and campfire nights. A great gift for outdoor lovers.",
       "seoLead": "Camp Under the Stars embroidered oversized T-shirt",
-      "seoHook": "Outdoor scene in rich thread."
+      "seoHook": "Outdoor scene in rich thread.",
+      "freshOffTheLoom": true,
+      "alt": {
+        "1": "Black oversized T-shirt with Camp Under the Stars embroidery on the chest",
+        "2": "Black Camp Under the Stars T-shirt on a hanger outdoors",
+        "3": "Lilac oversized T-shirt with Camp Under the Stars embroidery on the chest",
+        "4": "Lilac Camp Under the Stars T-shirt on a hanger outdoors",
+        "5": "Off-white Camp Under the Stars T-shirt on a hanger outdoors",
+        "6": "Off-white oversized T-shirt with Camp Under the Stars embroidery on the chest",
+        "7": "Rust oversized T-shirt with Camp Under the Stars embroidery on the chest",
+        "8": "Rust Camp Under the Stars T-shirt on a hanger outdoors",
+        "9": "Oversized T-shirt size chart with chest, body length, and sleeve length",
+        "10": "Close-up of the embroidered tent, campfire, pine trees, and moon"
+      }
     },
     {
       "handle": "serenity-flight-embroidered-oversized-t-shirt",
@@ -132,7 +234,20 @@
       "embroidery": "Swallows in multi-tonal blue thread, gliding across the chest and toward the waist.",
       "style": "Wear it with light denim or linen trousers for an easy, elevated look.",
       "seoLead": "Serenity Flight embroidered oversized T-shirt",
-      "seoHook": "Blue swallow threadwork."
+      "seoHook": "Blue swallow threadwork.",
+      "freshOffTheLoom": true,
+      "alt": {
+        "1": "Off-white oversized T-shirt with two blue swallows embroidered on the front",
+        "2": "Off-white Serenity Flight T-shirt on a hanger outdoors",
+        "3": "Rust oversized T-shirt with two blue swallows embroidered on the front",
+        "4": "Rust Serenity Flight T-shirt on a hanger outdoors",
+        "5": "Lilac oversized T-shirt with two blue swallows embroidered on the front",
+        "6": "Black oversized T-shirt with two blue swallows embroidered on the front",
+        "7": "Black Serenity Flight T-shirt on a hanger outdoors",
+        "8": "Close-up of a blue swallow embroidered on the chest",
+        "9": "Close-up of the blue swallow embroidery with spread wings",
+        "10": "Oversized T-shirt size chart with chest, body length, and sleeve length"
+      }
     },
     {
       "handle": "swan-lake-cross-stitch-embroidered-oversized-t-shirt",
@@ -144,7 +259,19 @@
       "embroidery": "A white swan on a deep blue lake, framed by green willows and golden light, in classic cross-stitch.",
       "style": "Wear it with wide-leg jeans or a skirt for a soft, vintage-inspired look.",
       "seoLead": "Swan Lake cross-stitch embroidered oversized T-shirt",
-      "seoHook": "Classic cross-stitch."
+      "seoHook": "Classic cross-stitch.",
+      "freshOffTheLoom": true,
+      "alt": {
+        "1": "Lilac oversized T-shirt with Swan Lake cross-stitch embroidery on the chest",
+        "2": "Lilac Swan Lake cross-stitch T-shirt on a hanger outdoors",
+        "3": "Rust Swan Lake cross-stitch T-shirt on a hanger outdoors",
+        "4": "Rust oversized T-shirt with Swan Lake cross-stitch embroidery on the chest",
+        "5": "Black Swan Lake cross-stitch T-shirt on a hanger outdoors",
+        "6": "Off-white Swan Lake cross-stitch T-shirt on a hanger outdoors",
+        "7": "Black oversized T-shirt with Swan Lake cross-stitch embroidery on the chest",
+        "8": "Off-white oversized T-shirt with Swan Lake cross-stitch embroidery on the chest",
+        "9": "Oversized T-shirt size chart with chest, body length, and sleeve length"
+      }
     },
     {
       "handle": "origami-crane-boat-embroidered-half-sleeve-tee",
@@ -156,11 +283,22 @@
       "embroidery": "A purple crane, a green pinwheel, an orange fortune teller, and a blue paper boat.",
       "style": "Easy with chinos or shorts. A thoughtful gift for anyone who loves craft and design.",
       "seoLead": "Origami crane & boat embroidered half-sleeve T-shirt",
-      "seoHook": "Textured threadwork."
+      "seoHook": "Textured threadwork.",
+      "freshOffTheLoom": true,
+      "alt": {
+        "1": "Off-white half-sleeve T-shirt with origami crane, pinwheel, fortune teller, and boat embroidery",
+        "2": "Off-white origami embroidered T-shirt on a hanger outdoors",
+        "3": "Rust half-sleeve T-shirt with origami icon embroidery across the chest",
+        "4": "Rust origami embroidered T-shirt on a hanger outdoors",
+        "5": "Lilac half-sleeve T-shirt with origami icon embroidery across the chest",
+        "6": "Black half-sleeve T-shirt with origami icon embroidery across the chest",
+        "7": "Black origami embroidered T-shirt on a hanger outdoors",
+        "8": "Oversized T-shirt size chart with chest, body length, and sleeve length"
+      }
     },
     {
       "handle": "dhairyam-the-courage-within-embroidered-oversized-black-t-shirt",
-      "category": "Spirit",
+      "category": "Origin",
       "type": "OVT",
       "technique": "Embroidered",
       "title": "Dhairyam Embroidered Oversized T-Shirt",
@@ -169,11 +307,18 @@
       "embroidery": "A red anatomical heart in a glass jar with \"धैर्यम्\" in Devanagari, on the front.",
       "style": "Wear it with black denim or relaxed trousers. A meaningful gift for someone going through a tough chapter.",
       "seoLead": "Dhairyam embroidered oversized T-shirt",
-      "seoHook": "Heart-in-a-jar threadwork."
+      "seoHook": "Heart-in-a-jar threadwork.",
+      "freshOffTheLoom": true,
+      "alt": {
+        "1": "Black oversized T-shirt with a red heart in a jar and Dhairyam embroidery",
+        "2": "Lilac oversized T-shirt with a red heart in a jar and Dhairyam embroidery",
+        "3": "Rust oversized T-shirt with a red heart in a jar and Dhairyam embroidery",
+        "4": "Off-white oversized T-shirt with a red heart in a jar and Dhairyam embroidery"
+      }
     },
     {
       "handle": "wolves-among-sheep-black-embroidered-oversized-t-shirt",
-      "category": "Spirit",
+      "category": "Origin",
       "type": "OVT",
       "technique": "Embroidered",
       "title": "Wolves Among Sheep Embroidered Oversized T-Shirt",
@@ -181,11 +326,22 @@
       "embroidery": "A red wolf among white sheep, topped with \"Wolves Among Sheep\" lettering.",
       "style": "Pair it with denim, cargos, or layered streetwear.",
       "seoLead": "Wolves Among Sheep embroidered oversized T-shirt",
-      "seoHook": "Bold statement threadwork."
+      "seoHook": "Bold statement threadwork.",
+      "freshOffTheLoom": true,
+      "alt": {
+        "1": "Black oversized T-shirt with a red wolf among white sheep and Wolves Among Sheep lettering",
+        "2": "Black Wolves Among Sheep T-shirt on a hanger outdoors",
+        "3": "Off-white oversized T-shirt with Wolves Among Sheep embroidery",
+        "4": "Off-white Wolves Among Sheep T-shirt on a hanger outdoors",
+        "5": "Lilac oversized T-shirt with Wolves Among Sheep embroidery",
+        "6": "Rust oversized T-shirt with Wolves Among Sheep embroidery",
+        "7": "Rust Wolves Among Sheep T-shirt on a hanger outdoors",
+        "8": "Oversized T-shirt size chart with chest, body length, and sleeve length"
+      }
     },
     {
       "handle": "cream-drumstick-embroidered-oversized-t-shirt",
-      "category": "Spirit",
+      "category": "Keepsakes",
       "type": "OVT",
       "technique": "Embroidered",
       "title": "Beat Keeper Embroidered Oversized T-Shirt",
@@ -193,11 +349,22 @@
       "embroidery": "A drum-kit heartbeat line across the chest, and a fist gripping drumsticks across the back.",
       "style": "Wear it to gigs, jam sessions, or every day. A great gift for the drummer in your life.",
       "seoLead": "Beat Keeper drummer embroidered oversized T-shirt",
-      "seoHook": "Front and back threadwork."
+      "seoHook": "Front and back threadwork.",
+      "freshOffTheLoom": true,
+      "alt": {
+        "1": "Back of the off-white T-shirt with a fist gripping drumsticks embroidery",
+        "2": "Front of the off-white T-shirt with a drum-kit heartbeat line embroidery",
+        "3": "Back of the black T-shirt with a fist gripping drumsticks embroidery",
+        "4": "Back of the rust T-shirt with a fist gripping drumsticks embroidery",
+        "5": "Front of the rust T-shirt with a drum-kit heartbeat line embroidery",
+        "6": "Front of the black T-shirt with a drum-kit heartbeat line embroidery",
+        "7": "Back of the lilac T-shirt with a fist gripping drumsticks embroidery",
+        "8": "Front of the lilac T-shirt with a drum-kit heartbeat line embroidery"
+      }
     },
     {
       "handle": "colourpop-frenchie-embroidered-t-shirt",
-      "category": "Spirit",
+      "category": "Origin",
       "type": "OVT",
       "technique": "Embroidered",
       "title": "Colourpop Frenchie Embroidered Oversized T-Shirt",
@@ -205,7 +372,12 @@
       "embroidery": "A French bulldog portrait in expressive linework, with pops of navy, lilac, green, and red.",
       "style": "Easy with jeans or chinos. A fun pick for dog lovers.",
       "seoLead": "Colourpop Frenchie embroidered oversized T-shirt",
-      "seoHook": "Expressive, colourful threadwork."
+      "seoHook": "Expressive, colourful threadwork.",
+      "freshOffTheLoom": true,
+      "alt": {
+        "1": "Off-white oversized T-shirt with a colourful French bulldog embroidery",
+        "2": "Close-up of the French bulldog embroidery in navy, lilac, green, and red thread"
+      }
     },
     {
       "handle": "mama-oversized-embroidered-t-shirt",
@@ -215,12 +387,23 @@
       "personalised": true,
       "title": "MAMA Keepsake Appliqué Oversized T-Shirt",
       "intro": "Not just a T-shirt: a piece of your little one's story. The bold MAMA letters are made from your baby's outgrown clothes, giving those tiny outfits a new life you can wear every day.",
-      "madeForYou": "Choose your size and colour, then send us the baby clothes you'd like to use. We'll confirm the details with you before we start. Every shirt is one of a kind.",
-      "embroidery": "Bold MAMA letters cut from your baby's own clothes.",
+      "madeForYou": "Choose your size and colour, then send us the baby clothes you'd like to use and your \"Since\" year. We'll confirm the details with you before we start. Every shirt is one of a kind.",
+      "embroidery": "Bold MAMA letters cut from your baby's own clothes, with \"Since\" and your year embroidered below.",
       "embroideryLabel": "Appliqué",
       "style": "A meaningful gift for baby showers, Mother's Day, or a first-time mum.",
       "seoLead": "MAMA keepsake appliqué oversized T-shirt",
-      "seoHook": "Made from your baby's clothes."
+      "seoHook": "Made from your baby's clothes.",
+      "freshOffTheLoom": false,
+      "alt": {
+        "1": "Lilac oversized T-shirt with MAMA appliqué letters and Since 2025",
+        "2": "Lilac MAMA appliqué T-shirt on a hanger outdoors",
+        "3": "Black oversized T-shirt with MAMA appliqué letters and Since 2025",
+        "4": "Black MAMA appliqué T-shirt on a hanger outdoors",
+        "5": "Rust oversized T-shirt with MAMA appliqué letters and Since 2025",
+        "6": "Rust MAMA appliqué T-shirt on a hanger outdoors",
+        "7": "Off-white oversized T-shirt with MAMA appliqué letters and Since 2025",
+        "8": "Off-white MAMA appliqué T-shirt on a hanger outdoors"
+      }
     },
     {
       "handle": "custom-baby-clothing-keepsake-varsity-t-shirt-personalised-dad",
@@ -235,7 +418,14 @@
       "embroideryLabel": "Appliqué",
       "style": "A meaningful gift for new dads, Father's Day, or a first birthday.",
       "seoLead": "DAD keepsake varsity appliqué oversized T-shirt",
-      "seoHook": "Made from your baby's clothes."
+      "seoHook": "Made from your baby's clothes.",
+      "freshOffTheLoom": true,
+      "alt": {
+        "1": "Black oversized T-shirt with varsity DAD appliqué and Since 2025",
+        "2": "Off-white oversized T-shirt with varsity DAD appliqué and Since 2025",
+        "3": "Rust oversized T-shirt with varsity DAD appliqué and Since 2025",
+        "4": "Folded black T-shirt beside cream baby clothes used for the appliqué"
+      }
     },
     {
       "handle": "custom-cat-portrait-embroidered-t-shirt",
@@ -246,10 +436,15 @@
       "title": "Custom Cat Portrait Embroidered Oversized T-Shirt",
       "intro": "A little love, stitched forever. We embroider your cat's portrait from your own photo, so you can keep your companion close every day.",
       "madeForYou": "Send us a clear photo of your cat on WhatsApp. We'll confirm the design, price, and timeline before we start. Each portrait follows your photo, so it will differ from the example shown.",
-      "embroidery": "Your cat's portrait, embroidered from your photo. Shown here with a red heart frame.",
+      "embroidery": "Your cat's portrait, embroidered from your photo on the left chest. Shown here with a red heart frame.",
       "style": "A thoughtful gift for any cat lover.",
       "seoLead": "Custom cat portrait embroidered oversized T-shirt",
-      "seoHook": "Stitched from your photo."
+      "seoHook": "Stitched from your photo.",
+      "freshOffTheLoom": true,
+      "alt": {
+        "1": "Off-white oversized T-shirt with an embroidered cat portrait in a red heart",
+        "2": "Customer's cat photo beside the finished embroidered cat portrait"
+      }
     },
     {
       "handle": "personalized-kids-gifts-custom-embroidery-thoughtful-keepsakes",
@@ -269,7 +464,14 @@
       "style": "Made for birthdays, baby showers, and celebrations. Arrives ready to gift.",
       "seoLead": "Personalised kids' embroidered gifts",
       "seoHook": "Names, initials, and custom designs.",
-      "seoFabric": ""
+      "seoFabric": "",
+      "freshOffTheLoom": false,
+      "alt": {
+        "1": "Kids denim dress with a personalised name and pet portrait appliqué",
+        "2": "Reisutra gift box tied with a brown satin ribbon",
+        "3": "Black kids T-shirt embroidered with Big Brother and a personalised name",
+        "4": "Personalised Big Brother T-shirt packed in a Reisutra gift box"
+      }
     },
     {
       "handle": "kids-christmas-t-shirt",
@@ -286,7 +488,16 @@
       "style": "Pair it with jeans, shorts, or a favourite winter layer.",
       "seoLead": "Kids' Christmas embroidered T-shirt",
       "seoHook": "Six festive designs, ages 0-12.",
-      "seoFabric": "in 180 GSM cotton."
+      "seoFabric": "in 180 GSM cotton.",
+      "freshOffTheLoom": false,
+      "alt": {
+        "1": "White kids T-shirt with a Christmas dachshund embroidery",
+        "2": "Red kids T-shirt with a pink car carrying a Christmas tree embroidery",
+        "3": "Red kids T-shirt with Christmas toys embroidery",
+        "4": "Black kids T-shirt with Winnie the Pooh Christmas embroidery",
+        "5": "White kids T-shirt with a Christmas teddy bear and stars embroidery",
+        "6": "Black kids T-shirt with a rocking horse embroidery"
+      }
     }
   ],
   "unchanged": {

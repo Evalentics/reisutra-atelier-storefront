@@ -77,7 +77,8 @@ function tags(p) {
   const garment = { OVT: 'Oversized T-Shirt', HST: 'Half-Sleeve T-Shirt', KDT: 'Kids T-Shirt' }[p.type];
   const technique = p.technique === 'Cross-Stitch' ? ['Embroidered', 'Cross-Stitch'] : [p.technique];
   const fabric = p.kids ? (pick(p, 'fabric', null) ? '180 GSM Cotton' : null) : '240 GSM French Terry Cotton';
-  return [p.category, garment, ...technique, fabric, p.kids ? 'Kids' : 'Unisex', p.personalised ? 'Personalised' : null].filter(Boolean);
+  // The category tag and "Fresh Off the Loom" drive the automated collections.
+  return [p.category, p.freshOffTheLoom ? 'Fresh Off the Loom' : null, garment, ...technique, fabric, p.kids ? 'Kids' : 'Unisex', p.personalised ? 'Personalised' : null].filter(Boolean);
 }
 
 const colourName = (v) => String(v).split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
@@ -96,8 +97,10 @@ function altTexts(p, rows, H) {
   images.forEach((r, i) => {
     const src = g(r, 'Image Src');
     const value = byImage.get(src);
+    const written = p.alt && p.alt[g(r, 'Image Position')];
     let alt;
-    if (value && /colou?r/i.test(optionName)) alt = `${p.title} in ${colourName(value)}`;
+    if (written) alt = written;
+    else if (value && /colou?r/i.test(optionName)) alt = `${p.title} in ${colourName(value)}`;
     else if (value) alt = `${p.title}, ${value} design`;
     else if (i === 0) alt = p.title;
     else alt = `${p.title}, view ${i + 1}`;

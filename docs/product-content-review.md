@@ -8,9 +8,8 @@ Generated from `docs/product-content.json`. 21 products.
 |---|---|
 | Otaku | Naruto Ramen Embroidered Oversized T-Shirt<br>Anya Forger Embroidered Oversized T-Shirt<br>Zenitsu Embroidered Oversized T-Shirt |
 | Divine | Mrityunjay Trishul Embroidered Oversized T-Shirt<br>Suryaputra Embroidered Oversized T-Shirt<br>Icarus Halo Embroidered Oversized T-Shirt |
-| Origin | Great Wave Embroidered Oversized T-Shirt<br>Northern Lights Lighthouse Embroidered Oversized T-Shirt<br>Camp Under the Stars Embroidered Oversized T-Shirt<br>Serenity Flight Embroidered Oversized T-Shirt<br>Swan Lake Cross-Stitch Embroidered Oversized T-Shirt<br>Origami Crane & Boat Embroidered Half-Sleeve T-Shirt |
-| Spirit | Dhairyam Embroidered Oversized T-Shirt<br>Wolves Among Sheep Embroidered Oversized T-Shirt<br>Beat Keeper Embroidered Oversized T-Shirt<br>Colourpop Frenchie Embroidered Oversized T-Shirt |
-| Keepsakes | MAMA Keepsake Appliqué Oversized T-Shirt<br>DAD Keepsake Varsity Appliqué Oversized T-Shirt<br>Custom Cat Portrait Embroidered Oversized T-Shirt<br>Personalised Kids' Embroidered Keepsake |
+| Origin | Great Wave Embroidered Oversized T-Shirt<br>Northern Lights Lighthouse Embroidered Oversized T-Shirt<br>Camp Under the Stars Embroidered Oversized T-Shirt<br>Serenity Flight Embroidered Oversized T-Shirt<br>Swan Lake Cross-Stitch Embroidered Oversized T-Shirt<br>Origami Crane & Boat Embroidered Half-Sleeve T-Shirt<br>Dhairyam Embroidered Oversized T-Shirt<br>Wolves Among Sheep Embroidered Oversized T-Shirt<br>Colourpop Frenchie Embroidered Oversized T-Shirt |
+| Keepsakes | Beat Keeper Embroidered Oversized T-Shirt<br>MAMA Keepsake Appliqué Oversized T-Shirt<br>DAD Keepsake Varsity Appliqué Oversized T-Shirt<br>Custom Cat Portrait Embroidered Oversized T-Shirt<br>Personalised Kids' Embroidered Keepsake |
 | Utsav | Kids' Christmas Embroidered T-Shirt |
 
 ---
@@ -38,15 +37,15 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (9 images):
 
-- Naruto Ramen Embroidered Oversized T-Shirt in Rust
-- Naruto Ramen Embroidered Oversized T-Shirt, view 2
-- Naruto Ramen Embroidered Oversized T-Shirt in Black
-- Naruto Ramen Embroidered Oversized T-Shirt, view 4
-- Naruto Ramen Embroidered Oversized T-Shirt in Off White
-- Naruto Ramen Embroidered Oversized T-Shirt, view 6
-- Naruto Ramen Embroidered Oversized T-Shirt in Lilac
-- Naruto Ramen Embroidered Oversized T-Shirt, view 8
-- Naruto Ramen Embroidered Oversized T-Shirt, view 9
+- Rust oversized T-shirt with Naruto ramen embroidery on the chest
+- Rust Naruto ramen embroidered T-shirt on a hanger outdoors
+- Black oversized T-shirt with Naruto ramen embroidery on the chest
+- Black Naruto ramen embroidered T-shirt on a hanger outdoors
+- Off-white oversized T-shirt with Naruto ramen embroidery on the chest
+- Off-white Naruto ramen embroidered T-shirt on a hanger outdoors
+- Lilac oversized T-shirt with Naruto ramen embroidery on the chest
+- Lilac Naruto ramen embroidered T-shirt on a hanger outdoors
+- Close-up of the Naruto ramen embroidery on off-white, rust, black, and lilac
 
 ---
 
@@ -57,7 +56,7 @@ Generated from `docs/product-content.json`. 21 products.
 - **Category:** Otaku
 - **SEO title** (52 chars): Anya Forger Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (134 chars): Anya Forger embroidered oversized T-shirt in 240 GSM French terry cotton. Spy x Family threadwork that lasts. Free shipping over ₹999.
-- **Tags:** Otaku, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Otaku, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
 - **Description:** 94 words
 
 > A little Anya, a lot of personality. Spy x Family's favourite telepath peeks out from a torn-paper frame, stitched in playful, textured detail.
@@ -73,12 +72,12 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (6 images):
 
-- Anya Forger Embroidered Oversized T-Shirt in Lilac
-- Anya Forger Embroidered Oversized T-Shirt, view 2
-- Anya Forger Embroidered Oversized T-Shirt in Black
-- Anya Forger Embroidered Oversized T-Shirt, view 4
-- Anya Forger Embroidered Oversized T-Shirt in Off White
-- Anya Forger Embroidered Oversized T-Shirt, view 6
+- Lilac oversized T-shirt with Anya Forger peeking through torn-paper embroidery
+- Close-up of the Anya Forger embroidery with pink hair and green eyes on lilac
+- Black oversized T-shirt with Anya Forger torn-paper embroidery
+- Close-up of the Anya Forger embroidery on black
+- Off-white oversized T-shirt with Anya Forger torn-paper embroidery
+- Close-up of the Anya Forger embroidery on off-white
 
 ---
 
@@ -105,15 +104,15 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (9 images):
 
-- Zenitsu Embroidered Oversized T-Shirt in Rust
-- Zenitsu Embroidered Oversized T-Shirt, view 2
-- Zenitsu Embroidered Oversized T-Shirt in Lilac
-- Zenitsu Embroidered Oversized T-Shirt in Black
-- Zenitsu Embroidered Oversized T-Shirt, view 5
-- Zenitsu Embroidered Oversized T-Shirt in Off White
-- Zenitsu Embroidered Oversized T-Shirt, view 7
-- Zenitsu Embroidered Oversized T-Shirt, view 8
-- Zenitsu Embroidered Oversized T-Shirt, view 9
+- Rust oversized T-shirt with Zenitsu lightning embroidery on the chest
+- Rust Zenitsu embroidered T-shirt on a hanger outdoors
+- Lilac oversized T-shirt with Zenitsu lightning embroidery on the chest
+- Black oversized T-shirt with Zenitsu lightning embroidery on the chest
+- Black Zenitsu embroidered T-shirt on a hanger outdoors
+- Off-white oversized T-shirt with Zenitsu lightning embroidery on the chest
+- Off-white Zenitsu embroidered T-shirt on a hanger outdoors
+- Man wearing the black Zenitsu embroidered oversized T-shirt
+- Oversized T-shirt size chart with chest, body length, and sleeve length
 
 ---
 
@@ -124,7 +123,7 @@ Generated from `docs/product-content.json`. 21 products.
 - **Category:** Divine
 - **SEO title** (59 chars): Mrityunjay Trishul Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (124 chars): Mrityunjay Trishul embroidered oversized T-shirt in 240 GSM French terry cotton. Raised threadwork. Free shipping over ₹999.
-- **Tags:** Divine, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Divine, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
 - **Description:** 112 words
 
 > Strength, stitched. The sacred Trishul and the word "मृत्युंजय" are embroidered in raised thread on the chest, for a piece that feels as powerful as it looks.
@@ -143,14 +142,14 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (8 images):
 
-- Mrityunjay Trishul Embroidered Oversized T-Shirt in Off White
-- Mrityunjay Trishul Embroidered Oversized T-Shirt, view 2
-- Mrityunjay Trishul Embroidered Oversized T-Shirt, view 3
-- Mrityunjay Trishul Embroidered Oversized T-Shirt in Rust
-- Mrityunjay Trishul Embroidered Oversized T-Shirt, view 5
-- Mrityunjay Trishul Embroidered Oversized T-Shirt in Black
-- Mrityunjay Trishul Embroidered Oversized T-Shirt, view 7
-- Mrityunjay Trishul Embroidered Oversized T-Shirt, view 8
+- Off-white oversized T-shirt with navy Trishul and Mrityunjay embroidery
+- Off-white Mrityunjay Trishul T-shirt on a hanger outdoors
+- Rust Mrityunjay Trishul T-shirt on a hanger outdoors
+- Rust oversized T-shirt with cream Trishul and Mrityunjay embroidery
+- Black Mrityunjay Trishul T-shirt on a hanger outdoors
+- Black oversized T-shirt with cream Trishul and Mrityunjay embroidery
+- Man wearing the black Mrityunjay Trishul embroidered oversized T-shirt
+- Oversized T-shirt size chart with chest, body length, and sleeve length
 
 ---
 
@@ -161,7 +160,7 @@ Generated from `docs/product-content.json`. 21 products.
 - **Category:** Divine
 - **SEO title** (51 chars): Suryaputra Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (122 chars): Suryaputra embroidered oversized T-shirt in 240 GSM French terry cotton. Red and gold threadwork. Free shipping over ₹999.
-- **Tags:** Divine, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Divine, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
 - **Description:** 115 words
 
 > Carry the light of the sun. A stylised sun and the word "सूर्यपुत्र" glow on the chest in rich red and metallic gold thread.
@@ -180,13 +179,13 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (7 images):
 
-- Suryaputra Embroidered Oversized T-Shirt in Black
-- Suryaputra Embroidered Oversized T-Shirt, view 2
-- Suryaputra Embroidered Oversized T-Shirt in Rust
-- Suryaputra Embroidered Oversized T-Shirt, view 4
-- Suryaputra Embroidered Oversized T-Shirt in Off White
-- Suryaputra Embroidered Oversized T-Shirt, view 6
-- Suryaputra Embroidered Oversized T-Shirt, view 7
+- Black oversized T-shirt with red sun and gold Suryaputra embroidery
+- Black Suryaputra embroidered T-shirt on a hanger outdoors
+- Rust oversized T-shirt with red sun and gold Suryaputra embroidery
+- Rust Suryaputra embroidered T-shirt on a hanger outdoors
+- Off-white oversized T-shirt with red sun and gold Suryaputra embroidery
+- Off-white Suryaputra embroidered T-shirt on a hanger outdoors
+- Oversized T-shirt size chart with chest, body length, and sleeve length
 
 ---
 
@@ -197,16 +196,16 @@ Generated from `docs/product-content.json`. 21 products.
 - **Category:** Divine
 - **SEO title** (52 chars): Icarus Halo Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (126 chars): Icarus Halo embroidered oversized T-shirt in 240 GSM French terry cotton. Fine monochrome threadwork. Free shipping over ₹999.
-- **Tags:** Divine, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
-- **Description:** 116 words
+- **Tags:** Divine, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Description:** 129 words
 
-> A little mythology for every day. A winged Icarus is embroidered in fine monochrome thread inside a golden halo, a reminder to dream big and fly anyway.
+> A little mythology for every day. A winged Icarus falls across the front in fine monochrome thread, and a small Icarus in a golden halo sits at the back of the neck.
 >
 > **The meaning**
 > In Greek myth, Icarus flew on wings of feathers and wax. His story is about ambition, daring, and the pull of the sun.
 >
 > **Highlights**
-> - **Embroidery:** A winged figure in detailed monochrome thread, framed by a golden-yellow halo on the chest.
+> - **Embroidery:** A falling winged Icarus in detailed monochrome thread on the front, and a small Icarus in a golden halo at the back neck.
 > - **Fabric:** 240 GSM French terry cotton. Heavyweight, soft, and breathable.
 > - **Fit:** Oversized and unisex, with dropped shoulders. See the size guide for measurements.
 > - **Finish:** Ribbed crew neck that holds its shape, wash after wash.
@@ -216,19 +215,19 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (13 images):
 
-- Icarus Halo Embroidered Oversized T-Shirt in Black
-- Icarus Halo Embroidered Oversized T-Shirt, view 2
-- Icarus Halo Embroidered Oversized T-Shirt, view 3
-- Icarus Halo Embroidered Oversized T-Shirt, view 4
-- Icarus Halo Embroidered Oversized T-Shirt in Off White
-- Icarus Halo Embroidered Oversized T-Shirt, view 6
-- Icarus Halo Embroidered Oversized T-Shirt in Rust
-- Icarus Halo Embroidered Oversized T-Shirt, view 8
-- Icarus Halo Embroidered Oversized T-Shirt, view 9
-- Icarus Halo Embroidered Oversized T-Shirt in Lilac
-- Icarus Halo Embroidered Oversized T-Shirt, view 11
-- Icarus Halo Embroidered Oversized T-Shirt, view 12
-- Icarus Halo Embroidered Oversized T-Shirt, view 13
+- Black oversized T-shirt with falling Icarus embroidery on the front
+- Close-up of the monochrome Icarus embroidery on black
+- Back of the black T-shirt with a small Icarus in a golden halo at the neck
+- Close-up of the Icarus and golden halo embroidery on the back
+- Off-white oversized T-shirt with falling Icarus embroidery on the front
+- Back of the off-white T-shirt with the Icarus halo emblem at the neck
+- Rust oversized T-shirt with falling Icarus embroidery on the front
+- Back of the rust T-shirt with the Icarus halo emblem at the neck
+- Back of the lilac T-shirt with the Icarus halo emblem at the neck
+- Lilac oversized T-shirt with falling Icarus embroidery on the front
+- Icarus Halo T-shirt front and back embroidery in off-white, rust, black, and lilac
+- Icarus Halo T-shirt front and back embroidery in off-white, rust, black, and lilac
+- Oversized T-shirt size chart with chest, body length, and sleeve length
 
 ---
 
@@ -239,7 +238,7 @@ Generated from `docs/product-content.json`. 21 products.
 - **Category:** Origin
 - **SEO title** (51 chars): Great Wave Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (128 chars): Great Wave embroidered oversized T-shirt in 240 GSM French terry cotton. Ukiyo-e art in layered thread. Free shipping over ₹999.
-- **Tags:** Origin, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
 - **Description:** 97 words
 
 > Calm sky, rising wave. Inspired by Japanese ukiyo-e art, this wave is built in layered, directional thread that gives the water real movement.
@@ -255,14 +254,14 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (8 images):
 
-- Great Wave Embroidered Oversized T-Shirt in Rust
-- Great Wave Embroidered Oversized T-Shirt, view 2
-- Great Wave Embroidered Oversized T-Shirt in Black
-- Great Wave Embroidered Oversized T-Shirt, view 4
-- Great Wave Embroidered Oversized T-Shirt in Lilac
-- Great Wave Embroidered Oversized T-Shirt in Off White
-- Great Wave Embroidered Oversized T-Shirt, view 7
-- Great Wave Embroidered Oversized T-Shirt, view 8
+- Rust oversized T-shirt with Great Wave embroidery on the chest
+- Rust Great Wave embroidered T-shirt on a hanger outdoors
+- Black oversized T-shirt with Great Wave embroidery on the chest
+- Black Great Wave embroidered T-shirt on a hanger outdoors
+- Lilac oversized T-shirt with Great Wave embroidery on the chest
+- Off-white oversized T-shirt with Great Wave embroidery on the chest
+- Off-white Great Wave embroidered T-shirt on a hanger outdoors
+- Oversized T-shirt size chart with chest, body length, and sleeve length
 
 ---
 
@@ -289,11 +288,11 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (5 images):
 
-- Northern Lights Lighthouse Embroidered Oversized T-Shirt in Black
-- Northern Lights Lighthouse Embroidered Oversized T-Shirt, view 2
-- Northern Lights Lighthouse Embroidered Oversized T-Shirt in Lilac
-- Northern Lights Lighthouse Embroidered Oversized T-Shirt in Off White
-- Northern Lights Lighthouse Embroidered Oversized T-Shirt in Rust
+- Black oversized T-shirt with northern lights lighthouse embroidery on the chest
+- Black northern lights lighthouse T-shirt on a hanger outdoors
+- Lilac oversized T-shirt with northern lights lighthouse embroidery on the chest
+- Off-white oversized T-shirt with northern lights lighthouse embroidery on the chest
+- Rust oversized T-shirt with northern lights lighthouse embroidery on the chest
 
 ---
 
@@ -304,7 +303,7 @@ Generated from `docs/product-content.json`. 21 products.
 - **Category:** Origin
 - **SEO title** (47 chars): Camp Under the Stars Embroidered Tee | Reisutra
 - **SEO description** (137 chars): Camp Under the Stars embroidered oversized T-shirt in 240 GSM French terry cotton. Outdoor scene in rich thread. Free shipping over ₹999.
-- **Tags:** Origin, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
 - **Description:** 98 words
 
 > Adventure, stitched into every thread. Pine trees, a cosy tent, a glowing campfire, and a moonlit sky capture the magic of a quiet night outdoors.
@@ -320,16 +319,16 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (10 images):
 
-- Camp Under the Stars Embroidered Oversized T-Shirt in Black
-- Camp Under the Stars Embroidered Oversized T-Shirt, view 2
-- Camp Under the Stars Embroidered Oversized T-Shirt in Lilac
-- Camp Under the Stars Embroidered Oversized T-Shirt, view 4
-- Camp Under the Stars Embroidered Oversized T-Shirt, view 5
-- Camp Under the Stars Embroidered Oversized T-Shirt in Off White
-- Camp Under the Stars Embroidered Oversized T-Shirt in Rust
-- Camp Under the Stars Embroidered Oversized T-Shirt, view 8
-- Camp Under the Stars Embroidered Oversized T-Shirt, view 9
-- Camp Under the Stars Embroidered Oversized T-Shirt, view 10
+- Black oversized T-shirt with Camp Under the Stars embroidery on the chest
+- Black Camp Under the Stars T-shirt on a hanger outdoors
+- Lilac oversized T-shirt with Camp Under the Stars embroidery on the chest
+- Lilac Camp Under the Stars T-shirt on a hanger outdoors
+- Off-white Camp Under the Stars T-shirt on a hanger outdoors
+- Off-white oversized T-shirt with Camp Under the Stars embroidery on the chest
+- Rust oversized T-shirt with Camp Under the Stars embroidery on the chest
+- Rust Camp Under the Stars T-shirt on a hanger outdoors
+- Oversized T-shirt size chart with chest, body length, and sleeve length
+- Close-up of the embroidered tent, campfire, pine trees, and moon
 
 ---
 
@@ -340,7 +339,7 @@ Generated from `docs/product-content.json`. 21 products.
 - **Category:** Origin
 - **SEO title** (56 chars): Serenity Flight Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (127 chars): Serenity Flight embroidered oversized T-shirt in 240 GSM French terry cotton. Blue swallow threadwork. Free shipping over ₹999.
-- **Tags:** Origin, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
 - **Description:** 86 words
 
 > Step into calm. A flight of swallows glides across the chest in layered shades of blue: light, graceful, and full of movement.
@@ -356,16 +355,16 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (10 images):
 
-- Serenity Flight Embroidered Oversized T-Shirt in Off White
-- Serenity Flight Embroidered Oversized T-Shirt, view 2
-- Serenity Flight Embroidered Oversized T-Shirt in Rust
-- Serenity Flight Embroidered Oversized T-Shirt, view 4
-- Serenity Flight Embroidered Oversized T-Shirt in Lilac
-- Serenity Flight Embroidered Oversized T-Shirt in Black
-- Serenity Flight Embroidered Oversized T-Shirt, view 7
-- Serenity Flight Embroidered Oversized T-Shirt, view 8
-- Serenity Flight Embroidered Oversized T-Shirt, view 9
-- Serenity Flight Embroidered Oversized T-Shirt, view 10
+- Off-white oversized T-shirt with two blue swallows embroidered on the front
+- Off-white Serenity Flight T-shirt on a hanger outdoors
+- Rust oversized T-shirt with two blue swallows embroidered on the front
+- Rust Serenity Flight T-shirt on a hanger outdoors
+- Lilac oversized T-shirt with two blue swallows embroidered on the front
+- Black oversized T-shirt with two blue swallows embroidered on the front
+- Black Serenity Flight T-shirt on a hanger outdoors
+- Close-up of a blue swallow embroidered on the chest
+- Close-up of the blue swallow embroidery with spread wings
+- Oversized T-shirt size chart with chest, body length, and sleeve length
 
 ---
 
@@ -376,7 +375,7 @@ Generated from `docs/product-content.json`. 21 products.
 - **Category:** Origin
 - **SEO title** (49 chars): Swan Lake Cross-Stitch Embroidered Tee | Reisutra
 - **SEO description** (131 chars): Swan Lake cross-stitch embroidered oversized T-shirt in 240 GSM French terry cotton. Classic cross-stitch. Free shipping over ₹999.
-- **Tags:** Origin, Oversized T-Shirt, Embroidered, Cross-Stitch, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, Cross-Stitch, 240 GSM French Terry Cotton, Unisex
 - **Description:** 97 words
 
 > Quiet water, soft feathers, stitched one X at a time. The whole scene is built from tiny cross-stitches, for a look that feels nostalgic and modern at once.
@@ -392,15 +391,15 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (9 images):
 
-- Swan Lake Cross-Stitch Embroidered Oversized T-Shirt in Lilac
-- Swan Lake Cross-Stitch Embroidered Oversized T-Shirt, view 2
-- Swan Lake Cross-Stitch Embroidered Oversized T-Shirt, view 3
-- Swan Lake Cross-Stitch Embroidered Oversized T-Shirt in Rust
-- Swan Lake Cross-Stitch Embroidered Oversized T-Shirt, view 5
-- Swan Lake Cross-Stitch Embroidered Oversized T-Shirt, view 6
-- Swan Lake Cross-Stitch Embroidered Oversized T-Shirt in Black
-- Swan Lake Cross-Stitch Embroidered Oversized T-Shirt in Off White
-- Swan Lake Cross-Stitch Embroidered Oversized T-Shirt, view 9
+- Lilac oversized T-shirt with Swan Lake cross-stitch embroidery on the chest
+- Lilac Swan Lake cross-stitch T-shirt on a hanger outdoors
+- Rust Swan Lake cross-stitch T-shirt on a hanger outdoors
+- Rust oversized T-shirt with Swan Lake cross-stitch embroidery on the chest
+- Black Swan Lake cross-stitch T-shirt on a hanger outdoors
+- Off-white Swan Lake cross-stitch T-shirt on a hanger outdoors
+- Black oversized T-shirt with Swan Lake cross-stitch embroidery on the chest
+- Off-white oversized T-shirt with Swan Lake cross-stitch embroidery on the chest
+- Oversized T-shirt size chart with chest, body length, and sleeve length
 
 ---
 
@@ -411,7 +410,7 @@ Generated from `docs/product-content.json`. 21 products.
 - **Category:** Origin
 - **SEO title** (52 chars): Origami Crane & Boat Embroidered Half-Sleeve T-Shirt
 - **SEO description** (130 chars): Origami crane & boat embroidered half-sleeve T-shirt in 240 GSM French terry cotton. Textured threadwork. Free shipping over ₹999.
-- **Tags:** Origin, Half-Sleeve T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Fresh Off the Loom, Half-Sleeve T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
 - **Description:** 97 words
 
 > Fold. Stitch. Wear. Inspired by the quiet art of paper folding, four origami icons are embroidered in a cross-hatch fill that gives every fold real texture.
@@ -427,14 +426,14 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (8 images):
 
-- Origami Crane & Boat Embroidered Half-Sleeve T-Shirt in Off White
-- Origami Crane & Boat Embroidered Half-Sleeve T-Shirt, view 2
-- Origami Crane & Boat Embroidered Half-Sleeve T-Shirt in Rust
-- Origami Crane & Boat Embroidered Half-Sleeve T-Shirt, view 4
-- Origami Crane & Boat Embroidered Half-Sleeve T-Shirt in Lilac
-- Origami Crane & Boat Embroidered Half-Sleeve T-Shirt in Black
-- Origami Crane & Boat Embroidered Half-Sleeve T-Shirt, view 7
-- Origami Crane & Boat Embroidered Half-Sleeve T-Shirt, view 8
+- Off-white half-sleeve T-shirt with origami crane, pinwheel, fortune teller, and boat embroidery
+- Off-white origami embroidered T-shirt on a hanger outdoors
+- Rust half-sleeve T-shirt with origami icon embroidery across the chest
+- Rust origami embroidered T-shirt on a hanger outdoors
+- Lilac half-sleeve T-shirt with origami icon embroidery across the chest
+- Black half-sleeve T-shirt with origami icon embroidery across the chest
+- Black origami embroidered T-shirt on a hanger outdoors
+- Oversized T-shirt size chart with chest, body length, and sleeve length
 
 ---
 
@@ -442,10 +441,10 @@ Generated from `docs/product-content.json`. 21 products.
 
 - **Was:** Dhairyam – The Courage Within | Embroidered Oversized T-Shirt
 - **URL (unchanged):** /products/dhairyam-the-courage-within-embroidered-oversized-black-t-shirt
-- **Category:** Spirit
+- **Category:** Origin
 - **SEO title** (49 chars): Dhairyam Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (122 chars): Dhairyam embroidered oversized T-shirt in 240 GSM French terry cotton. Heart-in-a-jar threadwork. Free shipping over ₹999.
-- **Tags:** Spirit, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
 - **Description:** 119 words
 
 > Some strengths are built quietly. A red anatomical heart, kept safe in a glass jar, sits beside the Sanskrit word "धैर्यम्", a reminder to protect your heart and keep your courage close.
@@ -464,10 +463,10 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (4 images):
 
-- Dhairyam Embroidered Oversized T-Shirt in Black
-- Dhairyam Embroidered Oversized T-Shirt in Lilac
-- Dhairyam Embroidered Oversized T-Shirt in Rust
-- Dhairyam Embroidered Oversized T-Shirt in Off White
+- Black oversized T-shirt with a red heart in a jar and Dhairyam embroidery
+- Lilac oversized T-shirt with a red heart in a jar and Dhairyam embroidery
+- Rust oversized T-shirt with a red heart in a jar and Dhairyam embroidery
+- Off-white oversized T-shirt with a red heart in a jar and Dhairyam embroidery
 
 ---
 
@@ -475,10 +474,10 @@ Generated from `docs/product-content.json`. 21 products.
 
 - **Was:** Wolves Among Sheep Black Embroidered Oversized T-Shirt
 - **URL (unchanged):** /products/wolves-among-sheep-black-embroidered-oversized-t-shirt
-- **Category:** Spirit
+- **Category:** Origin
 - **SEO title** (59 chars): Wolves Among Sheep Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (132 chars): Wolves Among Sheep embroidered oversized T-shirt in 240 GSM French terry cotton. Bold statement threadwork. Free shipping over ₹999.
-- **Tags:** Spirit, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
 - **Description:** 81 words
 
 > Stand apart from the flock. A single red wolf among white sheep, with bold lettering above, for those who'd rather lead than follow.
@@ -494,14 +493,14 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (8 images):
 
-- Wolves Among Sheep Embroidered Oversized T-Shirt in Black
-- Wolves Among Sheep Embroidered Oversized T-Shirt, view 2
-- Wolves Among Sheep Embroidered Oversized T-Shirt in Off White
-- Wolves Among Sheep Embroidered Oversized T-Shirt, view 4
-- Wolves Among Sheep Embroidered Oversized T-Shirt in Lilac
-- Wolves Among Sheep Embroidered Oversized T-Shirt in Rust
-- Wolves Among Sheep Embroidered Oversized T-Shirt, view 7
-- Wolves Among Sheep Embroidered Oversized T-Shirt, view 8
+- Black oversized T-shirt with a red wolf among white sheep and Wolves Among Sheep lettering
+- Black Wolves Among Sheep T-shirt on a hanger outdoors
+- Off-white oversized T-shirt with Wolves Among Sheep embroidery
+- Off-white Wolves Among Sheep T-shirt on a hanger outdoors
+- Lilac oversized T-shirt with Wolves Among Sheep embroidery
+- Rust oversized T-shirt with Wolves Among Sheep embroidery
+- Rust Wolves Among Sheep T-shirt on a hanger outdoors
+- Oversized T-shirt size chart with chest, body length, and sleeve length
 
 ---
 
@@ -509,10 +508,10 @@ Generated from `docs/product-content.json`. 21 products.
 
 - **Was:** Beat Keeper | Cream Drumstick Embroidered Oversized T-Shirt
 - **URL (unchanged):** /products/cream-drumstick-embroidered-oversized-t-shirt
-- **Category:** Spirit
+- **Category:** Keepsakes
 - **SEO title** (52 chars): Beat Keeper Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (133 chars): Beat Keeper drummer embroidered oversized T-shirt in 240 GSM French terry cotton. Front and back threadwork. Free shipping over ₹999.
-- **Tags:** Spirit, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Keepsakes, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
 - **Description:** 95 words
 
 > Keep the beat alive. Made for drummers, musicians, and anyone who lives by the rhythm, with embroidery on both the front and the back.
@@ -528,14 +527,14 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (8 images):
 
-- Beat Keeper Embroidered Oversized T-Shirt
-- Beat Keeper Embroidered Oversized T-Shirt, view 2
-- Beat Keeper Embroidered Oversized T-Shirt in Black
-- Beat Keeper Embroidered Oversized T-Shirt in Rust
-- Beat Keeper Embroidered Oversized T-Shirt, view 5
-- Beat Keeper Embroidered Oversized T-Shirt, view 6
-- Beat Keeper Embroidered Oversized T-Shirt in Lilac
-- Beat Keeper Embroidered Oversized T-Shirt, view 8
+- Back of the off-white T-shirt with a fist gripping drumsticks embroidery
+- Front of the off-white T-shirt with a drum-kit heartbeat line embroidery
+- Back of the black T-shirt with a fist gripping drumsticks embroidery
+- Back of the rust T-shirt with a fist gripping drumsticks embroidery
+- Front of the rust T-shirt with a drum-kit heartbeat line embroidery
+- Front of the black T-shirt with a drum-kit heartbeat line embroidery
+- Back of the lilac T-shirt with a fist gripping drumsticks embroidery
+- Front of the lilac T-shirt with a drum-kit heartbeat line embroidery
 
 ---
 
@@ -543,10 +542,10 @@ Generated from `docs/product-content.json`. 21 products.
 
 - **Was:** Colourpop Frenchie Embroidered Oversized T-Shirt
 - **URL (unchanged):** /products/colourpop-frenchie-embroidered-t-shirt
-- **Category:** Spirit
+- **Category:** Origin
 - **SEO title** (59 chars): Colourpop Frenchie Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (139 chars): Colourpop Frenchie embroidered oversized T-shirt in 240 GSM French terry cotton. Expressive, colourful threadwork. Free shipping over ₹999.
-- **Tags:** Spirit, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
+- **Tags:** Origin, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex
 - **Description:** 89 words
 
 > Art meets streetwear. This Frenchie portrait mixes loose, expressive stitching with bright pops of colour, for a tee that says a lot without a word.
@@ -562,8 +561,8 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (2 images):
 
-- Colourpop Frenchie Embroidered Oversized T-Shirt in Off White
-- Colourpop Frenchie Embroidered Oversized T-Shirt, view 2
+- Off-white oversized T-shirt with a colourful French bulldog embroidery
+- Close-up of the French bulldog embroidery in navy, lilac, green, and red thread
 
 ---
 
@@ -575,15 +574,15 @@ Generated from `docs/product-content.json`. 21 products.
 - **SEO title** (51 chars): MAMA Keepsake Appliqué Oversized T-Shirt | Reisutra
 - **SEO description** (128 chars): MAMA keepsake appliqué oversized T-shirt in 240 GSM French terry cotton. Made from your baby's clothes. Free shipping over ₹999.
 - **Tags:** Keepsakes, Oversized T-Shirt, Appliqué, 240 GSM French Terry Cotton, Unisex, Personalised
-- **Description:** 127 words
+- **Description:** 138 words
 
 > Not just a T-shirt: a piece of your little one's story. The bold MAMA letters are made from your baby's outgrown clothes, giving those tiny outfits a new life you can wear every day.
 >
 > **Made for you**
-> Choose your size and colour, then send us the baby clothes you'd like to use. We'll confirm the details with you before we start. Every shirt is one of a kind.
+> Choose your size and colour, then send us the baby clothes you'd like to use and your "Since" year. We'll confirm the details with you before we start. Every shirt is one of a kind.
 >
 > **Highlights**
-> - **Appliqué:** Bold MAMA letters cut from your baby's own clothes.
+> - **Appliqué:** Bold MAMA letters cut from your baby's own clothes, with "Since" and your year embroidered below.
 > - **Fabric:** 240 GSM French terry cotton. Heavyweight, soft, and breathable.
 > - **Fit:** Oversized and unisex, with dropped shoulders. See the size guide for measurements.
 > - **Finish:** Ribbed crew neck that holds its shape, wash after wash.
@@ -593,14 +592,14 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (8 images):
 
-- MAMA Keepsake Appliqué Oversized T-Shirt in Lilac
-- MAMA Keepsake Appliqué Oversized T-Shirt, view 2
-- MAMA Keepsake Appliqué Oversized T-Shirt in Black
-- MAMA Keepsake Appliqué Oversized T-Shirt, view 4
-- MAMA Keepsake Appliqué Oversized T-Shirt in Rust
-- MAMA Keepsake Appliqué Oversized T-Shirt, view 6
-- MAMA Keepsake Appliqué Oversized T-Shirt in Off White
-- MAMA Keepsake Appliqué Oversized T-Shirt, view 8
+- Lilac oversized T-shirt with MAMA appliqué letters and Since 2025
+- Lilac MAMA appliqué T-shirt on a hanger outdoors
+- Black oversized T-shirt with MAMA appliqué letters and Since 2025
+- Black MAMA appliqué T-shirt on a hanger outdoors
+- Rust oversized T-shirt with MAMA appliqué letters and Since 2025
+- Rust MAMA appliqué T-shirt on a hanger outdoors
+- Off-white oversized T-shirt with MAMA appliqué letters and Since 2025
+- Off-white MAMA appliqué T-shirt on a hanger outdoors
 
 ---
 
@@ -611,7 +610,7 @@ Generated from `docs/product-content.json`. 21 products.
 - **Category:** Keepsakes
 - **SEO title** (58 chars): DAD Keepsake Varsity Appliqué Oversized T-Shirt | Reisutra
 - **SEO description** (135 chars): DAD keepsake varsity appliqué oversized T-shirt in 240 GSM French terry cotton. Made from your baby's clothes. Free shipping over ₹999.
-- **Tags:** Keepsakes, Oversized T-Shirt, Appliqué, 240 GSM French Terry Cotton, Unisex, Personalised
+- **Tags:** Keepsakes, Fresh Off the Loom, Oversized T-Shirt, Appliqué, 240 GSM French Terry Cotton, Unisex, Personalised
 - **Description:** 122 words
 
 > Some little clothes hold the biggest memories. We turn your baby's outgrown outfits into varsity-style DAD letters, so every letter carries a piece of your family's story.
@@ -630,10 +629,10 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (4 images):
 
-- DAD Keepsake Varsity Appliqué Oversized T-Shirt in Black
-- DAD Keepsake Varsity Appliqué Oversized T-Shirt in Off White
-- DAD Keepsake Varsity Appliqué Oversized T-Shirt in Rust
-- DAD Keepsake Varsity Appliqué Oversized T-Shirt, view 4
+- Black oversized T-shirt with varsity DAD appliqué and Since 2025
+- Off-white oversized T-shirt with varsity DAD appliqué and Since 2025
+- Rust oversized T-shirt with varsity DAD appliqué and Since 2025
+- Folded black T-shirt beside cream baby clothes used for the appliqué
 
 ---
 
@@ -644,8 +643,8 @@ Generated from `docs/product-content.json`. 21 products.
 - **Category:** Keepsakes
 - **SEO title** (60 chars): Custom Cat Portrait Embroidered Oversized T-Shirt | Reisutra
 - **SEO description** (132 chars): Custom cat portrait embroidered oversized T-shirt in 240 GSM French terry cotton. Stitched from your photo. Free shipping over ₹999.
-- **Tags:** Keepsakes, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Personalised
-- **Description:** 118 words
+- **Tags:** Keepsakes, Fresh Off the Loom, Oversized T-Shirt, Embroidered, 240 GSM French Terry Cotton, Unisex, Personalised
+- **Description:** 122 words
 
 > A little love, stitched forever. We embroider your cat's portrait from your own photo, so you can keep your companion close every day.
 >
@@ -653,7 +652,7 @@ Generated from `docs/product-content.json`. 21 products.
 > Send us a clear photo of your cat on WhatsApp. We'll confirm the design, price, and timeline before we start. Each portrait follows your photo, so it will differ from the example shown.
 >
 > **Highlights**
-> - **Embroidery:** Your cat's portrait, embroidered from your photo. Shown here with a red heart frame.
+> - **Embroidery:** Your cat's portrait, embroidered from your photo on the left chest. Shown here with a red heart frame.
 > - **Fabric:** 240 GSM French terry cotton. Heavyweight, soft, and breathable.
 > - **Fit:** Oversized and unisex, with dropped shoulders. See the size guide for measurements.
 > - **Finish:** Ribbed crew neck that holds its shape, wash after wash.
@@ -663,8 +662,8 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (2 images):
 
-- Custom Cat Portrait Embroidered Oversized T-Shirt
-- Custom Cat Portrait Embroidered Oversized T-Shirt, view 2
+- Off-white oversized T-shirt with an embroidered cat portrait in a red heart
+- Customer's cat photo beside the finished embroidered cat portrait
 
 ---
 
@@ -691,10 +690,10 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (4 images):
 
-- Personalised Kids' Embroidered Keepsake
-- Personalised Kids' Embroidered Keepsake, view 2
-- Personalised Kids' Embroidered Keepsake, view 3
-- Personalised Kids' Embroidered Keepsake, view 4
+- Kids denim dress with a personalised name and pet portrait appliqué
+- Reisutra gift box tied with a brown satin ribbon
+- Black kids T-shirt embroidered with Big Brother and a personalised name
+- Personalised Big Brother T-shirt packed in a Reisutra gift box
 
 ---
 
@@ -720,12 +719,12 @@ Generated from `docs/product-content.json`. 21 products.
 
 **Image alt text** (6 images):
 
-- Kids' Christmas Embroidered T-Shirt, Dog design
-- Kids' Christmas Embroidered T-Shirt, Car design
-- Kids' Christmas Embroidered T-Shirt, Toys design
-- Kids' Christmas Embroidered T-Shirt, Pooh design
-- Kids' Christmas Embroidered T-Shirt, Teddy design
-- Kids' Christmas Embroidered T-Shirt, Horse design
+- White kids T-shirt with a Christmas dachshund embroidery
+- Red kids T-shirt with a pink car carrying a Christmas tree embroidery
+- Red kids T-shirt with Christmas toys embroidery
+- Black kids T-shirt with Winnie the Pooh Christmas embroidery
+- White kids T-shirt with a Christmas teddy bear and stars embroidery
+- Black kids T-shirt with a rocking horse embroidery
 
 ---
 

@@ -50,7 +50,15 @@ Tick items as you go. Items marked **(blocks launch)** must be done before we pu
   2. If it looks right: Products > Import > `import-2-all-active.csv` with the same tick (20 products, 420 variants).
   3. Unlisted, draft, and archived products were left alone.
 - [x] Test import (S to XXL) on the Naruto tee worked. The new file replaces it with XS to XXL.
-- [ ] **Size charts need an XS row** with real measurements.
+- [x] Oversized size chart: real measurements from the product photos, XS to XXL (theme, on `develop`).
+- [ ] **Import sizes and content together:** `reisutra-media\products\import-3-sizes-and-content.csv`
+  (21 products: sizes, sold-out XXL, SKUs, titles, descriptions, SEO, tags, alt text for 148 photos).
+  Do step "Collection rules" below FIRST. Skip `import-2-all-active.csv` if not imported yet.
+- [ ] **Collection rules (before the import):** open each automated collection and set
+  "Products must match: any condition", then add "Tag is equal to":
+  Otaku -> `Otaku`, Divine -> `Divine`, Origin -> `Origin`, Keepsakes -> `Keepsakes`,
+  Utsav -> `Utsav`, Fresh Of The Loom -> `Fresh Off the Loom`. Keep the old conditions until the
+  import is done, then remove them. This keeps every collection filled during the change.
 - [ ] **Set product weights.** Every variant has 0 g. If shipping rates use weight, set weights
   (bulk editor: Products > select all > Edit products > add the Weight column).
 - [ ] **Fix the kids size order.** Open "Kids' Christmas T-Shirt" > Size option, drag ages into
