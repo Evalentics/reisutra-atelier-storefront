@@ -50,6 +50,10 @@ class CustomQuoteFormComponent extends Component {
     const closing = this.dataset.closing;
     if (closing) lines.push('', closing);
 
+    // The product link on its own last line makes WhatsApp show the product preview card.
+    const productUrl = this.dataset.productUrl;
+    if (productUrl) lines.push('', productUrl);
+
     const url = new URL(form.action);
     url.search = '';
     url.searchParams.set('text', lines.join('\n'));

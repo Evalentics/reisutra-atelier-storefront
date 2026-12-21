@@ -38,6 +38,9 @@
     data-intro="{{ block_settings.message_intro | escape }}"
     data-closing="{{ block_settings.message_closing | escape }}"
     data-product="{{ product.title | escape }}"
+    {% if product != blank %}
+      data-product-url="{{ shop.url | append: product.url | escape }}"
+    {% endif %}
     data-product-label="{{ 'content.quote_product' | t }}"
     data-sent-message="{{ 'content.quote_sent' | t }}"
     {{ block.shopify_attributes }}

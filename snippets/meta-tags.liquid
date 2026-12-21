@@ -55,21 +55,28 @@
 >
 
 {%- if page_image -%}
+  {%- liquid
+    # Link previews (WhatsApp, Facebook) skip very large images, and product uploads can be
+    # multi-megabyte PNGs. Share a JPG capped at 1200px wide and report its real size.
+    assign og_image_width = page_image.width | at_most: 1200
+    assign og_image_height = page_image.height | times: og_image_width | divided_by: page_image.width
+    assign og_image_url = page_image | image_url: width: og_image_width, format: 'jpg'
+  -%}
   <meta
     property="og:image"
-    content="http:{{ page_image | image_url }}"
+    content="http:{{ og_image_url }}"
   >
   <meta
     property="og:image:secure_url"
-    content="https:{{ page_image | image_url }}"
+    content="https:{{ og_image_url }}"
   >
   <meta
     property="og:image:width"
-    content="{{ page_image.width }}"
+    content="{{ og_image_width }}"
   >
   <meta
     property="og:image:height"
-    content="{{ page_image.height }}"
+    content="{{ og_image_height }}"
   >
 {%- endif -%}
 

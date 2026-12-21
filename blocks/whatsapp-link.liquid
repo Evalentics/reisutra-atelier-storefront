@@ -8,14 +8,17 @@
   Add a "WhatsApp link" block under the buy buttons on the product template.
 {% enddoc %}
 
+{%- capture newline %}
+{% endcapture -%}
 {% liquid
   assign block_settings = block.settings
   assign product = closest.product
 
+  # The product link goes on its own line at the end so WhatsApp shows the product preview card.
   assign link_message = block_settings.message | default: settings.whatsapp_message
   if product != blank
     assign product_link = shop.url | append: product.url
-    assign link_message = link_message | append: ' ' | append: product.title | append: ' ' | append: product_link
+    assign link_message = link_message | append: ' ' | append: product.title | append: newline | append: product_link
   endif
 %}
 

@@ -9,10 +9,15 @@
   @example
   {% render 'whatsapp-float', product: product %}
 {%- enddoc -%}
+{%- capture newline %}
+{% endcapture -%}
 {%- liquid
+  # On product pages, end the message with the product link on its own line so WhatsApp
+  # shows the product preview card (image and title).
   assign float_message = settings.whatsapp_message
   if product != blank
-    assign float_message = settings.whatsapp_message | append: ' (' | append: product.title | append: ')'
+    assign product_link = shop.url | append: product.url
+    assign float_message = settings.whatsapp_message | append: ': ' | append: product.title | append: newline | append: product_link
   endif
 -%}
 {%- capture whatsapp_url -%}{%- render 'whatsapp-url', message: float_message -%}{%- endcapture -%}
