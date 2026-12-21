@@ -4,6 +4,34 @@ Everything here happens in the Shopify admin or needs a decision from you. Theme
 Phases 1 to 5 is done on branch `phase-3-5` and is waiting for your review in the local preview.
 
 Tick items as you go. Items marked **(blocks launch)** must be done before we publish.
+## v2.4 (branch `release-2.4`)
+- [ ] **Confirm the filter values** printed by `node tools/filter-metafields-2.4.js` (dry run):
+  - Origami Crane & Boat half-sleeve tee: fit set to Oversized (relaxed, dropped shoulders). OK?
+  - Personalised kids gifts: material set to 240 GSM French terry (no fabric of its own). OK?
+  - All tees are "Half sleeve", so the Sleeve length filter stays hidden until a full-sleeve
+    product or hoodie gets its value.
+- [ ] **Search & Discovery filters** (after the metafields are applied at release).
+  Shopify admin > Apps > Search & Discovery > Filters > Add filter, in this order:
+  Availability, Price, Color (product option), Fit, Material, Sleeve length, Embroidery type,
+  Custom embroidery. Save. The theme hides any filter with fewer than two values.
+- [ ] **Default sort of the All products collection** is A-Z, so A-Z also shows in its sort list.
+  For Featured only: Products > Collections > All (if it exists) > Sort > Featured. Other
+  collections already show Featured and the two price sorts only.
+- [ ] **Free shipping across India.** Settings > Shipping and delivery > General shipping rates >
+  Domestic (India) zone: set the rate to Free (₹0) with no minimum order, and delete the ₹99 rate.
+  Keep the international zone's paid rates. The site says "free shipping across India" from v2.4.
+- [ ] **Partial COD (₹199 upfront, rest on delivery) with Razorpay.** Shopify can't split a COD
+  payment by itself, so this needs Razorpay's checkout app:
+  1. Install [Razorpay COD & Magic Checkout](https://apps.shopify.com/razorpay-checkout) and
+     complete onboarding (Razorpay account, KYC, link your store).
+  2. In the Razorpay dashboard, Magic Checkout settings, turn on COD and then **Partial COD**
+     with a fixed upfront amount of ₹199. Razorpay describes partial COD in
+     [this article](https://razorpay.com/blog/partial-payments-partial-cod/); the exact menu names
+     can differ, and Razorpay support (magic-checkout-support@razorpay.com) can switch it on.
+  3. Place a test order on a phone. Then tell me, and I'll change the "prepaid only" text in the
+     FAQ, shipping policy, and product pages to the partial COD wording.
+  Until then the site keeps saying "prepaid only".
+- [ ] **Custom order payments (50% + 50%):** follow `docs/custom-order-payments.md`.
 
 ## A. Review (do this first)
 

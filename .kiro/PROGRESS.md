@@ -15,6 +15,22 @@ Read this file first when resuming work in a new Kiro session.
 - Before ANY push: pull the live theme's and the dev theme's editable JSON (config, templates,
   sections, locales), compare by content (count added `disabled` keys), bring user edits into the code.
 
+## Current work: v2.4 on `release-2.4` (LOCAL PREVIEW ONLY, user: "tested locally first")
+Do not push a QA theme, merge, or apply store data without the user's go-ahead.
+- Done in code: filters hide with <2 values, sort Featured + price (6a42729); encoding fix (0ca0f78);
+  content: free shipping across India, FAQ rewrite, 4-step custom flow (c9e91c9).
+  Verified in the preview (http://127.0.0.1:9292): FAQ, custom page `?view=custom`, homepage,
+  footer, collections. `/products/custom-embroidery` without `?view=custom` uses the default
+  product template locally; the store product uses the custom template.
+- Prepared, NOT applied (go live instantly): `tools/store-text-2.4.js` (policies, returns page,
+  22 product SEO texts, custom product description) and `tools/filter-metafields-2.4.js`
+  (5 definitions, 107 values). Both dry-run by default; `--apply` at release.
+  Backups: `docs/policies/backup-2026-12-21/`.
+- Waiting on the user: Razorpay partial COD app (keep "prepaid only" text until it works),
+  Search & Discovery filters, domestic shipping rate set to free, two filter values to confirm.
+  See `docs/MANUAL-TASKS.md` > v2.4. Custom payments guide: `docs/custom-order-payments.md`.
+- Preview helpers: `node tools/check-preview.mjs`, `node tools/page-text.mjs <path> [from] [to]`,
+  `node tools/sort-options.mjs`.
 ## Releases
 - **v2.3.0 (2026-12-22): LIVE.** `release-2.3` merged into `main` at 8133fef, tag `v2.3.0`, GitHub
   release. Theme "Reisutra 2.3 (main 8133fef)", ID 188347220268, PUBLISHED by me with

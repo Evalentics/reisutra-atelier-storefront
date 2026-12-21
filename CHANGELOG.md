@@ -2,6 +2,33 @@
 
 Versions follow `MAJOR.MINOR.PATCH`. Version 1.4 is the original Atelier theme the shop ran before
 this repository (tagged as the baseline commit `7805945`).
+## Unreleased (branch `release-2.4`, tested in the local preview only)
+### Filters and sorting
+- Filters hide when fewer than two of their values have products (setting
+  `hide_single_option_filters` on the Filters block, on by default). Price and active filters
+  always show. New filters (Material, Sleeve length, Embroidery type, Custom embroidery, Fit,
+  Color) appear once their data exists and they're added in Search & Discovery.
+- Sort list: Featured (default), Price low to high, Price high to low (setting `sort_options`).
+  A collection's own default sort also stays in its list.
+### Content
+- Free shipping across India; international shipping charged at checkout. Replaces "free
+  shipping over ₹999" in the announcement bar, trust strip, footer, and product pages.
+- FAQ rewritten: one continuous unboxing video within 48 hours for damage claims (photos alone
+  aren't accepted), size exchange only within 7 days, no refunds for change of mind or wrong size,
+  customer pays shipping for a size exchange, WhatsApp number for exchanges. Duplicate
+  refund and exchange questions merged.
+- Custom orders: 4 steps (idea and 50% advance, mockup within 24 hours, approval and 50% balance,
+  delivery within 7 to 10 days of approval) on the custom order page and in the FAQ.
+### Fixes
+- Custom order page: garbled ₹ signs and apostrophes, live since v2.0.0. New check
+  `node tools/check-encoding.js [--fix]`.
+### Store data (prepared, applied at release)
+- `tools/store-text-2.4.js`: Shipping policy, Refund policy (from
+  `docs/policies/return-exchange-refund.md`), the returns page, and product SEO descriptions
+  (22 products) and the custom product description.
+- `tools/filter-metafields-2.4.js`: 5 product metafield definitions and 107 values for the filters.
+- Backups of the current policies and pages: `docs/policies/backup-2026-12-21/`
+  (`tools/read-store-text-2.4.js`).
 
 ## v2.3.0 (2026-12-22)
 
