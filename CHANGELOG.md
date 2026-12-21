@@ -3,7 +3,10 @@
 Versions follow `MAJOR.MINOR.PATCH`. Version 1.4 is the original Atelier theme the shop ran before
 this repository (tagged as the baseline commit `7805945`).
 
-## Unreleased (branch `release-2.3`)
+## v2.3.0 (2026-12-22)
+
+Fix release. Tested on a phone by the shop owner on the QA build qa-2.3 (tag `qa-2.3`).
+Released as the theme **Reisutra 2.3**; theme JSON is unchanged from v2.2.0.
 
 ### Fixes
 - Phones: Instagram, Pinterest, and WhatsApp links open in the same tab, so Back returns to the
