@@ -4,15 +4,19 @@ Shopify theme for [reisutra.com](https://reisutra.com), an atelier for embroider
 and kidswear: anime, divine, and nature designs, plus custom portraits and keepsakes.
 
 The theme is based on Shopify's **Atelier** theme (pulled from the live "Atelier 1.4" theme) and
-customised for Reisutra. The current live version is **v2.0.0**. See [CHANGELOG.md](CHANGELOG.md).
+customised for Reisutra. The current release is **v2.2.0**. See [CHANGELOG.md](CHANGELOG.md).
 
 ## Store and themes
 
 | | |
 |---|---|
 | Store | `1ykmyw-x0.myshopify.com` (domain: reisutra.com) |
-| Live theme | Reisutra 2.0 (main f71b3d1), ID `188336439596` |
-| Backup theme | Atelier 1.4, ID `187120648492`. Publish it to roll back. |
+| Release theme (v2.2.0) | Reisutra 2.2 (main 7950078), ID `188346040620` |
+| Same content, live before v2.2.0 | qa-2.2, ID `188344926508` |
+| Rollback | Reisutra 2.0, ID `188336439596` (v2.0.0). Atelier 1.4, ID `187120648492` (original). |
+
+Admin changes (products, collections, menus, pages, policies) are store data: they go live
+immediately and apply to every theme. Scripts in `tools/` make them with a dry run first.
 
 ## Repository layout
 

@@ -19,6 +19,12 @@ Read this file first when resuming work in a new Kiro session.
 - If changes are made in this theme's editor, pull them into the code before any new push.
 
 ## Releases
+- **v2.2.0 (2026-12-21): RELEASED, publish pending.** `release-2.1` merged into `main` (fast-forward)
+  at 7950078, tag `v2.2.0`, GitHub release created. Theme "Reisutra 2.2 (main 7950078)", ID
+  188346040620, pushed UNPUBLISHED; its JSON is identical to the live qa-2.2 (188344926508).
+  User UI edits on qa-2.2 (homepage) were pulled first. After the user publishes Reisutra 2.2:
+  pull its editor changes before any new push. FAQ page is visible; FAQ and Shipping are in menus.
+  Compare script lesson: treat added `disabled` keys as real changes (they hide sections).
 - **v2.0.0 (2026-12-21): LIVE.** Theme "Reisutra 2.0 (main f71b3d1)", ID 188336439596, published by
   the user. Backup: Atelier 1.4 (#187120648492), unpublished. Live theme JSON verified identical to `main`
   after publishing. Git tag `v2.0.0`, GitHub release, notes in `CHANGELOG.md`.
