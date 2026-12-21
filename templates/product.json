@@ -848,7 +848,8 @@
                         "label": "Need sizing help or a custom design? Talk to us",
                         "message": "Hi Reisutra, I have a question about",
                         "padding-block-start": 0,
-                        "padding-block-end": 0
+                        "padding-block-end": 0,
+                        "show_icon": false
                       },
                       "blocks": {}
                     }

@@ -37,17 +37,19 @@
       target="_blank"
       rel="noopener"
     >
-      <svg
-        class="whatsapp-link__icon"
-        aria-hidden="true"
-        focusable="false"
-        xmlns="http://www.w3.org/2000/svg"
-        width="20"
-        height="20"
-        viewBox="0 0 20 20"
-      >
-        {%- render 'icon', icon: 'whatsapp' -%}
-      </svg>
+      {% if block_settings.show_icon %}
+        <svg
+          class="whatsapp-link__icon"
+          aria-hidden="true"
+          focusable="false"
+          xmlns="http://www.w3.org/2000/svg"
+          width="20"
+          height="20"
+          viewBox="0 0 20 20"
+        >
+          {%- render 'icon', icon: 'whatsapp' -%}
+        </svg>
+      {% endif %}
       <span>{{ block_settings.label | escape }}</span>
     </a>
   </div>
@@ -87,6 +89,12 @@
       "id": "label",
       "label": "t:settings.text",
       "default": "Questions about size or a custom design? Chat with us"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_icon",
+      "label": "t:settings.icon",
+      "default": true
     },
     {
       "type": "text",
