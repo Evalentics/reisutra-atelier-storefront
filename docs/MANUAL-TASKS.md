@@ -96,6 +96,16 @@ Tick items as you go. Items marked **(blocks launch)** must be done before we pu
 - [ ] **Upload the 3 photos** from `reisutra-media\custom-work\upload\` to Content > Files.
   Then I'll put them in the custom page showcase and the homepage custom order section.
 
+## H2. Branding (new logo)
+
+- [x] Theme logo, inverse logo, and favicon uploaded to the development theme.
+- [ ] Online Store > Preferences: social sharing image `reisutra-social-share-1200x630.png`.
+- [ ] Settings > Brand: logo `reisutra-logo-stacked-charcoal.png`, square logo `reisutra-monogram-circle-charcoal.png`.
+- [ ] Settings > Checkout > Customize: horizontal logo.
+- [ ] Settings > Notifications > Customize email templates: horizontal logo.
+- [ ] Re-export marketing images that show the old logo (pet portrait before/after, kids dress).
+- [ ] Decide: keep the terracotta site colours, or move the site to black and cream to match the new logo.
+
 ## I. Launch (after the above)
 
 I'll merge `phase-3-5` into `main`, push it to a new unpublished theme, and you review it there.

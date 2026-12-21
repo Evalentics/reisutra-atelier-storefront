@@ -9,10 +9,11 @@
  */
 {
   "current": {
-    "logo": "shopify://shop_images/EB99C46F-F1C8-4D3D-A531-2CCAB282E3A7.png",
+    "logo": "shopify://shop_images/reisutra-logo-horizontal-terracotta.png",
+    "logo_inverse": "shopify://shop_images/reisutra-logo-horizontal-cream.png",
     "logo_height": 50,
-    "logo_height_mobile": 40,
-    "favicon": "shopify://shop_images/Embroidered_Terracotta_R_Monogram.png",
+    "logo_height_mobile": 36,
+    "favicon": "shopify://shop_images/reisutra-favicon-512.png",
     "page_text_color": "#864034",
     "type_body_font": "red_hat_text_n4",
     "type_subheading_font": "newsreader_n2",
@@ -94,6 +95,9 @@
     "palette_selected_variant_border": "{{ settings.color_palette.foreground }}",
     "variant_button_radius": 0,
     "variant_button_width": "default-width-buttons",
+    "whatsapp_number": "+91 74984 99969",
+    "whatsapp_message": "Hi Reisutra, I have a question",
+    "whatsapp_show_floating": true,
     "content_for_index": [],
     "color_palette": {
       "background": "#ffffff",
@@ -101,10 +105,7 @@
       "color1": "#383838",
       "color2": "#f2f2f2",
       "color3": "#803B1D"
-    },
-    "whatsapp_number": "+91 74984 99969",
-    "whatsapp_message": "Hi Reisutra, I have a question",
-    "whatsapp_show_floating": true
+    }
   },
   "presets": {
     "Atelier": {
