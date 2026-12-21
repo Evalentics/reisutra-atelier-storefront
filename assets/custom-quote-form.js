@@ -58,6 +58,12 @@ class CustomQuoteFormComponent extends Component {
     url.search = '';
     url.searchParams.set('text', lines.join('\n'));
 
+    // On phones WhatsApp opens its app; a new tab would stay blank behind it, so use this tab.
+    if (window.matchMedia('(pointer: coarse)').matches) {
+      window.location.assign(url.toString());
+      return;
+    }
+
     // The "noopener" feature makes window.open return null, so detach the opener manually
     // and keep the return value to detect blocked tabs (common in in-app browsers).
     const opened = window.open(url.toString(), '_blank');

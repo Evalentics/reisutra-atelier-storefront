@@ -157,6 +157,12 @@
 
     {% render 'whatsapp-float', product: product %}
 
+    {%- comment -%} Opens Instagram, Pinterest, and WhatsApp links in the same tab on phones. {%- endcomment -%}
+    <script
+      src="{{ 'app-links.js' | asset_url }}"
+      type="module"
+    ></script>
+
     {% if settings.quick_add or settings.mobile_quick_add %}
       {% render 'quick-add-modal' %}
       {% render 'quick-add-form' %}

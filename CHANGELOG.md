@@ -3,6 +3,14 @@
 Versions follow `MAJOR.MINOR.PATCH`. Version 1.4 is the original Atelier theme the shop ran before
 this repository (tagged as the baseline commit `7805945`).
 
+## Unreleased (branch `release-2.3`)
+
+### Fixes
+- Phones: Instagram, Pinterest, and WhatsApp links open in the same tab, so Back returns to the
+  store instead of a blank tab left behind the app (`assets/app-links.js`, loaded on every page;
+  the custom quote form does the same). Desktop keeps opening them in a new tab.
+  Tests: `node tools/test-app-links.mjs`.
+
 ## v2.2.0 (2026-12-21)
 
 Shop by wearer, a new footer, FAQ and shipping content, and homepage updates. Includes the 2.1
