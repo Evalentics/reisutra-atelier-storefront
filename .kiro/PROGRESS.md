@@ -2,13 +2,22 @@
 
 Read this file first when resuming work in a new Kiro session.
 
+## Branch workflow (agreed with the user)
+- `main`: stable code. Phases 1 to 5 and the logo were merged at `e619935`.
+  Merging into `main` does NOT publish anything; publishing is a separate step.
+- `develop`: the single working branch for all new work.
+- Ask the user before every merge of `develop` into `main`. Propose a merge when a feature
+  is finished, Theme Check passes, and the preview checks pass. Use fast-forward merges.
+- Old branches `phase-1`, `phase-2`, `phase-3-5` were fully merged and deleted.
+
 ## Current state (last session)
-- Work branch: `phase-3-5` (contains Phases 1 to 5). Pushed to GitHub. Not merged into `main`.
+- Work branch: `develop`. Pushed to GitHub.
+- On `develop`, not yet in `main`: off-white + charcoal palette with terracotta accent.
 - User will review all phases at once. Their to-do list: `docs/MANUAL-TASKS.md`.
 - Live theme untouched. Nothing published.
-- Local preview server stopped. Start it again with the command under "Local preview".
-- To resume: `git checkout phase-3-5`, start the preview, then continue from `docs/MANUAL-TASKS.md`.
-- Publishing plan once approved: merge `phase-3-5` into `main`, then
+- Local preview server stops when Kiro restarts. Start it again with the command under "Local preview".
+- To resume: `git checkout develop`, start the preview, then continue from `docs/MANUAL-TASKS.md`.
+- Publishing plan once approved: merge `develop` into `main`, then
   `shopify theme push --unpublished` to a NEW theme for a final check, then publish from the admin.
   Never push directly to the live theme ID.
 
@@ -104,7 +113,11 @@ Then open http://127.0.0.1:9292.
   favicon = reisutra-favicon-512, mobile logo height 36px. Synced into `config/settings_data.json`.
 - Note: `theme dev` did not sync editor changes back automatically; pulled the dev theme's
   settings_data.json with `shopify theme pull --only` and compared before copying.
-- Site palette is still terracotta on white. If the brand moves to black/cream, update colours.
+- Palette (on `develop`): background #FAF7F2 off-white, foreground #1C1C1C charcoal,
+  color1 + color3 #803B1D terracotta accent (sale badges, "Shop now" on hero 2), color2 #F1EBE1
+  sand surfaces, form and variant borders #8E867A (3:1 on both surfaces), body text = foreground,
+  announcement bar charcoal with cream #FAE7CA text, main hero button charcoal.
+  All text pairs pass 4.5:1. User still needs to switch the logo to the charcoal version.
 
 ## Waiting on the user (Phase 2)
 - Create product "Custom Embroidery" (price 1899, template "custom", not in shop collections).

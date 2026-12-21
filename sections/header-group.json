@@ -107,7 +107,7 @@
             "weight": "500",
             "letter_spacing": "loose",
             "case": "uppercase",
-            "text_color": "#ffffff"
+            "text_color": "#FAE7CA"
           },
           "blocks": {}
         },
@@ -121,7 +121,7 @@
             "weight": "500",
             "letter_spacing": "loose",
             "case": "uppercase",
-            "text_color": "#ffffff"
+            "text_color": "#FAE7CA"
           },
           "blocks": {}
         }
@@ -133,7 +133,7 @@
       "settings": {
         "speed": 5,
         "section_width": "full-width",
-        "background_color": "{{ settings.color_palette.color3 }}",
+        "background_color": "{{ settings.color_palette.foreground }}",
         "divider_width": 0,
         "padding-block-start": 10,
         "padding-block-end": 10

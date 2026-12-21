@@ -104,7 +104,10 @@ Tick items as you go. Items marked **(blocks launch)** must be done before we pu
 - [ ] Settings > Checkout > Customize: horizontal logo.
 - [ ] Settings > Notifications > Customize email templates: horizontal logo.
 - [ ] Re-export marketing images that show the old logo (pet portrait before/after, kids dress).
-- [ ] Decide: keep the terracotta site colours, or move the site to black and cream to match the new logo.
+- [x] Decided: off-white and charcoal with a terracotta accent (applied on `develop`).
+- [ ] Theme editor > Theme settings > Logo and favicon: swap the logo to
+  `reisutra-logo-horizontal-charcoal.png` (upload it first). Keep the cream inverse logo.
+- [ ] Review the new colours in the preview and approve or ask for changes.
 
 ## I. Launch (after the above)
 
