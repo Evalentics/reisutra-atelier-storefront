@@ -61,6 +61,14 @@ Read this file first when resuming work in a new Kiro session.
     HIDDEN (handle faq, template faq) because the live theme still has the old FAQ template with
     [X] placeholders. Publish it (`--publish-faq` creates visible; or tick Visible in admin) once
     the updated template is live. App now also has write_online_store_pages, write_legal_policies.
+  - Homepage: theme collection tiles section (collection_links_Ut4aMz) disabled; Shop for kept.
+  - **QA build qa-2.2:** unpublished theme "qa-2.2", ID 188344926508, from `release-2.1` at 1763865
+    (git tag `qa-2.2`). Contains everything in qa-2.1 plus: new footer, filled FAQ template,
+    hidden theme tiles. Before the push, the live qa-2.1 had no editor edits since 8d4d19a.
+    Preview: https://1ykmyw-x0.myshopify.com/?preview_theme_id=188344926508
+    Verified on qa-2.2: home (Shop for shown, theme tiles hidden, new footer), FAQ template
+    (facts, no placeholders), Women (fit tip). When it is published: make the FAQ page visible,
+    add FAQ + Shipping to menus.
   - Always run `node tools/check-schema-values.js . sections/footer-group.json` (or any changed
     JSON) before pushing: Shopify rejects out-of-step range values that Theme Check misses.
   - After that: verify tiles in the preview, ask to merge into `main`, push unpublished
