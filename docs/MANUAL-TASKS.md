@@ -54,6 +54,10 @@ Tick items as you go. Items marked **(blocks launch)** must be done before we pu
 - [ ] **Import sizes and content together:** `reisutra-media\products\import-3-sizes-and-content.csv`
   (21 products: sizes, sold-out XXL, SKUs, titles, descriptions, SEO, tags, alt text for 148 photos).
   Do step "Collection rules" below FIRST. Skip `import-2-all-active.csv` if not imported yet.
+- [ ] **After the import, open "Custom Embroidery"** (new product, created by the import) and set
+  Theme template to **custom**. Product CSVs can't set the template. Optionally add the upright
+  Big Brother photo from `reisutra-media\custom-work\upload\`.
+- [ ] **Check tax on Icarus Halo V2:** its 4 variants have "Charge tax" off, unlike every other active product.
 - [ ] **Collection rules (before the import):** open each automated collection and set
   "Products must match: any condition", then add "Tag is equal to":
   Otaku -> `Otaku`, Divine -> `Divine`, Origin -> `Origin`, Keepsakes -> `Keepsakes`,

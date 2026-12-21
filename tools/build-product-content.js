@@ -44,7 +44,7 @@ function highlights(p) {
     [p.embroideryLabel || 'Embroidery', p.embroidery],
     ['Fabric', pick(p, 'fabric', D.fabric)],
     ['Fit', pick(p, 'fit', D.fit[p.type])],
-    ['Finish', pick(p, 'finish', D.finish)],
+    [p.finishLabel || 'Finish', pick(p, 'finish', D.finish)],
   ].filter(([, v]) => v);
 }
 
@@ -58,6 +58,7 @@ function bodyHtml(p) {
 }
 
 function seoTitle(p) {
+  if (p.seoTitle) return p.seoTitle;
   const candidates = [
     `${p.title} | Reisutra`,
     `${p.title.replace(/ Embroidered Oversized T-Shirt$/, ' Embroidered Tee').replace(/ Oversized T-Shirt$/, ' Tee')} | Reisutra`,
@@ -74,6 +75,7 @@ function seoDescription(p) {
 }
 
 function tags(p) {
+  if (p.tags) return p.tags;
   const garment = { OVT: 'Oversized T-Shirt', HST: 'Half-Sleeve T-Shirt', KDT: 'Kids T-Shirt' }[p.type];
   const technique = p.technique === 'Cross-Stitch' ? ['Embroidered', 'Cross-Stitch'] : [p.technique];
   const fabric = p.kids ? (pick(p, 'fabric', null) ? '180 GSM Cotton' : null) : '240 GSM French Terry Cotton';
@@ -109,6 +111,40 @@ function altTexts(p, rows, H) {
   return result;
 }
 
+// Rows for a product that doesn't exist yet: one variant row plus one row per extra image.
+// Shared fields (vendor, shipping, tax) are copied from an existing product in the export.
+function newProductRows(p, H, reference) {
+  const C = Object.fromEntries(H.map((h, i) => [h, i]));
+  const blank = () => H.map(() => '');
+  const first = blank();
+  const set = (r, k, v) => { if (C[k] !== undefined) r[C[k]] = v; };
+  set(first, 'Handle', p.handle);
+  for (const k of ['Vendor', 'Variant Fulfillment Service', 'Variant Requires Shipping', 'Variant Weight Unit', 'Gift Card']) set(first, k, reference[C[k]]);
+  // Charge tax like the shop's other products (most active variants are taxable).
+  set(first, 'Variant Taxable', p.taxable === false ? 'false' : 'true');
+  set(first, 'Product Category', p.productCategory || reference[C['Product Category']]);
+  set(first, 'Type', p.productType || '');
+  set(first, 'Published', 'true');
+  set(first, 'Status', 'active');
+  set(first, 'Option1 Name', 'Title');
+  set(first, 'Option1 Value', 'Default Title');
+  set(first, 'Variant SKU', p.sku || '');
+  set(first, 'Variant Grams', '0.0');
+  set(first, 'Variant Inventory Tracker', '');
+  set(first, 'Variant Inventory Policy', 'deny');
+  set(first, 'Variant Price', p.price);
+  const rows = [first];
+  (p.images || []).forEach((src, i) => {
+    const r = i === 0 ? first : blank();
+    if (i > 0) set(r, 'Handle', p.handle);
+    set(r, 'Image Src', src);
+    set(r, 'Image Position', String(i + 1));
+    if (i > 0) rows.push(r);
+  });
+  return rows;
+}
+const referenceRow = (rows, H) => rows.slice(1).find((r) => r[H.indexOf('Vendor')]);
+
 function groupRows(rows, H) {
   const m = new Map();
   for (const r of rows.slice(1)) {
@@ -136,13 +172,14 @@ if (cmd === 'review') {
   for (const [c, list] of Object.entries(cats)) out.push(`| ${c} | ${list.join('<br>')} |`);
   out.push('');
   for (const p of content.products) {
-    const pr = byHandle.get(p.handle);
+    const pr = p.new ? newProductRows(p, H, referenceRow(rows, H)) : byHandle.get(p.handle);
     if (!pr) { problems.push(`${p.handle}: not in export`); continue; }
     const st = seoTitle(p), sd = seoDescription(p);
     if (sd.length > 160) problems.push(`${p.handle}: SEO description ${sd.length} chars`);
     const words = bodyHtml(p).replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
     out.push(`---`, '', `## ${p.title}`, '');
-    out.push(`- **Was:** ${g(pr[0], 'Title')}`);
+    out.push(`- **Was:** ${p.new ? '(new product)' : g(pr[0], 'Title')}`);
+    if (p.new) out.push(`- **Price:** ₹${Number(p.price)} (shown as "Starting from") | **SKU:** ${p.sku} | **Theme template:** set to "custom" after import`);
     out.push(`- **URL (unchanged):** /products/${p.handle}`);
     out.push(`- **Category:** ${p.category}`);
     out.push(`- **SEO title** (${st.length} chars): ${st}`);
@@ -174,7 +211,9 @@ if (cmd === 'review') {
   const out = [H];
   const done = [];
   for (const p of content.products) {
-    const rows = (baseBy.get(p.handle) || expBy.get(p.handle) || []).map((r) => [...r]);
+    if (p.new && expBy.has(p.handle)) throw new Error(`${p.handle} is marked new but already exists in the export`);
+    const source = p.new ? newProductRows(p, H, referenceRow(exp, H)) : baseBy.get(p.handle) || expBy.get(p.handle) || [];
+    const rows = source.map((r) => [...r]);
     if (!rows.length) throw new Error(`${p.handle} not found`);
     rows[0][C.Title] = p.title;
     rows[0][C['Body (HTML)']] = bodyHtml(p);
@@ -184,7 +223,7 @@ if (cmd === 'review') {
     const alts = altTexts(p, rows, H);
     for (const r of rows) if (r[C['Image Src']]) r[C['Image Alt Text']] = alts.get(r[C['Image Src']] + '|' + r[C['Image Position']]);
     out.push(...rows);
-    done.push(`${p.handle} (${baseBy.has(p.handle) ? 'with sizes' : 'from export'})`);
+    done.push(`${p.handle} (${p.new ? 'new product' : baseBy.has(p.handle) ? 'with sizes' : 'from export'})`);
   }
   fs.writeFileSync(outFile, toCsv(out));
   console.log(`Wrote ${outFile}: ${done.length} products\n  ${done.join('\n  ')}`);

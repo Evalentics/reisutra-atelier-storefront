@@ -1,6 +1,6 @@
 # Product content for review
 
-Generated from `docs/product-content.json`. 21 products.
+Generated from `docs/product-content.json`. 22 products.
 
 ## Categories
 
@@ -11,6 +11,7 @@ Generated from `docs/product-content.json`. 21 products.
 | Origin | Great Wave Embroidered Oversized T-Shirt<br>Northern Lights Lighthouse Embroidered Oversized T-Shirt<br>Camp Under the Stars Embroidered Oversized T-Shirt<br>Serenity Flight Embroidered Oversized T-Shirt<br>Swan Lake Cross-Stitch Embroidered Oversized T-Shirt<br>Origami Crane & Boat Embroidered Half-Sleeve T-Shirt<br>Dhairyam Embroidered Oversized T-Shirt<br>Wolves Among Sheep Embroidered Oversized T-Shirt<br>Colourpop Frenchie Embroidered Oversized T-Shirt |
 | Keepsakes | Beat Keeper Embroidered Oversized T-Shirt<br>MAMA Keepsake Appliqué Oversized T-Shirt<br>DAD Keepsake Varsity Appliqué Oversized T-Shirt<br>Custom Cat Portrait Embroidered Oversized T-Shirt<br>Personalised Kids' Embroidered Keepsake |
 | Utsav | Kids' Christmas Embroidered T-Shirt |
+| null | Custom Embroidery |
 
 ---
 
@@ -725,6 +726,39 @@ Generated from `docs/product-content.json`. 21 products.
 - Black kids T-shirt with Winnie the Pooh Christmas embroidery
 - White kids T-shirt with a Christmas teddy bear and stars embroidery
 - Black kids T-shirt with a rocking horse embroidery
+
+---
+
+## Custom Embroidery
+
+- **Was:** (new product)
+- **Price:** ₹1899 (shown as "Starting from") | **SKU:** RS-CUS-CUSTOM | **Theme template:** set to "custom" after import
+- **URL (unchanged):** /products/custom-embroidery
+- **Category:** null
+- **SEO title** (48 chars): Custom Embroidered T-Shirts & Hoodies | Reisutra
+- **SEO description** (150 chars): Custom embroidered T-shirts and hoodies. Portraits, pets, names, and logos stitched from your photo. Mockup before we stitch. Free shipping over ₹999.
+- **Tags:** Custom, Personalised, Embroidered
+- **Description:** 158 words
+
+> Your story, stitched. Send us a photo of someone you love, your pet, a name, or your logo, and we'll turn it into detailed embroidery on a piece made just for you.
+>
+> **Made for you**
+> Choose your design type and garment, then tap "Get a quote on WhatsApp" and send us your photo in the chat. We'll share a mockup and the final price, and we start stitching only after you approve. Simple designs start from the price shown. Detailed portraits, couples, and larger designs cost more.
+>
+> **Highlights**
+> - **Embroidery:** Human and pet portraits, couples, names and text, and logos, stitched from your photo or idea.
+> - **Fabric:** Oversized T-shirts in 240 GSM French terry cotton. Hoodies and kidswear are also available.
+> - **Fit:** Adult sizes XS to XXL, plus kids sizes. See the size guide for measurements.
+> - **Approval:** You approve a mockup on WhatsApp before we stitch.
+>
+> **Style it**
+> A one-of-a-kind gift for birthdays, anniversaries, new parents, and pet lovers.
+
+**Image alt text** (3 images):
+
+- Customer's cat photo beside the finished embroidered cat portrait on an off-white T-shirt
+- Kids denim dress with a personalised name and pet portrait appliqué
+- Reisutra gift box tied with a brown satin ribbon
 
 ---
 

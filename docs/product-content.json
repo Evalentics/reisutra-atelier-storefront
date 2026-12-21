@@ -498,6 +498,46 @@
         "5": "White kids T-shirt with a Christmas teddy bear and stars embroidery",
         "6": "Black kids T-shirt with a rocking horse embroidery"
       }
+    },
+    {
+      "handle": "custom-embroidery",
+      "new": true,
+      "category": null,
+      "type": "CUS",
+      "technique": "Embroidered",
+      "personalised": true,
+      "title": "Custom Embroidery",
+      "seoTitle": "Custom Embroidered T-Shirts & Hoodies | Reisutra",
+      "intro": "Your story, stitched. Send us a photo of someone you love, your pet, a name, or your logo, and we'll turn it into detailed embroidery on a piece made just for you.",
+      "madeForYou": "Choose your design type and garment, then tap \"Get a quote on WhatsApp\" and send us your photo in the chat. We'll share a mockup and the final price, and we start stitching only after you approve. Simple designs start from the price shown. Detailed portraits, couples, and larger designs cost more.",
+      "embroidery": "Human and pet portraits, couples, names and text, and logos, stitched from your photo or idea.",
+      "fabric": "Oversized T-shirts in 240 GSM French terry cotton. Hoodies and kidswear are also available.",
+      "fit": "Adult sizes XS to XXL, plus kids sizes. See the size guide for measurements.",
+      "finish": "You approve a mockup on WhatsApp before we stitch.",
+      "finishLabel": "Approval",
+      "style": "A one-of-a-kind gift for birthdays, anniversaries, new parents, and pet lovers.",
+      "seoLead": "Custom embroidered T-shirts and hoodies",
+      "seoFabric": "",
+      "seoHook": "Portraits, pets, names, and logos stitched from your photo. Mockup before we stitch.",
+      "tags": [
+        "Custom",
+        "Personalised",
+        "Embroidered"
+      ],
+      "productCategory": "Apparel & Accessories > Clothing > Clothing Tops > T-Shirts",
+      "productType": "Custom",
+      "price": "1899.00",
+      "sku": "RS-CUS-CUSTOM",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0972/3150/3660/files/2F7C92CC-58FB-4574-B0E9-C3289F283D53_cccadc19-0887-4d15-a28f-db20f3283a15.png?v=1792664826",
+        "https://cdn.shopify.com/s/files/1/0972/3150/3660/files/CB76F1E0-DEDB-4D12-8CD5-37CEE98AD347.png?v=1792832337",
+        "https://cdn.shopify.com/s/files/1/0972/3150/3660/files/D516F535-3134-44CD-A719-B0320BA680A1.png?v=1792832337"
+      ],
+      "alt": {
+        "1": "Customer's cat photo beside the finished embroidered cat portrait on an off-white T-shirt",
+        "2": "Kids denim dress with a personalised name and pet portrait appliqué",
+        "3": "Reisutra gift box tied with a brown satin ribbon"
+      }
     }
   ],
   "unchanged": {
