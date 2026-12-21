@@ -1,0 +1,31 @@
+{
+  "id": "gid://shopify/Menu/315717615916",
+  "handle": "footer-help",
+  "title": "Footer: Help",
+  "items": [
+    {
+      "title": "About us",
+      "type": "HTTP",
+      "url": "/pages/about-us",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+    },
+    {
+      "title": "Returns & exchanges",
+      "type": "HTTP",
+      "url": "/pages/return-exchange-amp-refund",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+    },
+    {
+      "title": "Contact us",
+      "type": "HTTP",
+      "url": "/pages/contact",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+    }
+  ]
+}

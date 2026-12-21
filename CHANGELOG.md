@@ -3,25 +3,47 @@
 Versions follow `MAJOR.MINOR.PATCH`. Version 1.4 is the original Atelier theme the shop ran before
 this repository (tagged as the baseline commit `7805945`).
 
-## v2.1.0 (in progress, branch `release-2.1`)
+## v2.2.0 (2026-12-21)
 
-### Footer (after qa-2.1)
-- New charcoal footer: cream logo and tagline, "Join the atelier" newsletter, Shop / Collections /
-  Help menus (collapsible on mobile), Talk to us (WhatsApp, email, hours), promises with payment
-  icons, and the copyright, policy, and social row. The large logo section is disabled.
-- New store menus `footer-shop`, `footer-collections`, `footer-help` (created with
-  `tools/footer-menus-2.1.js`). FAQ and Shipping links are added once those pages exist.
-- `tools/check-schema-values.js` validates range and select values in theme JSON, which Theme Check
-  does not catch but Shopify rejects on upload.
+Shop by wearer, a new footer, FAQ and shipping content, and homepage updates. Includes the 2.1
+work, which shipped only as the QA builds qa-2.1 and qa-2.2 (tags `qa-2.1`, `qa-2.2`).
+Released as the theme **Reisutra 2.2** (see the GitHub release for the theme ID). qa-2.2, which is
+identical, was live before it.
 
 ### Shop by wearer
-- Main navigation moves to Men / Women / Kids / Custom Orders. The themes (Otaku, Divine, Origin,
-  Keepsakes) stay as the second layer: collection tiles, filters, and a Collections menu item.
-- Homepage: new "Shop for" tiles (Men, Women, Kids) under the value strip.
-- New `collection.women` template: the standard collection page with a fit tip
-  ("most women choose one size down").
-- Product content: wearer tags. Unisex tees are tagged Men and Women; MAMA Women; DAD Men;
-  kids products Kids. Custom Embroidery stays under Custom Orders.
+- Main menu: Men, Women, Kids, Custom Orders, Collections (Otaku, Divine, Origin, Keepsakes,
+  Fresh Off the Loom, Hoodies), About, FAQ.
+- New automated collections `men` (18 products, DAD first), `women` (18, MAMA first), and
+  `kids` (2). Unisex tees are tagged Men and Women; MAMA Women; DAD Men; kids items Kids.
+- Homepage "Shop for" tiles (Men, Women, Kids).
+- New `collection.women` template with a fit tip ("most women choose one size down").
+
+### Footer
+- Charcoal footer: cream logo and tagline, Shop / Collections / Help menus (collapsible on mobile),
+  Talk to us (WhatsApp and email), promises with payment icons, and the copyright, policy, and
+  social row. The large logo section is disabled. No newsletter, support hours, or address.
+- Store menus `footer-shop`, `footer-collections`, `footer-help` (Help: About us, Returns &
+  exchanges, FAQ, Shipping, Contact us).
+
+### FAQ and shipping
+- FAQ template filled with confirmed delivery facts: dispatch in 2 to 3 business days, custom
+  pieces 5 to 7 business days after mockup approval, India delivery 3 to 7 business days, ₹99
+  shipping under ₹999, international shipping, and damage reports within 48 hours.
+- FAQ page `/pages/faq` published. Shipping policy set in Shopify Settings > Policies.
+
+### Homepage (theme editor changes by the shop owner)
+- "Shop for" and theme collection tiles in text layout, full width, centred; theme tiles moved
+  below "Fresh off the loom" (16 products, H2 heading).
+- Custom order image links to Custom Embroidery; "Our story" button solid.
+- Featured product, second hero, and "Wear your story" sections hidden.
+
+### Tooling
+- Admin API scripts with dry runs: `tools/admin-setup-2.1.js` (tags, collections, main menu),
+  `tools/footer-menus-2.1.js`, `tools/pages-policies-2.1.js`, `tools/post-publish-2.2.js`.
+  They use a Dev Dashboard app (client credentials grant); secrets stay in environment variables.
+- `tools/check-schema-values.js`: validates range and select values that Theme Check misses but
+  Shopify rejects on upload.
+- Menu backups are written to `docs/menu-backup-*.json` before any menu change.
 
 ## v2.0.0 (2026-12-21)
 

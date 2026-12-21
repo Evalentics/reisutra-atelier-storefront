@@ -1,0 +1,104 @@
+{
+  "id": "gid://shopify/Menu/305978638636",
+  "handle": "main-menu",
+  "title": "Main menu",
+  "items": [
+    {
+      "title": "Men",
+      "type": "COLLECTION",
+      "url": "/collections/men",
+      "resourceId": "gid://shopify/Collection/517576818988",
+      "tags": [],
+      "items": []
+    },
+    {
+      "title": "Women",
+      "type": "COLLECTION",
+      "url": "/collections/women",
+      "resourceId": "gid://shopify/Collection/517576851756",
+      "tags": [],
+      "items": []
+    },
+    {
+      "title": "Kids",
+      "type": "COLLECTION",
+      "url": "/collections/kids",
+      "resourceId": "gid://shopify/Collection/517576884524",
+      "tags": [],
+      "items": []
+    },
+    {
+      "title": "Custom Orders",
+      "type": "PRODUCT",
+      "url": "/products/custom-embroidery",
+      "resourceId": "gid://shopify/Product/15511663182124",
+      "tags": [],
+      "items": []
+    },
+    {
+      "title": "Collections",
+      "type": "HTTP",
+      "url": "/collections",
+      "resourceId": null,
+      "tags": [],
+      "items": [
+        {
+          "title": "Otaku",
+          "type": "COLLECTION",
+          "url": "/collections/sutra-inked-anime-embroidery",
+          "resourceId": "gid://shopify/Collection/510719394092",
+          "tags": [],
+          "items": []
+        },
+        {
+          "title": "Divine",
+          "type": "COLLECTION",
+          "url": "/collections/sutra-of-power",
+          "resourceId": "gid://shopify/Collection/510712414508",
+          "tags": [],
+          "items": []
+        },
+        {
+          "title": "Origin",
+          "type": "COLLECTION",
+          "url": "/collections/reisutra-origin",
+          "resourceId": "gid://shopify/Collection/510716969260",
+          "tags": [],
+          "items": []
+        },
+        {
+          "title": "Keepsakes",
+          "type": "COLLECTION",
+          "url": "/collections/sutra-keepsakes",
+          "resourceId": "gid://shopify/Collection/510713790764",
+          "tags": [],
+          "items": []
+        },
+        {
+          "title": "Fresh Off the Loom",
+          "type": "COLLECTION",
+          "url": "/collections/fresh-of-the-loom",
+          "resourceId": "gid://shopify/Collection/510715199788",
+          "tags": [],
+          "items": []
+        },
+        {
+          "title": "Hoodies",
+          "type": "COLLECTION",
+          "url": "/collections/hoodies",
+          "resourceId": "gid://shopify/Collection/510715724076",
+          "tags": [],
+          "items": []
+        }
+      ]
+    },
+    {
+      "title": "About",
+      "type": "HTTP",
+      "url": "/pages/about-us",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+    }
+  ]
+}
