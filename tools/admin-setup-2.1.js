@@ -23,6 +23,7 @@ const STORE = process.env.SHOPIFY_STORE || '1ykmyw-x0.myshopify.com';
 const API = `https://${STORE}/admin/api/2025-01/graphql.json`;
 let TOKEN = process.env.SHOPIFY_ADMIN_TOKEN;
 const REQUIRED_SCOPES = ['write_products', 'write_online_store_navigation', 'write_publications'];
+let MISSING_SCOPES = [];
 
 // Dev Dashboard apps have no admin token. Exchange the client ID and secret for a 24-hour token
 // (client credentials grant). The secret and the token stay in memory and are never printed.
@@ -41,7 +42,12 @@ async function tokenFromClientCredentials() {
   const granted = String(body.scope || '').split(',').map((s) => s.trim()).filter(Boolean);
   const missing = REQUIRED_SCOPES.filter((s) => !granted.includes(s));
   console.log(`Got a 24-hour token. Scopes granted: ${granted.join(', ') || '(none)'}`);
-  if (missing.length) throw new Error(`The app is missing scopes: ${missing.join(', ')}. Add them to a new app version, release it, and approve it on the store.`);
+  MISSING_SCOPES = missing;
+  if (missing.length) {
+    const msg = `The app is missing scopes: ${missing.join(', ')}. Add them to a new app version, release it, and approve it on the store.`;
+    if (APPLY) throw new Error(msg);
+    console.log(`WARNING: ${msg} The dry run continues; --apply will stop until this is fixed.`);
+  }
   return body.access_token;
 }
 const APPLY = process.argv.includes('--apply');
@@ -59,6 +65,7 @@ const THEME_COLLECTIONS = [
   ['Origin', 'reisutra-origin'],
   ['Keepsakes', 'sutra-keepsakes'],
   ['Fresh Off the Loom', 'fresh-of-the-loom'],
+  ['Hoodies', 'hoodies'],
 ];
 
 async function gql(query, variables = {}) {
@@ -115,9 +122,14 @@ const collectionByHandle = async (handle) =>
 
   // ---------- 2. Collections ----------
   console.log('\n2. Collections');
-  const pubs = (await gql(`{ publications(first:20){ nodes{ id name } } }`)).publications.nodes;
-  const onlineStore = pubs.find((p) => /online store/i.test(p.name));
-  if (!onlineStore) throw new Error(`Online Store publication not found (found: ${pubs.map((p) => p.name).join(', ')})`);
+  let onlineStore = null;
+  if (MISSING_SCOPES.includes('write_publications')) {
+    console.log('   (cannot look up the Online Store channel without the publications scope)');
+  } else {
+    const pubs = (await gql(`{ publications(first:20){ nodes{ id name } } }`)).publications.nodes;
+    onlineStore = pubs.find((p) => /online store/i.test(p.name));
+    if (!onlineStore) throw new Error(`Online Store publication not found (found: ${pubs.map((p) => p.name).join(', ')})`);
+  }
   const collectionIds = new Map();
   for (const c of COLLECTIONS) {
     const existing = await collectionByHandle(c.handle);
@@ -178,7 +190,7 @@ const collectionByHandle = async (handle) =>
     custom ? { title: 'Custom Orders', type: 'PRODUCT', resourceId: custom.id } : { title: 'Custom Orders', type: 'HTTP', url: '/products/custom-embroidery' },
     { title: 'Collections', type: 'HTTP', url: '/collections', items: await Promise.all(THEME_COLLECTIONS.map(([t, h]) => colItem(t, h))) },
     { title: 'About', type: 'HTTP', url: '/pages/about-us' },
-    { title: 'FAQ', type: 'HTTP', url: '/pages/faq' },
+    // FAQ is added once the /pages/faq page exists, so the menu never links to a missing page.
   ];
   console.log('   new:\n' + show(items, '     '));
   if (APPLY) {

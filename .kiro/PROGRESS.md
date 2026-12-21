@@ -29,9 +29,15 @@ Read this file first when resuming work in a new Kiro session.
 - Feature branch `release-2.1` (from `main` at v2.0.0): shop by wearer.
   - Done in code: wearer tags in `docs/product-content.json`, homepage `shop_for` section
     (collections `men`, `women`, `kids`), `templates/collection.women.json` with a fit tip.
-  - Waiting on the user (see "v2.1" in `docs/MANUAL-TASKS.md`): bulk tags, 3 collections with those
-    handles, main menu, filters. Tags are applied with admin bulk actions, not a CSV, to avoid
-    re-importing photos.
+  - APPLIED to the store with `tools/admin-setup-2.1.js --apply` (Dev Dashboard app, client
+    credentials in user env vars SHOPIFY_CLIENT_ID / SHOPIFY_CLIENT_SECRET, never printed):
+    wearer tags on 19 products; collections men (18, DAD first), women (18, MAMA first, template
+    women), kids (2), all published; main menu replaced (backup in `docs/menu-backup-main-menu-*.json`).
+    Menu: Men, Women, Kids, Custom Orders, Collections (Otaku, Divine, Origin, Keepsakes, Fresh Off
+    the Loom, Hoodies), About. FAQ left out until /pages/faq exists.
+  - The menu and collections are store data, so they are already live on the v2.0 theme. The
+    Shop for tiles and the Women fit tip appear when v2.1 is published.
+  - Still on the user: Search & Discovery Tag filter (no API).
   - After that: verify tiles in the preview, ask to merge into `main`, push unpublished
     "Reisutra 2.1", tag `v2.1.0`, release.
 - Photo clean-up (flat lays only, remove hanger and model shots): ON HOLD by the user.

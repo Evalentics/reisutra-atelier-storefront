@@ -1,0 +1,21 @@
+{
+  "id": "gid://shopify/Menu/305978638636",
+  "handle": "main-menu",
+  "title": "Main menu",
+  "items": [
+    {
+      "title": "T-Shirts",
+      "type": "COLLECTION",
+      "url": "/collections/t-shirts",
+      "resourceId": "gid://shopify/Collection/510715691308",
+      "items": []
+    },
+    {
+      "title": "Hoodies",
+      "type": "COLLECTION",
+      "url": "/collections/hoodies",
+      "resourceId": "gid://shopify/Collection/510715724076",
+      "items": []
+    }
+  ]
+}
