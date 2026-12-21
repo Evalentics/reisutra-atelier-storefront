@@ -38,6 +38,12 @@ Read this file first when resuming work in a new Kiro session.
   - The menu and collections are store data, so they are already live on the v2.0 theme. The
     Shop for tiles and the Women fit tip appear when v2.1 is published.
   - Still on the user: Search & Discovery Tag filter (no API).
+  - Homepage custom order section photo and links were added, then reverted at the user's request
+    (placeholder image kept; only the "Start a custom order" button links to the product).
+  - **QA build:** unpublished theme "qa-2.1", ID 188342567212, from commit ca04d51 (git tag `qa-2.1`).
+    Preview: https://1ykmyw-x0.myshopify.com/?preview_theme_id=188342567212
+    Verified: home (Shop for tiles), Women (fit tip), Men, and a product page render on it.
+    Next: user QA, then ask to merge `release-2.1` into `main`, publish, tag `v2.1.0`, release.
   - After that: verify tiles in the preview, ask to merge into `main`, push unpublished
     "Reisutra 2.1", tag `v2.1.0`, release.
 - Photo clean-up (flat lays only, remove hanger and model shots): ON HOLD by the user.
