@@ -43,7 +43,11 @@ Read this file first when resuming work in a new Kiro session.
   - **QA build:** unpublished theme "qa-2.1", ID 188342567212, from commit ca04d51 (git tag `qa-2.1`).
     Preview: https://1ykmyw-x0.myshopify.com/?preview_theme_id=188342567212
     Verified: home (Shop for tiles), Women (fit tip), Men, and a product page render on it.
-    Next: user QA, then ask to merge `release-2.1` into `main`, publish, tag `v2.1.0`, release.
+    **qa-2.1 is now LIVE** (published by the user). Reisutra 2.0 (#188336439596) is the backup.
+    Editor changes made on qa-2.1 (homepage only: portrait tiles, Shop for aligned right, 16
+    products in Fresh off the loom, custom order image linked to Custom Embroidery, solid Our story
+    button) were pulled into `release-2.1` at 8d4d19a. Branch JSON = live theme JSON (103 files).
+    Next: ask to merge `release-2.1` into `main`, tag `v2.1.0`, GitHub release.
   - After that: verify tiles in the preview, ask to merge into `main`, push unpublished
     "Reisutra 2.1", tag `v2.1.0`, release.
 - Photo clean-up (flat lays only, remove hanger and model shots): ON HOLD by the user.
