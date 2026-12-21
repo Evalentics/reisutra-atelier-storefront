@@ -368,75 +368,21 @@
           "women",
           "kids"
         ],
-        "layout": "spotlight",
-        "section_width": "page-width",
-        "alignment": "right",
+        "layout": "text",
+        "section_width": "full-width",
+        "alignment": "center",
         "image_position": "left",
         "background_color": "{{ settings.color_palette.background }}",
         "padding-block-start": 64,
         "padding-block-end": 64
       }
     },
-    "collection_links_Ut4aMz": {
-      "type": "collection-links",
-      "blocks": {
-        "link": {
-          "type": "_collection-link",
-          "static": true,
-          "settings": {
-            "show_count": true
-          },
-          "blocks": {
-            "title": {
-              "type": "_inline-collection-title",
-              "static": true,
-              "settings": {
-                "font": "var(--font-heading--family)",
-                "weight": "",
-                "line_height": "normal",
-                "letter_spacing": "loose",
-                "case": "none"
-              },
-              "blocks": {}
-            },
-            "image": {
-              "type": "_image",
-              "static": true,
-              "settings": {
-                "height": "medium",
-                "ratio": "portrait",
-                "border_radius": 16
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": []
-        }
-      },
-      "name": "t:names.collection_links",
-      "settings": {
-        "collection_list": [
-          "sutra-inked-anime-embroidery",
-          "reisutra-origin",
-          "sutra-of-power",
-          "sutra-keepsakes",
-          "hoodies"
-        ],
-        "layout": "spotlight",
-        "section_width": "page-width",
-        "alignment": "left",
-        "image_position": "right",
-        "background_color": "{{ settings.color_palette.background }}",
-        "padding-block-start": 82,
-        "padding-block-end": 82
-      },
-      "disabled": true
-    },
     "product_list_UwRqN4": {
       "type": "product-list",
       "blocks": {
         "static-header": {
           "type": "_product-list-content",
+          "disabled": true,
           "static": true,
           "settings": {
             "content_direction": "column",
@@ -476,7 +422,7 @@
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "center",
-                "type_preset": "h4",
+                "type_preset": "h2",
                 "font": "var(--font-body--family)",
                 "font_size": "1rem",
                 "line_height": "normal",
@@ -751,8 +697,62 @@
         "horizontal_alignment": "flex-start",
         "gap": 28,
         "background_color": "{{ settings.color_palette.background }}",
-        "padding-block-start": 84,
-        "padding-block-end": 100
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "collection_links_Ut4aMz": {
+      "type": "collection-links",
+      "blocks": {
+        "link": {
+          "type": "_collection-link",
+          "static": true,
+          "settings": {
+            "show_count": true
+          },
+          "blocks": {
+            "title": {
+              "type": "_inline-collection-title",
+              "static": true,
+              "settings": {
+                "font": "var(--font-heading--family)",
+                "weight": "",
+                "line_height": "normal",
+                "letter_spacing": "loose",
+                "case": "none"
+              },
+              "blocks": {}
+            },
+            "image": {
+              "type": "_image",
+              "static": true,
+              "settings": {
+                "height": "medium",
+                "ratio": "portrait",
+                "border_radius": 16
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": []
+        }
+      },
+      "name": "t:names.collection_links",
+      "settings": {
+        "collection_list": [
+          "sutra-inked-anime-embroidery",
+          "reisutra-origin",
+          "sutra-of-power",
+          "sutra-keepsakes",
+          "hoodies"
+        ],
+        "layout": "text",
+        "section_width": "full-width",
+        "alignment": "center",
+        "image_position": "right",
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 82,
+        "padding-block-end": 82
       }
     },
     "custom_cta": {
@@ -1683,8 +1683,8 @@
     "hero_iyt6zg",
     "value_marquee",
     "shop_for",
-    "collection_links_Ut4aMz",
     "product_list_UwRqN4",
+    "collection_links_Ut4aMz",
     "custom_cta",
     "featured_product_mTUbKC",
     "hero_MVUtj6",
