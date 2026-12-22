@@ -15,6 +15,10 @@ Read this file first when resuming work in a new Kiro session.
 - Before ANY push: pull the live theme's and the dev theme's editable JSON (config, templates,
   sections, locales), compare by content (count added `disabled` keys), bring user edits into the code.
 
+## v2.7.0 (2026-12-22): LIVE
+- Theme "Reisutra 2.7 (main a7de4f7)", ID 188378546476; rollback Reisutra 2.6 (188372975916). Live editor edits (footer tagline, homepage hero) pulled first.
+- Couple options block on templates/product.json (Style: Couple shows Her colour / Her size, sent as line item properties). Browser-tested locally and live.
+- Product knight-and-kitten-embroidered-oversized-t-shirt ACTIVE (Online Store, POS, Inbox): 42 variants, SKUs RS-OVT-KNIGHT/KITTEN/KNKTCPL-<OWH|BLK>-<size>, untracked stock; images in reisutra-media/Knight-And-Cat/upload. Not yet in docs/product-content.json or docs/sku-codes.json.
 ## v2.6.0 (2026-12-22): LIVE
 - Theme "Reisutra 2.6 (main b97aab5)", ID 188372975916, published; rollback Reisutra 2.5.1 (188367995180).
 - Store: only collections men, women, kids ("Kid's"), fresh-of-the-loom ("New arrivals", used by the homepage row). 7 others deleted with 301 redirects to /collections/all. Menus: main = Men, Women, Kid's, Custom Orders, About, FAQ; footer-shop = Men, Women, Kid's, Custom Orders; footer-collections deleted. Backup docs/collections-menus-backup-*.json.
