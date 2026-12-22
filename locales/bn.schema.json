@@ -223,7 +223,7 @@
   },
   "info": {
     "custom_steps_title": "Select words and use italic to highlight them.",
-    "custom_steps_image": "Optional. Shown at 4:3. Use an illustration or photo of this step.",
+    "custom_steps_image": "Optional. An illustration or photo of this step. Its shape follows the section's image ratio.",
     "custom_steps_badge_title": "Leave blank to hide the badge.",
     "hide_single_option_filters": "A filter appears once at least two of its values have products.",
     "custom_quote_show_price": "Uses the product's price. Change the price in the product admin.",
