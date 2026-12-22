@@ -27,7 +27,7 @@
             "letter_spacing": "normal",
             "case": "none",
             "wrap": "pretty",
-            "text_color": "{{ settings.color_palette.foreground }}",
+            "text_color": "{{ settings.color_palette.color2 }}",
             "background": false,
             "background_color": "#00000026",
             "corner_radius": 0,
@@ -91,9 +91,8 @@
       ],
       "settings": {
         "media_type_1": "image",
-        "image_1": "shopify://shop_images/FDE66DE7-A2D9-4DAE-BCB2-3AE3215296D8.png",
+        "image_1": "shopify://shop_images/Warrior_Cat_and_Knight_Couple_Portrait.png",
         "media_type_2": "image",
-        "image_2": "shopify://shop_images/87BFA032-734D-442C-85A6-C2DB732A2F1F.png",
         "stack_media_on_mobile": false,
         "custom_mobile_media": false,
         "media_type_1_mobile": "image",
@@ -106,7 +105,7 @@
         "vertical_alignment": "center",
         "align_baseline": false,
         "horizontal_alignment_flex_direction_column": "center",
-        "vertical_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "flex-end",
         "gap": 16,
         "section_width": "page-width",
         "section_height": "full-screen",
@@ -119,7 +118,7 @@
         "blurred_reflection": false,
         "reflection_opacity": 75,
         "padding-block-start": 0,
-        "padding-block-end": 0
+        "padding-block-end": 64
       }
     },
     "value_marquee": {

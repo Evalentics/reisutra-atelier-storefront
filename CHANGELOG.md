@@ -2,6 +2,15 @@
 
 Versions follow `MAJOR.MINOR.PATCH`. Version 1.4 is the original Atelier theme the shop ran before
 this repository (tagged as the baseline commit `7805945`).
+## v2.7.0 (2026-12-22)
+Released as the theme **Reisutra 2.7**.
+- New product block **Couple options**: for variants with Style: Couple, shows "Her colour" and
+  "Her size" and sends them with the order as notes (line item properties). Hidden and disabled for
+  other variants and products (`blocks/couple-options.liquid`, `assets/couple-options.js`).
+- New product: Knight and Kitten Embroidered Oversized T-Shirt (Men - Knight, Women - Kitten
+  Knight, Couple; Off White and Black; 2XS-2XL; 1299 was 1499, couple 2499 was 2999), created
+  with `tools/create-knight-kitten.js`.
+- Editor edits from the live theme kept: footer tagline "Wear your story.", homepage hero image.
 ## v2.6.0 (2026-12-22)
 Shop by wearer only: Men, Women, Kid's, and Custom Orders. Released as the theme **Reisutra 2.6**.
 - Homepage: collection links section (Otaku, Origin, Divine, Keepsakes, Hoodies) removed; the
