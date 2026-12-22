@@ -97,20 +97,6 @@
                   },
                   "blocks": {}
                 },
-                "collections": {
-                  "type": "menu",
-                  "settings": {
-                    "menu": "footer-collections",
-                    "heading": "Collections",
-                    "menu_spacing": 10,
-                    "show_as_accordion": true,
-                    "accordion_icon": "plus",
-                    "accordion_dividers": true,
-                    "heading_preset": "h6",
-                    "link_preset": "paragraph"
-                  },
-                  "blocks": {}
-                },
                 "help": {
                   "type": "menu",
                   "settings": {
@@ -128,7 +114,6 @@
               },
               "block_order": [
                 "shop",
-                "collections",
                 "help"
               ]
             }

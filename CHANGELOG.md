@@ -2,6 +2,16 @@
 
 Versions follow `MAJOR.MINOR.PATCH`. Version 1.4 is the original Atelier theme the shop ran before
 this repository (tagged as the baseline commit `7805945`).
+## v2.6.0 (2026-12-22)
+Shop by wearer only: Men, Women, Kid's, and Custom Orders. Released as the theme **Reisutra 2.6**.
+- Homepage: collection links section (Otaku, Origin, Divine, Keepsakes, Hoodies) removed; the
+  product row is now headed "New arrivals".
+- Footer: the "Collections" menu column removed.
+- Store data (`tools/collections-2.6.js`, applied after publishing): Divine, Keepsakes, T-Shirts,
+  Hoodies, Origin, Otaku, and Utsav deleted, each redirected to /collections/all; Fresh Of The
+  Loom renamed New arrivals (handle kept); Kids renamed Kid's; Icarus Halo v1 tagged Men and
+  Women; main menu without Collections; footer Shop without New arrivals; footer-collections
+  menu deleted. Backup in `docs/collections-menus-backup-*.json`.
 ## v2.5.1 (2026-12-22)
 - Custom order steps: the four step images (uploaded to Files with alt text); on desktop the
   images and badges line up across cards (CSS subgrid).

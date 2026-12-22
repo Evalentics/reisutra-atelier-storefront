@@ -419,7 +419,7 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<h3>Fresh off the loom</h3>",
+                "text": "<h3>New arrivals</h3>",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "center",
@@ -700,60 +700,6 @@
         "background_color": "{{ settings.color_palette.background }}",
         "padding-block-start": 0,
         "padding-block-end": 0
-      }
-    },
-    "collection_links_Ut4aMz": {
-      "type": "collection-links",
-      "blocks": {
-        "link": {
-          "type": "_collection-link",
-          "static": true,
-          "settings": {
-            "show_count": true
-          },
-          "blocks": {
-            "title": {
-              "type": "_inline-collection-title",
-              "static": true,
-              "settings": {
-                "font": "var(--font-heading--family)",
-                "weight": "",
-                "line_height": "normal",
-                "letter_spacing": "loose",
-                "case": "none"
-              },
-              "blocks": {}
-            },
-            "image": {
-              "type": "_image",
-              "static": true,
-              "settings": {
-                "height": "medium",
-                "ratio": "portrait",
-                "border_radius": 16
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": []
-        }
-      },
-      "name": "t:names.collection_links",
-      "settings": {
-        "collection_list": [
-          "sutra-inked-anime-embroidery",
-          "reisutra-origin",
-          "sutra-of-power",
-          "sutra-keepsakes",
-          "hoodies"
-        ],
-        "layout": "text",
-        "section_width": "full-width",
-        "alignment": "center",
-        "image_position": "right",
-        "background_color": "{{ settings.color_palette.background }}",
-        "padding-block-start": 82,
-        "padding-block-end": 82
       }
     },
     "custom_cta": {
@@ -1685,7 +1631,6 @@
     "value_marquee",
     "shop_for",
     "product_list_UwRqN4",
-    "collection_links_Ut4aMz",
     "custom_cta",
     "featured_product_mTUbKC",
     "hero_MVUtj6",
