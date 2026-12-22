@@ -1,0 +1,872 @@
+{
+  "collections": [
+    {
+      "id": "gid://shopify/Collection/510712414508",
+      "handle": "sutra-of-power",
+      "title": "Divine",
+      "descriptionHtml": "",
+      "templateSuffix": null,
+      "sortOrder": "BEST_SELLING",
+      "seo": {
+        "title": "Sutra Of Power Tees | Warrior Graphic Apparel | Rei Sutra",
+        "description": "Wear the legacy of legendary heroes. Heavyweight cotton crewnecks and oversized graphic tees built for comfort and style. Discover the Sutra Of Power range."
+      },
+      "image": null,
+      "ruleSet": {
+        "appliedDisjunctively": false,
+        "rules": [
+          {
+            "column": "TAG",
+            "relation": "EQUALS",
+            "condition": "Sutra Of Power"
+          }
+        ]
+      },
+      "products": {
+        "nodes": [
+          {
+            "handle": "icarus-halo-embroidered-oversized-t-shirt-v2"
+          },
+          {
+            "handle": "icarus-halo-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "rei-sutra-graphic-print-short-sleeve-crewneck-t-shirt"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Collection/510713790764",
+      "handle": "sutra-keepsakes",
+      "title": "Keepsakes",
+      "descriptionHtml": "<p>Woven from little memories</p>",
+      "templateSuffix": null,
+      "sortOrder": "BEST_SELLING",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "image": null,
+      "ruleSet": {
+        "appliedDisjunctively": false,
+        "rules": [
+          {
+            "column": "TAG",
+            "relation": "EQUALS",
+            "condition": "Sutra Keepsakes"
+          }
+        ]
+      },
+      "products": {
+        "nodes": [
+          {
+            "handle": "custom-baby-clothing-keepsake-varsity-t-shirt-personalised-dad"
+          },
+          {
+            "handle": "personalized-kids-gifts-custom-embroidery-thoughtful-keepsakes"
+          },
+          {
+            "handle": "custom-cat-portrait-embroidered-t-shirt"
+          },
+          {
+            "handle": "cream-drumstick-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "fully-customizable-dad-keepsake-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "mama-custom-hoodie-made-from-baby-memories-copy"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Collection/510715199788",
+      "handle": "fresh-of-the-loom",
+      "title": "Fresh Of The Loom",
+      "descriptionHtml": "<p>Welcome to our latest product drop. Designed for comfort, versatility, and everyday elegance, Fresh Off the Loom brings you our newest lineup of modern fits, premium fabrics, and elevated essentials.</p>",
+      "templateSuffix": null,
+      "sortOrder": "BEST_SELLING",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "image": null,
+      "ruleSet": {
+        "appliedDisjunctively": false,
+        "rules": [
+          {
+            "column": "TAG",
+            "relation": "EQUALS",
+            "condition": "Fresh Off the Loom"
+          }
+        ]
+      },
+      "products": {
+        "nodes": [
+          {
+            "handle": "icarus-halo-embroidered-oversized-t-shirt-v2"
+          },
+          {
+            "handle": "dhairyam-the-courage-within-embroidered-oversized-black-t-shirt"
+          },
+          {
+            "handle": "custom-baby-clothing-keepsake-varsity-t-shirt-personalised-dad"
+          },
+          {
+            "handle": "custom-cat-portrait-embroidered-t-shirt"
+          },
+          {
+            "handle": "anya-peekaboo-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "colourpop-frenchie-embroidered-t-shirt"
+          },
+          {
+            "handle": "icarus-halo-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "cream-drumstick-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "wolves-among-sheep-black-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "serenity-flight-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "swan-lake-cross-stitch-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "great-wave-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "origami-crane-boat-embroidered-half-sleeve-tee"
+          },
+          {
+            "handle": "rei-sutra-graphic-print-short-sleeve-crewneck-t-shirt"
+          },
+          {
+            "handle": "suryaputra-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "mrityunjay-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "camp-under-the-stars-premium-embroidered-terry-cotton-t-shirt-navy-blue"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Collection/510715691308",
+      "handle": "t-shirts",
+      "title": "T-Shirts",
+      "descriptionHtml": "",
+      "templateSuffix": null,
+      "sortOrder": "BEST_SELLING",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "image": null,
+      "ruleSet": {
+        "appliedDisjunctively": false,
+        "rules": [
+          {
+            "column": "TYPE",
+            "relation": "EQUALS",
+            "condition": "T-Shirt"
+          }
+        ]
+      },
+      "products": {
+        "nodes": [
+          {
+            "handle": "kids-christmas-t-shirt"
+          },
+          {
+            "handle": "icarus-halo-embroidered-oversized-t-shirt-v2"
+          },
+          {
+            "handle": "dhairyam-the-courage-within-embroidered-oversized-black-t-shirt"
+          },
+          {
+            "handle": "custom-baby-clothing-keepsake-varsity-t-shirt-personalised-dad"
+          },
+          {
+            "handle": "custom-cat-portrait-embroidered-t-shirt"
+          },
+          {
+            "handle": "anya-peekaboo-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "colourpop-frenchie-embroidered-t-shirt"
+          },
+          {
+            "handle": "icarus-halo-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "cream-drumstick-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "fully-customizable-dad-keepsake-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "naruto-ramen-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "wolves-among-sheep-black-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "serenity-flight-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "swan-lake-cross-stitch-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "great-wave-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "northern-lights-lighthouse-embroidered-tee"
+          },
+          {
+            "handle": "origami-crane-boat-embroidered-half-sleeve-tee"
+          },
+          {
+            "handle": "rei-sutra-graphic-print-short-sleeve-crewneck-t-shirt"
+          },
+          {
+            "handle": "suryaputra-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "mrityunjay-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "mama-oversized-embroidered-t-shirt"
+          },
+          {
+            "handle": "zenitsu-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "puppy-bloom-oversized-t-shirt"
+          },
+          {
+            "handle": "son-goku-ultra-instinct-premium-embroidered-terry-cotton-t-shirt-olive-green"
+          },
+          {
+            "handle": "camp-under-the-stars-premium-embroidered-terry-cotton-t-shirt-navy-blue"
+          },
+          {
+            "handle": "just-gotta-be-me-embroidered-penguin-t-shirt-sky-blue"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Collection/510715724076",
+      "handle": "hoodies",
+      "title": "Hoodies",
+      "descriptionHtml": "",
+      "templateSuffix": null,
+      "sortOrder": "BEST_SELLING",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "image": null,
+      "ruleSet": {
+        "appliedDisjunctively": false,
+        "rules": [
+          {
+            "column": "TYPE",
+            "relation": "EQUALS",
+            "condition": "Hoodie"
+          }
+        ]
+      },
+      "products": {
+        "nodes": [
+          {
+            "handle": "mama-custom-hoodie-made-from-baby-memories-copy"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Collection/510716969260",
+      "handle": "reisutra-origin",
+      "title": "Origin",
+      "descriptionHtml": "",
+      "templateSuffix": null,
+      "sortOrder": "PRICE_DESC",
+      "seo": {
+        "title": "Reisutra Origin",
+        "description": null
+      },
+      "image": null,
+      "ruleSet": {
+        "appliedDisjunctively": false,
+        "rules": [
+          {
+            "column": "TAG",
+            "relation": "EQUALS",
+            "condition": "Reisutra Origin"
+          }
+        ]
+      },
+      "products": {
+        "nodes": [
+          {
+            "handle": "wolves-among-sheep-black-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "northern-lights-lighthouse-embroidered-tee"
+          },
+          {
+            "handle": "origami-crane-boat-embroidered-half-sleeve-tee"
+          },
+          {
+            "handle": "dhairyam-the-courage-within-embroidered-oversized-black-t-shirt"
+          },
+          {
+            "handle": "colourpop-frenchie-embroidered-t-shirt"
+          },
+          {
+            "handle": "serenity-flight-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "camp-under-the-stars-premium-embroidered-terry-cotton-t-shirt-navy-blue"
+          },
+          {
+            "handle": "swan-lake-cross-stitch-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "great-wave-embroidered-oversized-t-shirt"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Collection/510719394092",
+      "handle": "sutra-inked-anime-embroidery",
+      "title": "Otaku",
+      "descriptionHtml": "<p dir=\"ltr\"><strong><i>High-density stitches. Legendary stories.</i></strong></p>\n<p dir=\"ltr\"> </p>",
+      "templateSuffix": null,
+      "sortOrder": "BEST_SELLING",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "image": null,
+      "ruleSet": {
+        "appliedDisjunctively": false,
+        "rules": [
+          {
+            "column": "TAG",
+            "relation": "EQUALS",
+            "condition": "Anime Streetwear"
+          }
+        ]
+      },
+      "products": {
+        "nodes": [
+          {
+            "handle": "anya-peekaboo-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "naruto-ramen-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "son-goku-ultra-instinct-premium-embroidered-terry-cotton-t-shirt-olive-green"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Collection/514179989804",
+      "handle": "utsav",
+      "title": "Utsav",
+      "descriptionHtml": "<p><span>A celebration of colours, traditions and togetherness.</span></p>",
+      "templateSuffix": null,
+      "sortOrder": "BEST_SELLING",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "image": null,
+      "ruleSet": null,
+      "products": {
+        "nodes": [
+          {
+            "handle": "kids-christmas-t-shirt"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Collection/517576818988",
+      "handle": "men",
+      "title": "Men",
+      "descriptionHtml": "",
+      "templateSuffix": null,
+      "sortOrder": "MANUAL",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0972/3150/3660/collections/3D6F02FB-7B64-49E9-AF17-6E31EE0D87E7.jpg?v=1797867062",
+        "altText": "Men: Black oversized T-shirt with a red wolf among white sheep and Wolves Among Sheep lettering"
+      },
+      "ruleSet": {
+        "appliedDisjunctively": false,
+        "rules": [
+          {
+            "column": "TAG",
+            "relation": "EQUALS",
+            "condition": "Men"
+          }
+        ]
+      },
+      "products": {
+        "nodes": [
+          {
+            "handle": "custom-baby-clothing-keepsake-varsity-t-shirt-personalised-dad"
+          },
+          {
+            "handle": "camp-under-the-stars-premium-embroidered-terry-cotton-t-shirt-navy-blue"
+          },
+          {
+            "handle": "zenitsu-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "mrityunjay-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "suryaputra-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "origami-crane-boat-embroidered-half-sleeve-tee"
+          },
+          {
+            "handle": "northern-lights-lighthouse-embroidered-tee"
+          },
+          {
+            "handle": "great-wave-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "swan-lake-cross-stitch-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "serenity-flight-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "wolves-among-sheep-black-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "naruto-ramen-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "cream-drumstick-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "colourpop-frenchie-embroidered-t-shirt"
+          },
+          {
+            "handle": "anya-peekaboo-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "custom-cat-portrait-embroidered-t-shirt"
+          },
+          {
+            "handle": "dhairyam-the-courage-within-embroidered-oversized-black-t-shirt"
+          },
+          {
+            "handle": "icarus-halo-embroidered-oversized-t-shirt-v2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Collection/517576851756",
+      "handle": "women",
+      "title": "Women",
+      "descriptionHtml": "",
+      "templateSuffix": "women",
+      "sortOrder": "MANUAL",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0972/3150/3660/collections/87BFA032-734D-442C-85A6-C2DB732A2F1F.jpg?v=1797867064",
+        "altText": "Women: Off-white oversized T-shirt with two blue swallows embroidered on the front"
+      },
+      "ruleSet": {
+        "appliedDisjunctively": false,
+        "rules": [
+          {
+            "column": "TAG",
+            "relation": "EQUALS",
+            "condition": "Women"
+          }
+        ]
+      },
+      "products": {
+        "nodes": [
+          {
+            "handle": "mama-oversized-embroidered-t-shirt"
+          },
+          {
+            "handle": "camp-under-the-stars-premium-embroidered-terry-cotton-t-shirt-navy-blue"
+          },
+          {
+            "handle": "zenitsu-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "mrityunjay-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "suryaputra-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "origami-crane-boat-embroidered-half-sleeve-tee"
+          },
+          {
+            "handle": "northern-lights-lighthouse-embroidered-tee"
+          },
+          {
+            "handle": "great-wave-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "swan-lake-cross-stitch-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "serenity-flight-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "wolves-among-sheep-black-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "naruto-ramen-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "cream-drumstick-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "colourpop-frenchie-embroidered-t-shirt"
+          },
+          {
+            "handle": "anya-peekaboo-embroidered-oversized-t-shirt"
+          },
+          {
+            "handle": "custom-cat-portrait-embroidered-t-shirt"
+          },
+          {
+            "handle": "dhairyam-the-courage-within-embroidered-oversized-black-t-shirt"
+          },
+          {
+            "handle": "icarus-halo-embroidered-oversized-t-shirt-v2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gid://shopify/Collection/517576884524",
+      "handle": "kids",
+      "title": "Kids",
+      "descriptionHtml": "",
+      "templateSuffix": null,
+      "sortOrder": "MANUAL",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0972/3150/3660/collections/library-5544312F-052E-4201-8BE7-403976A49DFF-L0-001.jpg?v=1797867066",
+        "altText": "Kids: White kids T-shirt with a Christmas dachshund embroidery"
+      },
+      "ruleSet": {
+        "appliedDisjunctively": false,
+        "rules": [
+          {
+            "column": "TAG",
+            "relation": "EQUALS",
+            "condition": "Kids"
+          }
+        ]
+      },
+      "products": {
+        "nodes": [
+          {
+            "handle": "personalized-kids-gifts-custom-embroidery-thoughtful-keepsakes"
+          },
+          {
+            "handle": "kids-christmas-t-shirt"
+          }
+        ]
+      }
+    }
+  ],
+  "menus": [
+    {
+      "id": "gid://shopify/Menu/305978638636",
+      "handle": "main-menu",
+      "title": "Main menu",
+      "items": [
+        {
+          "id": "gid://shopify/MenuItem/797816095020",
+          "title": "Men",
+          "type": "COLLECTION",
+          "resourceId": "gid://shopify/Collection/517576818988",
+          "url": "/collections/men",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797816127788",
+          "title": "Women",
+          "type": "COLLECTION",
+          "resourceId": "gid://shopify/Collection/517576851756",
+          "url": "/collections/women",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797816160556",
+          "title": "Kids",
+          "type": "COLLECTION",
+          "resourceId": "gid://shopify/Collection/517576884524",
+          "url": "/collections/kids",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797816193324",
+          "title": "Custom Orders",
+          "type": "PRODUCT",
+          "resourceId": "gid://shopify/Product/15511663182124",
+          "url": "/products/custom-embroidery",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797816226092",
+          "title": "Collections",
+          "type": "HTTP",
+          "resourceId": null,
+          "url": "/collections",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797816455468",
+          "title": "About",
+          "type": "HTTP",
+          "resourceId": null,
+          "url": "/pages/about-us",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797816488236",
+          "title": "FAQ",
+          "type": "HTTP",
+          "resourceId": null,
+          "url": "/pages/faq",
+          "tags": [],
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Menu/305978671404",
+      "handle": "footer",
+      "title": "Footer menu",
+      "items": []
+    },
+    {
+      "id": "gid://shopify/Menu/305978704172",
+      "handle": "customer-account-main-menu",
+      "title": "Customer account main menu",
+      "items": [
+        {
+          "id": "gid://shopify/MenuItem/767530271020",
+          "title": "Orders",
+          "type": "CUSTOMER_ACCOUNT_PAGE",
+          "resourceId": "gid://shopify/CustomerAccountPage/234774528300",
+          "url": "https://shopify.com/97231503660/account/orders",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/767530303788",
+          "title": "Profile",
+          "type": "CUSTOMER_ACCOUNT_PAGE",
+          "resourceId": "gid://shopify/CustomerAccountPage/234774561068",
+          "url": "https://shopify.com/97231503660/account/profile",
+          "tags": [],
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Menu/315717550380",
+      "handle": "footer-shop",
+      "title": "Footer: Shop",
+      "items": [
+        {
+          "id": "gid://shopify/MenuItem/797807542572",
+          "title": "Men",
+          "type": "COLLECTION",
+          "resourceId": "gid://shopify/Collection/517576818988",
+          "url": "/collections/men",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797807575340",
+          "title": "Women",
+          "type": "COLLECTION",
+          "resourceId": "gid://shopify/Collection/517576851756",
+          "url": "/collections/women",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797807608108",
+          "title": "Kids",
+          "type": "COLLECTION",
+          "resourceId": "gid://shopify/Collection/517576884524",
+          "url": "/collections/kids",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797807640876",
+          "title": "Custom Orders",
+          "type": "PRODUCT",
+          "resourceId": "gid://shopify/Product/15511663182124",
+          "url": "/products/custom-embroidery",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797807673644",
+          "title": "New arrivals",
+          "type": "COLLECTION",
+          "resourceId": "gid://shopify/Collection/510715199788",
+          "url": "/collections/fresh-of-the-loom",
+          "tags": [],
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Menu/315717583148",
+      "handle": "footer-collections",
+      "title": "Footer: Collections",
+      "items": [
+        {
+          "id": "gid://shopify/MenuItem/797807706412",
+          "title": "Otaku",
+          "type": "COLLECTION",
+          "resourceId": "gid://shopify/Collection/510719394092",
+          "url": "/collections/sutra-inked-anime-embroidery",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797807739180",
+          "title": "Divine",
+          "type": "COLLECTION",
+          "resourceId": "gid://shopify/Collection/510712414508",
+          "url": "/collections/sutra-of-power",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797807771948",
+          "title": "Origin",
+          "type": "COLLECTION",
+          "resourceId": "gid://shopify/Collection/510716969260",
+          "url": "/collections/reisutra-origin",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797807804716",
+          "title": "Keepsakes",
+          "type": "COLLECTION",
+          "resourceId": "gid://shopify/Collection/510713790764",
+          "url": "/collections/sutra-keepsakes",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797807837484",
+          "title": "Hoodies",
+          "type": "COLLECTION",
+          "resourceId": "gid://shopify/Collection/510715724076",
+          "url": "/collections/hoodies",
+          "tags": [],
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Menu/315717615916",
+      "handle": "footer-help",
+      "title": "Footer: Help",
+      "items": [
+        {
+          "id": "gid://shopify/MenuItem/797815931180",
+          "title": "About us",
+          "type": "HTTP",
+          "resourceId": null,
+          "url": "/pages/about-us",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797815963948",
+          "title": "Returns & exchanges",
+          "type": "HTTP",
+          "resourceId": null,
+          "url": "/pages/return-exchange-amp-refund",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797815996716",
+          "title": "FAQ",
+          "type": "HTTP",
+          "resourceId": null,
+          "url": "/pages/faq",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797816029484",
+          "title": "Shipping",
+          "type": "HTTP",
+          "resourceId": null,
+          "url": "/policies/shipping-policy",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/797816062252",
+          "title": "Contact us",
+          "type": "HTTP",
+          "resourceId": null,
+          "url": "/pages/contact",
+          "tags": [],
+          "items": []
+        }
+      ]
+    }
+  ]
+}

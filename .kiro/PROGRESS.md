@@ -15,6 +15,10 @@ Read this file first when resuming work in a new Kiro session.
 - Before ANY push: pull the live theme's and the dev theme's editable JSON (config, templates,
   sections, locales), compare by content (count added `disabled` keys), bring user edits into the code.
 
+## v2.6.0 (2026-12-22): LIVE
+- Theme "Reisutra 2.6 (main b97aab5)", ID 188372975916, published; rollback Reisutra 2.5.1 (188367995180).
+- Store: only collections men, women, kids ("Kid's"), fresh-of-the-loom ("New arrivals", used by the homepage row). 7 others deleted with 301 redirects to /collections/all. Menus: main = Men, Women, Kid's, Custom Orders, About, FAQ; footer-shop = Men, Women, Kid's, Custom Orders; footer-collections deleted. Backup docs/collections-menus-backup-*.json.
+- Shell: run shopify CLI via cmd /c with output to a file; PowerShell *> can leave the CLI process hanging and holding the log.
 ## v2.5.0 (2026-12-22): LIVE
 - Theme "Reisutra 2.5 (main 3a110ae)", ID 188367995180, published; JSON identical to main; rollback Reisutra 2.4 (188366225708).
 - v2.5.1: step images uploaded (write_files now granted), set on order_steps, pushed to the live theme (2 files), theme renamed "Reisutra 2.5.1 (main 6395910)".
