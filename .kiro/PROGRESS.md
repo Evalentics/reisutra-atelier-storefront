@@ -17,7 +17,8 @@ Read this file first when resuming work in a new Kiro session.
 
 ## v2.5.0 (2026-12-22): LIVE
 - Theme "Reisutra 2.5 (main 3a110ae)", ID 188367995180, published; JSON identical to main; rollback Reisutra 2.4 (188366225708).
-- Pending: step card images (reisutra-media/custom-steps/*.jpg) need write_files on the app token (new app version + approval). Then: node tools/upload-files.js, set order_steps block images in templates/product.custom.json, push.
+- v2.5.1: step images uploaded (write_files now granted), set on order_steps, pushed to the live theme (2 files), theme renamed "Reisutra 2.5.1 (main 6395910)".
+- Shell note: shopify CLI can hang in a combined command; run pull/push in the background with a log (*> file) and poll.
 - Speed: batch release steps into one command (push, pull, compare, publish, verify).
 ## v2.4.0 (2026-12-22): LIVE
 - User approved qa-2.4, merge, release, and publish. Live theme before: identical to main (no
