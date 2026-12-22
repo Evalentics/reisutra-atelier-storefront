@@ -432,7 +432,8 @@
             "text": "Tell us your design, reference, or personalisation details on WhatsApp. We confirm the final price.",
             "badge_icon": "price_tag",
             "badge_title": "Pay 50% advance",
-            "badge_text": "to confirm your order"
+            "badge_text": "to confirm your order",
+            "image": "shopify://shop_images/reisutra-custom-step-1-share-your-idea.jpg"
           }
         },
         "step_2": {
@@ -442,7 +443,8 @@
             "text": "We share a digital mockup of your design on WhatsApp within 24 hours of the advance, for your review.",
             "badge_icon": "none",
             "badge_title": "",
-            "badge_text": ""
+            "badge_text": "",
+            "image": "shopify://shop_images/reisutra-custom-step-2-mockup.jpg"
           }
         },
         "step_3": {
@@ -452,7 +454,8 @@
             "text": "Once you approve the mockup, pay the remaining 50% and we start stitching your piece.",
             "badge_icon": "lock",
             "badge_title": "Pay remaining 50%",
-            "badge_text": "after approval"
+            "badge_text": "after approval",
+            "image": "shopify://shop_images/reisutra-custom-step-3-stitching.jpg"
           }
         },
         "step_4": {
@@ -462,7 +465,8 @@
             "text": "Your piece is ready and delivered to you within 7 to 10 days of approval.",
             "badge_icon": "truck",
             "badge_title": "Free shipping",
-            "badge_text": "across India"
+            "badge_text": "across India",
+            "image": "shopify://shop_images/reisutra-custom-step-4-delivery.jpg"
           }
         }
       },

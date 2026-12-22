@@ -261,6 +261,31 @@
       grid-template-columns: repeat(var(--custom-steps-columns), minmax(0, 1fr));
     }
 
+    /* Share rows across cards (number, title, text, image, badge) so images and badges line up. */
+    @supports (grid-template-rows: subgrid) {
+      .custom-steps__item,
+      .custom-steps__card {
+        display: grid;
+        grid-row: span 5;
+        grid-template-rows: subgrid;
+        row-gap: var(--gap-sm);
+      }
+
+      .custom-steps__card {
+        justify-items: center;
+        align-items: start;
+      }
+
+      .custom-steps__media {
+        align-self: stretch;
+      }
+
+      .custom-steps__badge {
+        grid-row: 5;
+        align-self: end;
+      }
+    }
+
     .custom-steps--arrows .custom-steps__item:not(:last-child)::after {
       display: block;
       inset-block-start: 50%;

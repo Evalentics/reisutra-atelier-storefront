@@ -2,6 +2,9 @@
 
 Versions follow `MAJOR.MINOR.PATCH`. Version 1.4 is the original Atelier theme the shop ran before
 this repository (tagged as the baseline commit `7805945`).
+## v2.5.1 (2026-12-22)
+- Custom order steps: the four step images (uploaded to Files with alt text); on desktop the
+  images and badges line up across cards (CSS subgrid).
 ## v2.5.0 (2026-12-22)
 Released as the theme **Reisutra 2.5**. Tested in the local preview.
 ### Custom order page
