@@ -30,6 +30,7 @@
     "text": "টেক্সট"
   },
   "content": {
+    "custom_steps_badge": "Badge",
     "custom_quote_price": "Price",
     "custom_quote_options": "Options",
     "custom_quote_message": "WhatsApp message",
@@ -221,6 +222,9 @@
     "work_quickly_to_ship": "<p>যত তাড়াতাড়ি সম্ভব আপনার অর্ডার শিপ করতে আমরা দ্রুত কাজ করব। আপনার অর্ডার শিপ করা হলে, আপনি আরও বিস্তারিত তথ্য সহ একটি ইমেইল পাবেন। আপনার লোকেশনের ওপর ভিত্তি করে ডেলিভারির সময় ভিন্ন হতে পারে।</p>"
   },
   "info": {
+    "custom_steps_title": "Select words and use italic to highlight them.",
+    "custom_steps_image": "Optional. Shown at 4:3. Use an illustration or photo of this step.",
+    "custom_steps_badge_title": "Leave blank to hide the badge.",
     "hide_single_option_filters": "A filter appears once at least two of its values have products.",
     "custom_quote_show_price": "Uses the product's price. Change the price in the product admin.",
     "custom_quote_comma_list": "Comma-separated. Leave empty to hide this field.",
@@ -261,6 +265,8 @@
     "show_physical_stores_help": "পিকআপ অফার না করলেও, ফিজিক্যাল স্টোরফ্রন্ট হিসেবে চিহ্নিত এবং পণ্যটি স্টকে আছে এমন লোকেশনগুলোও তালিকাভুক্ত করুন।"
   },
   "names": {
+    "custom_order_steps": "Custom order steps",
+    "custom_order_step": "Step",
     "custom_quote_form": "Custom quote form",
     "size_guide": "Size guide",
     "whatsapp": "WhatsApp",
@@ -427,6 +433,13 @@
     "comparison_slider": "তুলনামূলক স্লাইডার"
   },
   "options": {
+    "custom_steps_icon_price_tag": "Price tag",
+    "custom_steps_icon_lock": "Lock",
+    "custom_steps_icon_check": "Checkmark",
+    "custom_steps_icon_truck": "Truck",
+    "custom_steps_icon_whatsapp": "WhatsApp",
+    "custom_steps_icon_chat": "Chat",
+    "custom_steps_icon_stopwatch": "Stopwatch",
     "sort_options_all": "All",
     "sort_options_featured_price": "Featured and price",
     "above_carousel": "ক্যারোজেলের ওপরে",
@@ -711,6 +724,9 @@
     "below_media": "মিডিয়ার নিচে"
   },
   "settings": {
+    "custom_steps_show_arrows": "Show arrows between steps",
+    "custom_steps_badge_title": "Badge title",
+    "custom_steps_badge_text": "Badge note",
     "hide_single_option_filters": "Hide filters with only one option",
     "sort_options": "Sort options",
     "custom_quote_show_price": "Show starting price",

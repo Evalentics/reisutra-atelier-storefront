@@ -1,0 +1,18 @@
+{
+  "names.custom_order_steps": "Custom order steps",
+  "names.custom_order_step": "Step",
+  "settings.custom_steps_show_arrows": "Show arrows between steps",
+  "settings.custom_steps_badge_title": "Badge title",
+  "settings.custom_steps_badge_text": "Badge note",
+  "content.custom_steps_badge": "Badge",
+  "info.custom_steps_title": "Select words and use italic to highlight them.",
+  "info.custom_steps_image": "Optional. Shown at 4:3. Use an illustration or photo of this step.",
+  "info.custom_steps_badge_title": "Leave blank to hide the badge.",
+  "options.custom_steps_icon_price_tag": "Price tag",
+  "options.custom_steps_icon_lock": "Lock",
+  "options.custom_steps_icon_check": "Checkmark",
+  "options.custom_steps_icon_truck": "Truck",
+  "options.custom_steps_icon_whatsapp": "WhatsApp",
+  "options.custom_steps_icon_chat": "Chat",
+  "options.custom_steps_icon_stopwatch": "Stopwatch"
+}

@@ -422,265 +422,62 @@
         "padding-block-end": 0
       }
     },
-    "how_it_works": {
-      "type": "section",
+    "order_steps": {
+      "type": "custom-order-steps",
       "blocks": {
-        "heading": {
-          "type": "text",
+        "step_1": {
+          "type": "step",
           "settings": {
-            "text": "<h2>How it works</h2>",
-            "width": "100%",
-            "max_width": "normal",
-            "alignment": "center",
-            "type_preset": "h3"
-          },
-          "blocks": {}
+            "title": "Share <em>your idea</em>",
+            "text": "Tell us your design, reference, or personalisation details on WhatsApp. We confirm the final price.",
+            "badge_icon": "price_tag",
+            "badge_title": "Pay 50% advance",
+            "badge_text": "to confirm your order"
+          }
         },
-        "steps": {
-          "type": "group",
+        "step_2": {
+          "type": "step",
           "settings": {
-            "width": "fill",
-            "width_mobile": "fill",
-            "content_direction": "row",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "space-between",
-            "vertical_alignment": "flex-start",
-            "gap": 32
-          },
-          "blocks": {
-            "step_1": {
-              "type": "group",
-              "settings": {
-                "width": "fill",
-                "width_mobile": "fill",
-                "content_direction": "column",
-                "horizontal_alignment_flex_direction_column": "center",
-                "gap": 8,
-                "padding-inline-start": 8,
-                "padding-inline-end": 8
-              },
-              "blocks": {
-                "number": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>01</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "h3",
-                    "font": "var(--font-heading--family)"
-                  },
-                  "blocks": {}
-                },
-                "title": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<h3>Share your idea</h3>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "h5"
-                  },
-                  "blocks": {}
-                },
-                "body": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Choose your design and garment above, then send your photo on WhatsApp. We confirm the final price, and you pay a 50% advance.</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "paragraph"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "number",
-                "title",
-                "body"
-              ]
-            },
-            "step_2": {
-              "type": "group",
-              "settings": {
-                "width": "fill",
-                "width_mobile": "fill",
-                "content_direction": "column",
-                "horizontal_alignment_flex_direction_column": "center",
-                "gap": 8,
-                "padding-inline-start": 8,
-                "padding-inline-end": 8
-              },
-              "blocks": {
-                "step_2_number": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>02</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "h3",
-                    "font": "var(--font-heading--family)"
-                  },
-                  "blocks": {}
-                },
-                "step_2_title": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<h3>Get your mockup</h3>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "h5"
-                  },
-                  "blocks": {}
-                },
-                "step_2_body": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>We send your mockup on WhatsApp within 24 hours of the advance.</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "paragraph"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "step_2_number",
-                "step_2_title",
-                "step_2_body"
-              ]
-            },
-            "step_3": {
-              "type": "group",
-              "settings": {
-                "width": "fill",
-                "width_mobile": "fill",
-                "content_direction": "column",
-                "horizontal_alignment_flex_direction_column": "center",
-                "gap": 8,
-                "padding-inline-start": 8,
-                "padding-inline-end": 8
-              },
-              "blocks": {
-                "step_3_number": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>03</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "h3",
-                    "font": "var(--font-heading--family)"
-                  },
-                  "blocks": {}
-                },
-                "step_3_title": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<h3>Approve and pay the balance</h3>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "h5"
-                  },
-                  "blocks": {}
-                },
-                "step_3_body": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Approve the mockup and pay the remaining 50%. Stitching starts only after this.</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "paragraph"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "step_3_number",
-                "step_3_title",
-                "step_3_body"
-              ]
-            },
-            "step_4": {
-              "type": "group",
-              "settings": {
-                "width": "fill",
-                "width_mobile": "fill",
-                "content_direction": "column",
-                "horizontal_alignment_flex_direction_column": "center",
-                "gap": 8,
-                "padding-inline-start": 8,
-                "padding-inline-end": 8
-              },
-              "blocks": {
-                "step_4_number": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>04</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "h3",
-                    "font": "var(--font-heading--family)"
-                  },
-                  "blocks": {}
-                },
-                "step_4_title": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<h3>We stitch and deliver</h3>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "h5"
-                  },
-                  "blocks": {}
-                },
-                "step_4_body": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Your piece is stitched in our atelier and delivered within 7 to 10 days of approval. Free shipping across India.</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "paragraph"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "step_4_number",
-                "step_4_title",
-                "step_4_body"
-              ]
-            }
-          },
-          "block_order": [
-            "step_1",
-            "step_2",
-            "step_3",
-            "step_4"
-          ]
+            "title": "Get a mockup within 24 hours",
+            "text": "We share a digital mockup of your design on WhatsApp within 24 hours of the advance, for your review.",
+            "badge_icon": "none",
+            "badge_title": "",
+            "badge_text": ""
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Approve and begin <em>stitching</em>",
+            "text": "Once you approve the mockup, pay the remaining 50% and we start stitching your piece.",
+            "badge_icon": "lock",
+            "badge_title": "Pay remaining 50%",
+            "badge_text": "after approval"
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "title": "<em>Receive</em> your finished piece",
+            "text": "Your piece is ready and delivered to you within 7 to 10 days of approval.",
+            "badge_icon": "truck",
+            "badge_title": "Free shipping",
+            "badge_text": "across India"
+          }
         }
       },
       "block_order": [
-        "heading",
-        "steps"
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
       ],
       "settings": {
-        "content_direction": "column",
-        "horizontal_alignment_flex_direction_column": "center",
-        "gap": 32,
-        "section_width": "page-width",
-        "background_color": "{{ settings.color_palette.color2 }}",
-        "padding-block-start": 64,
-        "padding-block-end": 64
+        "heading": "How it works",
+        "show_arrows": true,
+        "background_color": "",
+        "padding-block-start": 48,
+        "padding-block-end": 48
       }
     },
     "showcase": {
@@ -1121,7 +918,7 @@
   },
   "order": [
     "main",
-    "how_it_works",
+    "order_steps",
     "showcase",
     "faq"
   ]

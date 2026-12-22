@@ -1,0 +1,438 @@
+{% comment %}
+  Section contract.
+  Explains the custom order process as numbered step cards: number, title (italic words
+  allowed), short text, optional image, and an optional badge (icon, title, note) at the
+  bottom of the card. Cards sit in one row on desktop with arrows between them, two per
+  row on tablets, and one per row on phones with arrows pointing down.
+  @example
+  <!-- Product template "custom": add the section "Custom order steps" below the product information -->
+{% endcomment %}
+
+{% liquid
+  assign has_background = false
+  if section.settings.background_color != blank
+    assign has_background = true
+    render 'contrast-override', background_color: section.settings.background_color, section_id: section.id
+  endif
+  assign columns = section.blocks.size | at_most: 4 | at_least: 1
+%}
+
+<div class="section-background{% if has_background %} color-custom-{{ section.id }}{% endif %}"></div>
+<div
+  class="section section--page-width custom-steps{% if section.settings.show_arrows %} custom-steps--arrows{% endif %}{% if has_background %} color-custom-{{ section.id }}{% endif %}"
+  style="
+    --custom-steps-columns: {{ columns }};
+    --custom-steps-padding-block-start: {{ section.settings.padding-block-start }}px;
+    --custom-steps-padding-block-end: {{ section.settings.padding-block-end }}px;
+  "
+>
+  <div class="custom-steps__inner">
+    {%- if section.settings.heading != blank -%}
+      <h2 class="custom-steps__heading h3">{{ section.settings.heading }}</h2>
+    {%- endif -%}
+
+    {%- if section.blocks.size > 0 -%}
+      <ol class="custom-steps__list" role="list">
+        {%- for block in section.blocks -%}
+          {%- liquid
+            assign step = block.settings
+            assign icon = step.badge_icon | default: 'none'
+          -%}
+          <li class="custom-steps__item" {{ block.shopify_attributes }}>
+            <div class="custom-steps__card">
+              <span class="custom-steps__number" aria-hidden="true">
+                {%- if forloop.index < 10 -%}0{%- endif -%}
+                {{- forloop.index -}}
+              </span>
+
+              {%- if step.title != blank -%}
+                <h3 class="custom-steps__title">{{ step.title }}</h3>
+              {%- endif -%}
+
+              {%- if step.text != blank -%}
+                <p class="custom-steps__text">{{ step.text }}</p>
+              {%- endif -%}
+
+              {%- if step.image != blank -%}
+                <div class="custom-steps__media">
+                  {{-
+                    step.image
+                    | image_url: width: 900
+                    | image_tag:
+                      widths: '300, 450, 600, 900',
+                      sizes: '(min-width: 990px) calc((100vw - 10rem) / 4), (min-width: 750px) calc((100vw - 6rem) / 2), calc(100vw - 4rem)',
+                      loading: 'lazy',
+                      class: 'custom-steps__image',
+                      alt: step.image.alt
+                  -}}
+                </div>
+              {%- endif -%}
+
+              {%- if step.badge_title != blank -%}
+                <p class="custom-steps__badge">
+                  {%- if icon != 'none' -%}
+                    <svg
+                      class="custom-steps__badge-icon"
+                      aria-hidden="true"
+                      focusable="false"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      {%- render 'icon', icon: icon -%}
+                    </svg>
+                  {%- endif -%}
+                  <span class="custom-steps__badge-label">
+                    <strong class="custom-steps__badge-title">{{ step.badge_title | escape }}</strong>
+                    {%- if step.badge_text != blank -%}
+                      <span class="custom-steps__badge-note">{{ step.badge_text | escape }}</span>
+                    {%- endif -%}
+                  </span>
+                </p>
+              {%- endif -%}
+            </div>
+          </li>
+        {%- endfor -%}
+      </ol>
+    {%- endif -%}
+  </div>
+</div>
+
+{% stylesheet %}
+  .custom-steps {
+    --custom-steps-gap: var(--gap-2xl);
+    --custom-steps-arrow-size: 0.5rem;
+
+    padding-block: var(--custom-steps-padding-block-start) var(--custom-steps-padding-block-end);
+  }
+
+  .custom-steps__inner {
+    min-width: 0;
+  }
+
+  .custom-steps__heading {
+    margin: 0 0 var(--gap-2xl);
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  .custom-steps__list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--custom-steps-gap);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .custom-steps__item {
+    position: relative;
+    display: flex;
+    min-width: 0;
+  }
+
+  .custom-steps__card {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--gap-sm);
+    min-width: 0;
+    padding: var(--padding-xl) var(--padding-lg) var(--padding-lg);
+    border: 1px solid rgb(var(--color-foreground-rgb) / var(--opacity-15));
+    border-radius: var(--style-border-radius-lg);
+    background-color: rgb(var(--color-foreground-rgb) / var(--opacity-5));
+    color: var(--color-foreground);
+    text-align: center;
+  }
+
+  .custom-steps__number {
+    padding-block-end: var(--padding-xs);
+    border-block-end: 1px solid rgb(var(--color-foreground-rgb) / var(--opacity-40));
+    font-family: var(--font-heading--family);
+    font-size: var(--font-size--xl);
+    font-style: italic;
+    line-height: 1;
+    letter-spacing: 0.05em;
+  }
+
+  .custom-steps__title {
+    margin: 0;
+    font-family: var(--font-heading--family);
+    font-weight: var(--font-heading--weight);
+    font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+    line-height: 1.2;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+
+  .custom-steps__title em {
+    font-style: italic;
+  }
+
+  .custom-steps__text {
+    max-width: 32ch;
+    margin: 0;
+    color: rgb(var(--color-foreground-rgb) / var(--opacity-subdued-text));
+    font-size: var(--font-size--sm);
+    line-height: 1.5;
+    text-wrap: pretty;
+    overflow-wrap: anywhere;
+  }
+
+  .custom-steps__media {
+    width: 100%;
+    margin-block-start: var(--gap-xs);
+    overflow: hidden;
+    border-radius: var(--style-border-radius-md);
+    aspect-ratio: 4 / 3;
+  }
+
+  .custom-steps__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .custom-steps__badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--gap-xs);
+    max-width: 100%;
+    margin: auto 0 0;
+    padding: var(--padding-sm) var(--padding-lg);
+    border: 1px solid rgb(var(--color-foreground-rgb) / var(--opacity-15));
+    border-radius: var(--style-border-radius-pills);
+    background-color: var(--color-background);
+    font-size: var(--font-size--sm);
+    line-height: 1.25;
+    text-align: start;
+  }
+
+  .custom-steps__badge-icon {
+    flex-shrink: 0;
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+
+  .custom-steps__badge-label {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .custom-steps__badge-title {
+    font-weight: 600;
+  }
+
+  .custom-steps__badge-note {
+    color: rgb(var(--color-foreground-rgb) / var(--opacity-subdued-text));
+    font-size: var(--font-size--xs);
+  }
+
+  /* Arrows between steps: drawn with borders, decorative only. */
+  .custom-steps--arrows .custom-steps__item:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    inset-block-start: calc(100% + var(--custom-steps-gap) / 2);
+    inset-inline-start: 50%;
+    width: var(--custom-steps-arrow-size);
+    height: var(--custom-steps-arrow-size);
+    border-right: 1.5px solid rgb(var(--color-foreground-rgb) / var(--opacity-60));
+    border-bottom: 1.5px solid rgb(var(--color-foreground-rgb) / var(--opacity-60));
+    transform: translate(-50%, -75%) rotate(45deg);
+    pointer-events: none;
+  }
+
+  @media screen and (min-width: 750px) {
+    .custom-steps__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Two per row: a single arrow direction would mislead, so hide arrows here. */
+    .custom-steps--arrows .custom-steps__item:not(:last-child)::after {
+      display: none;
+    }
+  }
+
+  @media screen and (min-width: 990px) {
+    .custom-steps__list {
+      grid-template-columns: repeat(var(--custom-steps-columns), minmax(0, 1fr));
+    }
+
+    .custom-steps--arrows .custom-steps__item:not(:last-child)::after {
+      display: block;
+      inset-block-start: 50%;
+      inset-inline-start: calc(100% + var(--custom-steps-gap) / 2);
+      border-bottom: 0;
+      border-top: 1.5px solid rgb(var(--color-foreground-rgb) / var(--opacity-60));
+      transform: translate(-75%, -50%) rotate(45deg);
+    }
+
+    .custom-steps--arrows .custom-steps__item:not(:last-child):dir(rtl)::after {
+      transform: translate(75%, -50%) rotate(-135deg);
+    }
+
+    /* Rows after the first on desktop (more than four steps) don't get an arrow from the row end. */
+    .custom-steps--arrows .custom-steps__item:nth-child(4n)::after {
+      display: none;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "t:names.custom_order_steps",
+  "class": "section-wrapper",
+  "max_blocks": 6,
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "t:settings.heading",
+      "default": "How it works"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_arrows",
+      "label": "t:settings.custom_steps_show_arrows",
+      "default": true
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "t:settings.background_color",
+      "placeholder": "t:settings.default"
+    },
+    {
+      "type": "header",
+      "content": "t:content.padding"
+    },
+    {
+      "type": "range",
+      "id": "padding-block-start",
+      "label": "t:settings.top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "padding-block-end",
+      "label": "t:settings.bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 48
+    }
+  ],
+  "blocks": [
+    {
+      "type": "step",
+      "name": "t:names.custom_order_step",
+      "settings": [
+        {
+          "type": "inline_richtext",
+          "id": "title",
+          "label": "t:settings.title",
+          "info": "t:info.custom_steps_title",
+          "default": "Share <em>your idea</em>"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "text",
+          "label": "t:settings.text",
+          "default": "Tell us your design idea on WhatsApp."
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:settings.image",
+          "info": "t:info.custom_steps_image"
+        },
+        {
+          "type": "header",
+          "content": "t:content.custom_steps_badge"
+        },
+        {
+          "type": "select",
+          "id": "badge_icon",
+          "label": "t:settings.icon",
+          "options": [
+            { "value": "none", "label": "t:options.none" },
+            { "value": "price_tag", "label": "t:options.custom_steps_icon_price_tag" },
+            { "value": "lock", "label": "t:options.custom_steps_icon_lock" },
+            { "value": "check_box", "label": "t:options.custom_steps_icon_check" },
+            { "value": "truck", "label": "t:options.custom_steps_icon_truck" },
+            { "value": "whatsapp", "label": "t:options.custom_steps_icon_whatsapp" },
+            { "value": "chat_bubble", "label": "t:options.custom_steps_icon_chat" },
+            { "value": "stopwatch", "label": "t:options.custom_steps_icon_stopwatch" }
+          ],
+          "default": "none"
+        },
+        {
+          "type": "text",
+          "id": "badge_title",
+          "label": "t:settings.custom_steps_badge_title",
+          "info": "t:info.custom_steps_badge_title"
+        },
+        {
+          "type": "text",
+          "id": "badge_text",
+          "label": "t:settings.custom_steps_badge_text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:names.custom_order_steps",
+      "blocks": [
+        {
+          "type": "step",
+          "settings": {
+            "title": "Share <em>your idea</em>",
+            "text": "Tell us your design, reference, or personalisation details on WhatsApp.",
+            "badge_icon": "price_tag",
+            "badge_title": "Pay 50% advance",
+            "badge_text": "to confirm your order"
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Get a mockup within 24 hours",
+            "text": "We share a digital mockup of your design within 24 hours for your review."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Approve and begin <em>stitching</em>",
+            "text": "Once you approve the mockup, pay the remaining 50% and we start stitching your piece.",
+            "badge_icon": "lock",
+            "badge_title": "Pay remaining 50%",
+            "badge_text": "after approval"
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "<em>Receive</em> your finished piece",
+            "text": "Your piece is ready and delivered within 7 to 10 days of approval.",
+            "badge_icon": "truck",
+            "badge_title": "Free shipping",
+            "badge_text": "across India"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
