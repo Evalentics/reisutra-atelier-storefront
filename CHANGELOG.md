@@ -2,7 +2,10 @@
 
 Versions follow `MAJOR.MINOR.PATCH`. Version 1.4 is the original Atelier theme the shop ran before
 this repository (tagged as the baseline commit `7805945`).
-## Unreleased (branch `release-2.4`, tested in the local preview only)
+## v2.4.0 (2026-12-22)
+Tested by the shop owner in the local preview, then built as the QA theme qa-2.4 (tag `qa-2.4`).
+Released as the theme **Reisutra 2.4**. Partial COD with Razorpay is not part of this release; the
+site keeps saying "prepaid only" until it works at checkout.
 ### Filters and sorting
 - Filters hide when fewer than two of their values have products (setting
   `hide_single_option_filters` on the Filters block, on by default). Price and active filters
