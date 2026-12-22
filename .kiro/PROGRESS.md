@@ -15,6 +15,29 @@ Read this file first when resuming work in a new Kiro session.
 - Before ANY push: pull the live theme's and the dev theme's editable JSON (config, templates,
   sections, locales), compare by content (count added `disabled` keys), bring user edits into the code.
 
+## IN PROGRESS: product photo backgrounds (started 2026-12-22, user approved the full run with "OK")
+Goal: studio/flat-lay product photos get the site background #FAF7F2, keeping the original shadow.
+The tee and design must not change (user requirement). Lifestyle and close-up photos are skipped.
+- Tools: `tools/download-product-photos.js` (originals + manifest), `tools/photo-bg.py`
+  (classify / overrides / process), `tools/upload-edited-photos.js --only <handle> [--restore]`,
+  `tools/photo-groups-doc.js` (writes docs/photo-groups.md). Python env: `c:\workspace\codebase\_photo-env`
+  (rembg, scipy). Run Python via `cmd /c` with output to a log file.
+- Files: `reisutra-media/used-photos/` (150 originals, manifest.json, classification.json,
+  group-overrides.json, _masks/, _sheets/), `reisutra-media/used-photos-edited/` (results + sheets).
+- Groups: 97 studio (process), 33 lifestyle, 16 close-up (skip); manual corrections in group-overrides.json.
+- Masks: union of u2net and birefnet-general (isnet missed off-white tees; u2net alone missed a sleeve).
+  Gate: 1-2 solid parts, 15-85% coverage, else the photo is skipped. Design check: pixels inside the
+  eroded mask must be byte-identical (changed=0). ALWAYS also check the red mask overlay by eye.
+- DONE: pilot Knight and Kitten, 6 photos, approved and uploaded (couple photos rebuilt from the edited singles).
+- RUNNING when saved: `photo-bg.py process --all --skip knight-and-kitten-embroidered-oversized-t-shirt`
+  in the background, log `c:\workspace\codebase\_process.log`. At save time: 32 OK, 0 FAIL, 14 rejected
+  by the mask gate (review these: lines starting "SKIP"). results.json and per-product sheets are written
+  only when the run ends; masks are cached, so re-running the same command is quick for finished photos.
+- NEXT: (1) if the log has no "exit" line, re-run the process command; (2) review each product's
+  `used-photos-edited/<handle>-before-after.jpg` (before | red mask | after) and check the gate-rejected
+  photos; (3) send batches to Telegram (`_shots/send-photo.js`, then task-status Blocked + wait-reply);
+  (4) upload approved products with `upload-edited-photos.js --only <handle>`; (5) re-run
+  photo-groups-doc.js and commit.
 ## v2.7.0 (2026-12-22): LIVE
 - Theme "Reisutra 2.7 (main a7de4f7)", ID 188378546476; rollback Reisutra 2.6 (188372975916). Live editor edits (footer tagline, homepage hero) pulled first.
 - Couple options block on templates/product.json (Style: Couple shows Her colour / Her size, sent as line item properties). Browser-tested locally and live.

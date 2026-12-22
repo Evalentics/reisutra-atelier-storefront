@@ -205,12 +205,20 @@ def recolour(entry):
                 protected_px=int(protected.sum()), changed_in_protected=changed, ok=changed == 0)
 
 
-def before_after(results, out_path, w=300, h=375):
+def mask_tint(entry):
+    img = np.asarray(load_rgb(SRC / entry['file']), dtype=np.float32)
+    m = mask_for(entry) > 0.5
+    img[m] = img[m] * 0.5 + np.array([255, 0, 0], dtype=np.float32) * 0.5
+    return Image.fromarray(img.astype(np.uint8))
+
+
+def before_after(results, entries, out_path, w=260, h=325):
+    """One row per photo: before | protected area (red) | after."""
     pad = 8
-    sheet = Image.new('RGB', (pad + 2 * (w + pad), pad + len(results) * (h + pad)), (128, 128, 128))
+    sheet = Image.new('RGB', (pad + 3 * (w + pad), pad + len(results) * (h + pad)), (128, 128, 128))
     for i, r in enumerate(results):
-        for j, base in enumerate([SRC, OUT]):
-            t = load_rgb(base / r['file'])
+        imgs = [load_rgb(SRC / r['file']), mask_tint(entries[r['mediaId']]), load_rgb(OUT / r['file'])]
+        for j, t in enumerate(imgs):
             t.thumbnail((w, h))
             sheet.paste(t, (pad + j * (w + pad) + (w - t.width) // 2, pad + i * (h + pad) + (h - t.height) // 2))
     sheet.save(out_path, quality=85)
@@ -219,7 +227,9 @@ def before_after(results, out_path, w=300, h=375):
 def process(only=None):
     manifest = json.loads((SRC / 'manifest.json').read_text(encoding='utf-8'))
     cls = {r['mediaId']: r for r in json.loads((SRC / 'classification.json').read_text(encoding='utf-8'))}
-    todo = [e for e in manifest['photos'] if (only is None or e['product'] == only)]
+    # --all skips products already approved and uploaded (the pilot).
+    done_products = set(sys.argv[sys.argv.index('--skip') + 1].split(',')) if '--skip' in sys.argv else set()
+    todo = [e for e in manifest['photos'] if (only is None or e['product'] == only) and e['product'] not in done_products]
     results = []
     for e in todo:
         g = cls.get(e['mediaId'], {}).get('group')
@@ -233,16 +243,19 @@ def process(only=None):
             print(f"SKIP {r['file']} {r['reason']}")
             continue
         results.append(r)
+        sys.stdout.flush()
         print(('OK  ' if r['ok'] else 'FAIL') + f" {r['file']} {r['old_bg']} -> {r['new_bg']} {r['mask']} protected={r['protected_px']} changed={r['changed_in_protected']}")
     OUT.mkdir(parents=True, exist_ok=True)
     report = OUT / 'results.json'
     old = json.loads(report.read_text(encoding='utf-8')) if report.exists() else []
     keep = [x for x in old if x['mediaId'] not in {r['mediaId'] for r in results}]
     report.write_text(json.dumps(keep + results, indent=2), encoding='utf-8')
-    if results:
-        name = (only or 'all') + '-before-after.jpg'
-        before_after(results, OUT / name)
-        print('SHEET', OUT / name)
+    entries = {e['mediaId']: e for e in manifest['photos']}
+    for product in sorted({r['product'] for r in results}):
+        rs = [r for r in results if r['product'] == product]
+        name = product + '-before-after.jpg'
+        before_after(rs, entries, OUT / name)
+        print('SHEET', OUT / name, flush=True)
 
 
 if __name__ == '__main__':
