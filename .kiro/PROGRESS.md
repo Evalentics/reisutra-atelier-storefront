@@ -15,8 +15,21 @@ Read this file first when resuming work in a new Kiro session.
 - Before ANY push: pull the live theme's and the dev theme's editable JSON (config, templates,
   sections, locales), compare by content (count added `disabled` keys), bring user edits into the code.
 
-## Current work: v2.4 on `release-2.4` (LOCAL PREVIEW ONLY, user: "tested locally first")
-Do not push a QA theme, merge, or apply store data without the user's go-ahead.
+## v2.4.0 (2026-12-22): LIVE
+- User approved qa-2.4, merge, release, and publish. Live theme before: identical to main (no
+  editor edits). qa-2.4 = theme 188366160172 (tag `qa-2.4` at 34ed2e0). `release-2.4` merged
+  into `main` (fast-forward) at a34420a, tag `v2.4.0`, GitHub release created.
+- Theme "Reisutra 2.4 (main a34420a)", ID 188366225708, JSON verified identical to main, PUBLISHED
+  with `shopify theme publish --force`. Public site verified. Rollback: Reisutra 2.3 (188347220268).
+- Store text APPLIED (`tools/store-text-2.4.js --apply`): Shipping policy, Refund policy, returns
+  page, 22 product SEO descriptions, custom product description. Backup before applying:
+  `docs/policies/backup-2026-12-22/`.
+- NOT applied: `tools/filter-metafields-2.4.js` (user to confirm Origami fit and kids gift fabric).
+- Found: product `custom-embroidery` has template "default" on the store, so the custom template
+  (4-step How it works) only shows with `?view=custom`. Asked the user whether to set it to custom.
+- Tools: `tools/compare-theme-json.js <pulledDir> [rev]`, `tools/check-theme-text.mjs [themeId]`,
+  `tools/product-templates.js`, `tools/gh-release.js <tag> "<title>" [extra]`.
+## v2.4 work notes (branch `release-2.4`, now merged)
 - Done in code: filters hide with <2 values, sort Featured + price (6a42729); encoding fix (0ca0f78);
   content: free shipping across India, FAQ rewrite, 4-step custom flow (c9e91c9).
   Verified in the preview (http://127.0.0.1:9292): FAQ, custom page `?view=custom`, homepage,
