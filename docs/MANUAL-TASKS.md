@@ -5,12 +5,10 @@ Phases 1 to 5 is done on branch `phase-3-5` and is waiting for your review in th
 
 Tick items as you go. Items marked **(blocks launch)** must be done before we publish.
 ## v2.4 (branch `release-2.4`)
-- [ ] **Confirm the filter values** printed by `node tools/filter-metafields-2.4.js` (dry run):
-  - Origami Crane & Boat half-sleeve tee: fit set to Oversized (relaxed, dropped shoulders). OK?
-  - Personalised kids gifts: material set to 240 GSM French terry (no fabric of its own). OK?
-  - All tees are "Half sleeve", so the Sleeve length filter stays hidden until a full-sleeve
-    product or hoodie gets its value.
-- [ ] **Search & Discovery filters** (after the metafields are applied at release).
+- [x] **Filter values confirmed and applied** (2026-12-22): Origami Crane is Oversized and 240 GSM
+  French terry; the personalised kids gift is 180 GSM pure cotton. All tees are "Half sleeve",
+  so the Sleeve length filter stays hidden until a full-sleeve product or hoodie gets its value.
+- [ ] **Search & Discovery filters** (the product data is now in the store).
   Shopify admin > Apps > Search & Discovery > Filters > Add filter, in this order:
   Availability, Price, Color (product option), Fit, Material, Sleeve length, Embroidery type,
   Custom embroidery. Save. The theme hides any filter with fewer than two values.

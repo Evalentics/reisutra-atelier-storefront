@@ -24,7 +24,12 @@ Read this file first when resuming work in a new Kiro session.
 - Store text APPLIED (`tools/store-text-2.4.js --apply`): Shipping policy, Refund policy, returns
   page, 22 product SEO descriptions, custom product description. Backup before applying:
   `docs/policies/backup-2026-12-22/`.
-- NOT applied: `tools/filter-metafields-2.4.js` (user to confirm Origami fit and kids gift fabric).
+- Filter data APPLIED 2026-12-22 (`tools/filter-metafields-2.4.js --apply`): 5 definitions
+  (custom.material, sleeve_length, embroidery_type, custom_embroidery, fit), 107 values. User
+  confirmed Origami = Oversized, 240 GSM; kids gift = 180 GSM pure cotton (set in product-content).
+- Main synced with live editor edits (homepage hero images and colours) at 4a25174.
+- **Current branch: `release-2.5`** (from main 4a25174). Adult size chart 2XS-2XL from the owner's
+  table (`templates/product.json`, size_guide_oversized). Local preview only so far.
 - Found: product `custom-embroidery` has template "default" on the store, so the custom template
   (4-step How it works) only shows with `?view=custom`. Asked the user whether to set it to custom.
 - Tools: `tools/compare-theme-json.js <pulledDir> [rev]`, `tools/check-theme-text.mjs [themeId]`,

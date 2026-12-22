@@ -38,17 +38,13 @@ function derive(p) {
   }
   const fabric = p.fabric || content.defaults.fabric;
   values.material = /french terry/i.test(fabric) ? 'French terry cotton' : 'Cotton';
-  if (!p.fabric && p.type === 'KDT') notes.push('kids product without its own fabric: uses the 240 GSM default, please confirm');
   values.sleeve_length = 'Half sleeve';
   const technique = String(p.technique || 'Embroidered');
   values.embroidery_type = /cross/i.test(technique) ? 'Cross-stitch' : /appliq/i.test(technique) ? 'Appliqué' : 'Embroidery';
   values.custom_embroidery = p.personalised ? 'Yes' : 'No';
   if (p.type === 'OVT') values.fit = 'Oversized';
   else if (p.type === 'KDT') values.fit = 'Regular';
-  else if (p.type === 'HST') {
-    values.fit = 'Oversized';
-    notes.push('half-sleeve tee has a relaxed, dropped-shoulder fit: set to Oversized, please confirm');
-  }
+  else if (p.type === 'HST') values.fit = 'Oversized'; // relaxed fit, confirmed by the shop owner
   return { values, notes };
 }
 
