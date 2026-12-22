@@ -1,0 +1,270 @@
+{%- doc -%}
+  Renders extra choices for the second tee of a couple set ("Her colour", "Her size"). They are
+  submitted with the product form as line item properties, and appear only while the selected
+  variant has the trigger value (for example Style: Couple). Hidden fields are disabled, so they
+  are neither required nor sent for single tees. Renders nothing for products without that value.
+
+  @example
+  {% content_for 'block', type: 'couple-options', id: 'couple-options' %}
+{%- enddoc -%}
+
+{%- liquid
+  assign product = closest.product
+  assign s = block.settings
+  assign option_name = s.trigger_option | default: 'Style' | strip
+  assign trigger = s.trigger_value | default: 'Couple' | strip
+  assign couple_ids = ''
+  assign option_position = 0
+  for option in product.options_with_values
+    if option.name == option_name
+      assign option_position = option.position
+    endif
+  endfor
+  if option_position > 0
+    for variant in product.variants
+      case option_position
+        when 1
+          assign value = variant.option1
+        when 2
+          assign value = variant.option2
+        when 3
+          assign value = variant.option3
+      endcase
+      if value == trigger
+        assign couple_ids = couple_ids | append: variant.id | append: ','
+      endif
+    endfor
+  endif
+  assign current = product.selected_or_first_available_variant
+  assign is_couple = false
+  assign current_id = current.id | append: ','
+  if couple_ids contains current_id
+    assign is_couple = true
+  endif
+  assign form_id = 'BuyButtons-ProductForm-' | append: section.id
+  assign colours = s.colours | split: ','
+  assign sizes = s.sizes | split: ','
+-%}
+
+{%- if couple_ids != blank -%}
+  <couple-options-component
+    class="couple-options spacing-style"
+    style="{% render 'spacing-style', settings: s %}"
+    data-couple-ids="{{ couple_ids | remove_last: ',' }}"
+    {% unless is_couple %}
+      hidden
+    {% endunless %}
+    {{ block.shopify_attributes }}
+  >
+    <fieldset class="couple-options__fieldset">
+      {%- if s.heading != blank -%}
+        <legend class="couple-options__legend">{{ s.heading | escape }}</legend>
+      {%- endif -%}
+      {%- if s.note != blank -%}
+        <p class="couple-options__note">{{ s.note | escape }}</p>
+      {%- endif -%}
+      <div class="couple-options__fields">
+        {%- if colours.size > 0 and s.colour_label != blank -%}
+          <div class="couple-options__field">
+            <label class="couple-options__label" for="CoupleColour-{{ block.id }}">{{ s.colour_label | escape }}</label>
+            <select
+              id="CoupleColour-{{ block.id }}"
+              class="couple-options__select"
+              name="properties[{{ s.colour_label | escape }}]"
+              form="{{ form_id }}"
+              ref="fields[]"
+              required
+              {% unless is_couple %}
+                disabled
+              {% endunless %}
+            >
+              {%- for colour in colours -%}
+                {%- assign c = colour | strip -%}
+                {%- if c != blank -%}
+                  <option value="{{ c | escape }}">{{ c | escape }}</option>
+                {%- endif -%}
+              {%- endfor -%}
+            </select>
+          </div>
+        {%- endif -%}
+        {%- if sizes.size > 0 and s.size_label != blank -%}
+          <div class="couple-options__field">
+            <label class="couple-options__label" for="CoupleSize-{{ block.id }}">{{ s.size_label | escape }}</label>
+            <select
+              id="CoupleSize-{{ block.id }}"
+              class="couple-options__select"
+              name="properties[{{ s.size_label | escape }}]"
+              form="{{ form_id }}"
+              ref="fields[]"
+              required
+              {% unless is_couple %}
+                disabled
+              {% endunless %}
+            >
+              <option value="" disabled selected>{{ s.size_placeholder | escape }}</option>
+              {%- for size in sizes -%}
+                {%- assign z = size | strip -%}
+                {%- if z != blank -%}
+                  <option value="{{ z | escape }}">{{ z | escape }}</option>
+                {%- endif -%}
+              {%- endfor -%}
+            </select>
+          </div>
+        {%- endif -%}
+      </div>
+    </fieldset>
+  </couple-options-component>
+  <script
+    src="{{ 'couple-options.js' | asset_url }}"
+    type="module"
+    fetchpriority="low"
+  ></script>
+{%- endif -%}
+
+{% stylesheet %}
+  .couple-options[hidden] {
+    display: none;
+  }
+
+  .couple-options__fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: var(--padding-md) var(--padding-lg);
+    border: 1px solid rgb(var(--color-foreground-rgb) / var(--opacity-15));
+    border-radius: var(--style-border-radius-md);
+  }
+
+  .couple-options__legend {
+    padding-inline: var(--padding-xs);
+    font-weight: 600;
+  }
+
+  .couple-options__note {
+    margin: 0 0 var(--gap-sm);
+    color: rgb(var(--color-foreground-rgb) / var(--opacity-subdued-text));
+    font-size: var(--font-size--sm);
+  }
+
+  .couple-options__fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+    gap: var(--gap-sm);
+  }
+
+  .couple-options__field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-2xs);
+    min-width: 0;
+  }
+
+  .couple-options__label {
+    font-size: var(--font-size--sm);
+  }
+
+  .couple-options__select {
+    width: 100%;
+    min-height: var(--minimum-touch-target, 44px);
+    padding-inline: var(--padding-sm);
+    border: 1px solid rgb(var(--color-foreground-rgb) / var(--opacity-30));
+    border-radius: var(--style-border-radius-inputs);
+    background-color: var(--color-input-background, var(--color-background));
+    color: var(--color-input-text, var(--color-foreground));
+    font: inherit;
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "t:names.couple_options",
+  "tag": null,
+  "settings": [
+    {
+      "type": "text",
+      "id": "trigger_option",
+      "label": "t:settings.couple_trigger_option",
+      "default": "Style"
+    },
+    {
+      "type": "text",
+      "id": "trigger_value",
+      "label": "t:settings.couple_trigger_value",
+      "info": "t:info.couple_trigger_value",
+      "default": "Couple"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:settings.heading",
+      "default": "Her tee"
+    },
+    {
+      "type": "text",
+      "id": "note",
+      "label": "t:settings.text",
+      "default": "Colour and size above are for his tee."
+    },
+    {
+      "type": "text",
+      "id": "colour_label",
+      "label": "t:settings.couple_colour_label",
+      "default": "Her colour"
+    },
+    {
+      "type": "text",
+      "id": "colours",
+      "label": "t:settings.couple_colours",
+      "info": "t:info.custom_quote_comma_list",
+      "default": "Off White, Black"
+    },
+    {
+      "type": "text",
+      "id": "size_label",
+      "label": "t:settings.couple_size_label",
+      "default": "Her size"
+    },
+    {
+      "type": "text",
+      "id": "size_placeholder",
+      "label": "t:settings.couple_size_placeholder",
+      "default": "Choose a size"
+    },
+    {
+      "type": "text",
+      "id": "sizes",
+      "label": "t:settings.couple_sizes",
+      "info": "t:info.custom_quote_comma_list",
+      "default": "2XS, XS, S, M, L, XL, 2XL"
+    },
+    {
+      "type": "header",
+      "content": "t:content.padding"
+    },
+    {
+      "type": "range",
+      "id": "padding-block-start",
+      "label": "t:settings.top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding-block-end",
+      "label": "t:settings.bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 12
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:names.couple_options"
+    }
+  ]
+}
+{% endschema %}

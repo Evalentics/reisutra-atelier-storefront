@@ -222,6 +222,7 @@
     "work_quickly_to_ship": "<p>અમે શક્ય તેટલી વહેલી તકે તમારો ઑર્ડર શિપ કરવા માટે ઝડપથી કામ કરીશું. એકવાર તમારો ઑર્ડર શિપ થઈ જાય, પછી તમને વધુ માહિતી સાથેનો ઇમેઇલ મળશે. ડિલિવરીનો સમય તમારા લોકેશનના આધારે બદલાય છે.</p>"
   },
   "info": {
+    "couple_trigger_value": "These choices appear only when the selected variant has this value, for example Style: Couple. Hidden for other products.",
     "custom_steps_title": "Select words and use italic to highlight them.",
     "custom_steps_image": "Optional. An illustration or photo of this step. Its shape follows the section's image ratio.",
     "custom_steps_badge_title": "Leave blank to hide the badge.",
@@ -265,6 +266,7 @@
     "show_physical_stores_help": "ફિઝિકલ સ્ટોરફ્રન્ટ તરીકે ચિહ્નિત કરેલા અને પ્રોડક્ટ સ્ટૉકમાં હોય તેવા સ્થાનો પણ સૂચિબદ્ધ કરો, ભલે તેઓ પિકઅપ ઑફર ન કરતા હોય."
   },
   "names": {
+    "couple_options": "Couple options",
     "custom_order_steps": "Custom order steps",
     "custom_order_step": "Step",
     "custom_quote_form": "Custom quote form",
@@ -724,6 +726,13 @@
     "below_media": "મીડિયાની નીચે"
   },
   "settings": {
+    "couple_trigger_option": "Option name",
+    "couple_trigger_value": "Show for option value",
+    "couple_colour_label": "Colour label",
+    "couple_colours": "Colours",
+    "couple_size_label": "Size label",
+    "couple_size_placeholder": "Size placeholder",
+    "couple_sizes": "Sizes",
     "custom_steps_show_arrows": "Show arrows between steps",
     "custom_steps_badge_title": "Badge title",
     "custom_steps_badge_text": "Badge note",

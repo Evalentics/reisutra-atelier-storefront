@@ -1,0 +1,11 @@
+{
+  "names.couple_options": "Couple options",
+  "settings.couple_trigger_option": "Option name",
+  "settings.couple_trigger_value": "Show for option value",
+  "settings.couple_colour_label": "Colour label",
+  "settings.couple_colours": "Colours",
+  "settings.couple_size_label": "Size label",
+  "settings.couple_size_placeholder": "Size placeholder",
+  "settings.couple_sizes": "Sizes",
+  "info.couple_trigger_value": "These choices appear only when the selected variant has this value, for example Style: Couple. Hidden for other products."
+}

@@ -865,6 +865,23 @@
                 "content"
               ],
               "name": "WhatsApp card"
+            },
+            "couple_options": {
+              "type": "couple-options",
+              "settings": {
+                "trigger_option": "Style",
+                "trigger_value": "Couple",
+                "heading": "Her tee",
+                "note": "Colour and size above are for his tee.",
+                "colour_label": "Her colour",
+                "colours": "Off White, Black",
+                "size_label": "Her size",
+                "size_placeholder": "Choose a size",
+                "sizes": "2XS, XS, S, M, L, XL, 2XL",
+                "padding-block-start": 0,
+                "padding-block-end": 12
+              },
+              "blocks": {}
             }
           },
           "block_order": [
@@ -875,6 +892,7 @@
             "size_guide_oversized",
             "size_guide_kids",
             "size_guide_hoodie",
+            "couple_options",
             "buy_buttons_eYQEYi",
             "trust_strip",
             "whatsapp_card",

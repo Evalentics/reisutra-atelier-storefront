@@ -222,6 +222,7 @@
     "work_quickly_to_ship": "<p>వీలైనంత త్వరగా మీ ఆర్డర్‌ను షిప్ చేయడానికి మేము వేగంగా పని చేస్తాము. మీ ఆర్డర్ షిప్ చేయబడిన తర్వాత, మీరు తదుపరి సమాచారంతో కూడిన ఇమెయిల్‌ను అందుకుంటారు. మీ లొకేషన్‌ను బట్టి డెలివరీ సమయాలు మారుతూ ఉంటాయి.</p>"
   },
   "info": {
+    "couple_trigger_value": "These choices appear only when the selected variant has this value, for example Style: Couple. Hidden for other products.",
     "custom_steps_title": "Select words and use italic to highlight them.",
     "custom_steps_image": "Optional. An illustration or photo of this step. Its shape follows the section's image ratio.",
     "custom_steps_badge_title": "Leave blank to hide the badge.",
@@ -265,6 +266,7 @@
     "show_physical_stores_help": "పికప్‌ను అందించనప్పటికీ, ఉత్పత్తి స్టాక్‌లో ఉన్న భౌతిక స్టోర్‌ఫ్రంట్‌గా మార్క్ చేయబడిన లొకేషన్‌లను కూడా జాబితా చేయండి."
   },
   "names": {
+    "couple_options": "Couple options",
     "custom_order_steps": "Custom order steps",
     "custom_order_step": "Step",
     "custom_quote_form": "Custom quote form",
@@ -724,6 +726,13 @@
     "below_media": "మీడియా దిగువన"
   },
   "settings": {
+    "couple_trigger_option": "Option name",
+    "couple_trigger_value": "Show for option value",
+    "couple_colour_label": "Colour label",
+    "couple_colours": "Colours",
+    "couple_size_label": "Size label",
+    "couple_size_placeholder": "Size placeholder",
+    "couple_sizes": "Sizes",
     "custom_steps_show_arrows": "Show arrows between steps",
     "custom_steps_badge_title": "Badge title",
     "custom_steps_badge_text": "Badge note",
