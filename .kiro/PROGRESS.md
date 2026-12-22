@@ -15,6 +15,10 @@ Read this file first when resuming work in a new Kiro session.
 - Before ANY push: pull the live theme's and the dev theme's editable JSON (config, templates,
   sections, locales), compare by content (count added `disabled` keys), bring user edits into the code.
 
+## v2.5.0 (2026-12-22): LIVE
+- Theme "Reisutra 2.5 (main 3a110ae)", ID 188367995180, published; JSON identical to main; rollback Reisutra 2.4 (188366225708).
+- Pending: step card images (reisutra-media/custom-steps/*.jpg) need write_files on the app token (new app version + approval). Then: node tools/upload-files.js, set order_steps block images in templates/product.custom.json, push.
+- Speed: batch release steps into one command (push, pull, compare, publish, verify).
 ## v2.4.0 (2026-12-22): LIVE
 - User approved qa-2.4, merge, release, and publish. Live theme before: identical to main (no
   editor edits). qa-2.4 = theme 188366160172 (tag `qa-2.4` at 34ed2e0). `release-2.4` merged
