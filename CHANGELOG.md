@@ -2,6 +2,21 @@
 
 Versions follow `MAJOR.MINOR.PATCH`. Version 1.4 is the original Atelier theme the shop ran before
 this repository (tagged as the baseline commit `7805945`).
+## v2.5.0 (2026-12-22)
+Released as the theme **Reisutra 2.5**. Tested in the local preview.
+### Custom order page
+- New section **Custom order steps**: "How it works" as 4 cards (number, title with italic
+  words, text, optional image, badge for 50% advance, 50% after approval, free shipping).
+  One row with arrows on desktop, 2 per row on tablets, one per row with down arrows on phones.
+  Image ratio setting (portrait default). Replaces the text-block "How it works".
+- Quote form sizes: 2XS, XS, S, M, L, XL, 2XL, Kids.
+- Editor edits from the live theme kept: image carousel, showcase photos.
+### Size chart
+- Adult oversized tees: 2XS to 2XL in inches (2XS 38/26/7 to 2XL 50/32/10).
+### Store data (applied 2026-12-22, live before this release)
+- 19 adult tees: new 2XS size in every colour, XXL renamed 2XL (`tools/sizes-2.5.js`).
+- Filter data: 5 product metafields, 107 values (`tools/filter-metafields-2.4.js`).
+- `custom-embroidery` product uses the custom template.
 ## v2.4.0 (2026-12-22)
 Tested by the shop owner in the local preview, then built as the QA theme qa-2.4 (tag `qa-2.4`).
 Released as the theme **Reisutra 2.4**. Partial COD with Razorpay is not part of this release; the
