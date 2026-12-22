@@ -120,6 +120,7 @@
               "settings": {
                 "padding-block-start": 8,
                 "padding-block-end": 24,
+                "sizes": "2XS, XS, S, M, L, XL, 2XL, Kids (I'll share the age)",
                 "help_text": "<p>WhatsApp opens with your details filled in. Attach your photo there. We confirm the final price, and after your 50% advance we send your mockup within 24 hours.</p>"
               },
               "blocks": {}

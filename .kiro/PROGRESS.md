@@ -28,6 +28,11 @@ Read this file first when resuming work in a new Kiro session.
   (custom.material, sleeve_length, embroidery_type, custom_embroidery, fit), 107 values. User
   confirmed Origami = Oversized, 240 GSM; kids gift = 180 GSM pure cotton (set in product-content).
 - Main synced with live editor edits (homepage hero images and colours) at 4a25174.
+- `custom-embroidery` switched to template "custom" (live, `tools/set-product-template.js`).
+- Sizes APPLIED 2026-12-22 (`tools/sizes-2.5.js --apply`, user: add 2XS, label 2XL): 19 active adult
+  tees now 2XS/XS/S/M/L/XL/2XL; XXL renamed 2XL (SKUs -2XL); 66 new 2XS variants copied from XS;
+  custom product description "Adult sizes 2XS to 2XL". Verified with `tools/verify-sizes-2.5.js`.
+  Backups: `docs/sizes-backup-*.json`. Theme: quote form sizes in product.custom.json (branch).
 - **Current branch: `release-2.5`** (from main 4a25174). Adult size chart 2XS-2XL from the owner's
   table (`templates/product.json`, size_guide_oversized). Local preview only so far.
 - Found: product `custom-embroidery` has template "default" on the store, so the custom template

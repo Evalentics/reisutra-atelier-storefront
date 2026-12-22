@@ -1,0 +1,260 @@
+[
+  {
+    "id": "gid://shopify/Product/15398733087020",
+    "handle": "colourpop-frenchie-embroidered-t-shirt",
+    "status": "ACTIVE",
+    "descriptionHtml": "<p>Art meets streetwear. This Frenchie portrait mixes loose, expressive stitching with bright pops of colour, for a tee that says a lot without a word.</p>\n<h3>Highlights</h3>\n<ul>\n<li>\n<strong>Embroidery:</strong> A French bulldog portrait in expressive linework, with pops of navy, lilac, green, and red.</li>\n<li>\n<strong>Fabric:</strong> 240 GSM French terry cotton. Heavyweight, soft, and breathable.</li>\n<li>\n<strong>Fit:</strong> Oversized and unisex, with dropped shoulders. See the size guide for measurements.</li>\n<li>\n<strong>Finish:</strong> Ribbed crew neck that holds its shape, wash after wash.</li>\n</ul>\n<h3>Style it</h3>\n<p>Easy with jeans or chinos. A fun pick for dog lovers.</p>",
+    "options": [
+      {
+        "id": "gid://shopify/ProductOption/17862409748780",
+        "name": "Color",
+        "position": 1,
+        "optionValues": [
+          {
+            "id": "gid://shopify/ProductOptionValue/14906187448620",
+            "name": "Off White"
+          }
+        ]
+      },
+      {
+        "id": "gid://shopify/ProductOption/18004079575340",
+        "name": "Size",
+        "position": 2,
+        "optionValues": [
+          {
+            "id": "gid://shopify/ProductOptionValue/15363769565484",
+            "name": "XS"
+          },
+          {
+            "id": "gid://shopify/ProductOptionValue/15363769598252",
+            "name": "S"
+          },
+          {
+            "id": "gid://shopify/ProductOptionValue/15363769631020",
+            "name": "M"
+          },
+          {
+            "id": "gid://shopify/ProductOptionValue/15363769663788",
+            "name": "L"
+          },
+          {
+            "id": "gid://shopify/ProductOptionValue/15363769696556",
+            "name": "XL"
+          },
+          {
+            "id": "gid://shopify/ProductOptionValue/15363769729324",
+            "name": "XXL"
+          }
+        ]
+      }
+    ],
+    "variants": {
+      "nodes": [
+        {
+          "id": "gid://shopify/ProductVariant/67630269956396",
+          "sku": "RS-OVT-FRENCHI-OWH-XS",
+          "price": "1399.00",
+          "compareAtPrice": null,
+          "inventoryPolicy": "DENY",
+          "taxable": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Off White"
+            },
+            {
+              "name": "Size",
+              "value": "XS"
+            }
+          ],
+          "media": {
+            "nodes": [
+              {
+                "id": "gid://shopify/MediaImage/46290421317932"
+              }
+            ]
+          },
+          "inventoryItem": {
+            "tracked": false,
+            "measurement": {
+              "weight": {
+                "unit": "KILOGRAMS",
+                "value": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68200033648940",
+          "sku": "RS-OVT-FRENCHI-OWH-S",
+          "price": "1399.00",
+          "compareAtPrice": null,
+          "inventoryPolicy": "DENY",
+          "taxable": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Off White"
+            },
+            {
+              "name": "Size",
+              "value": "S"
+            }
+          ],
+          "media": {
+            "nodes": [
+              {
+                "id": "gid://shopify/MediaImage/46290421317932"
+              }
+            ]
+          },
+          "inventoryItem": {
+            "tracked": false,
+            "measurement": {
+              "weight": {
+                "unit": "KILOGRAMS",
+                "value": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68200033681708",
+          "sku": "RS-OVT-FRENCHI-OWH-M",
+          "price": "1399.00",
+          "compareAtPrice": null,
+          "inventoryPolicy": "DENY",
+          "taxable": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Off White"
+            },
+            {
+              "name": "Size",
+              "value": "M"
+            }
+          ],
+          "media": {
+            "nodes": [
+              {
+                "id": "gid://shopify/MediaImage/46290421317932"
+              }
+            ]
+          },
+          "inventoryItem": {
+            "tracked": false,
+            "measurement": {
+              "weight": {
+                "unit": "KILOGRAMS",
+                "value": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68200033714476",
+          "sku": "RS-OVT-FRENCHI-OWH-L",
+          "price": "1399.00",
+          "compareAtPrice": null,
+          "inventoryPolicy": "DENY",
+          "taxable": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Off White"
+            },
+            {
+              "name": "Size",
+              "value": "L"
+            }
+          ],
+          "media": {
+            "nodes": [
+              {
+                "id": "gid://shopify/MediaImage/46290421317932"
+              }
+            ]
+          },
+          "inventoryItem": {
+            "tracked": false,
+            "measurement": {
+              "weight": {
+                "unit": "KILOGRAMS",
+                "value": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68200033747244",
+          "sku": "RS-OVT-FRENCHI-OWH-XL",
+          "price": "1399.00",
+          "compareAtPrice": null,
+          "inventoryPolicy": "DENY",
+          "taxable": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Off White"
+            },
+            {
+              "name": "Size",
+              "value": "XL"
+            }
+          ],
+          "media": {
+            "nodes": [
+              {
+                "id": "gid://shopify/MediaImage/46290421317932"
+              }
+            ]
+          },
+          "inventoryItem": {
+            "tracked": false,
+            "measurement": {
+              "weight": {
+                "unit": "KILOGRAMS",
+                "value": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68200033780012",
+          "sku": "RS-OVT-FRENCHI-OWH-XXL",
+          "price": "1399.00",
+          "compareAtPrice": null,
+          "inventoryPolicy": "DENY",
+          "taxable": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Off White"
+            },
+            {
+              "name": "Size",
+              "value": "XXL"
+            }
+          ],
+          "media": {
+            "nodes": [
+              {
+                "id": "gid://shopify/MediaImage/46290421317932"
+              }
+            ]
+          },
+          "inventoryItem": {
+            "tracked": true,
+            "measurement": {
+              "weight": {
+                "unit": "KILOGRAMS",
+                "value": 0
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+]
