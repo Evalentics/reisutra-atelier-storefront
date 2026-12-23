@@ -15,7 +15,13 @@ Read this file first when resuming work in a new Kiro session.
 - Before ANY push: pull the live theme's and the dev theme's editable JSON (config, templates,
   sections, locales), compare by content (count added `disabled` keys), bring user edits into the code.
 
-## IN PROGRESS: product photo backgrounds (started 2026-12-22, user approved the full run with "OK")
+## DONE: product photo backgrounds (2026-12-22)
+- Uploaded and verified live: 84 photos on 21 active products (pilot + batch A, user reply "A"). Image order, counts, and variant links unchanged.
+- NOT uploaded: batch B (6 unlisted/archived products, 11 photos, edited and ready), Krishna graphic and Son Goku (mask error, rejected), 2 Mrityunjay photos added after the download.
+- 14 photos have near-white corners (original edge lighting kept); background next to the tee is #FAF7F2.
+- Verify: `_shots/verify-live-bg.js` (note: sharp stats() ignores extract(); crop to a buffer first).
+- Undo per product: `node tools/upload-edited-photos.js --only <handle> --restore`.
+## (history) product photo backgrounds, details
 Goal: studio/flat-lay product photos get the site background #FAF7F2, keeping the original shadow.
 The tee and design must not change (user requirement). Lifestyle and close-up photos are skipped.
 - Tools: `tools/download-product-photos.js` (originals + manifest), `tools/photo-bg.py`
