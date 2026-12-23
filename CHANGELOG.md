@@ -2,7 +2,8 @@
 
 Versions follow `MAJOR.MINOR.PATCH`. Version 1.4 is the original Atelier theme the shop ran before
 this repository (tagged as the baseline commit `7805945`).
-## v2.8.0 (unreleased, branch `release-2.8`)
+## v2.8.0 (2026-12-23)
+Released as the theme **Reisutra 2.8**.
 - Price filter: dual-thumb slider above the From/To boxes. Dragging or arrow keys update the boxes
   and the results (on release); typing in a box moves the thumb. Slider ends mean "no limit". The
   slider inputs are not submitted, so filter URLs are unchanged (`snippets/price-filter.liquid`,
@@ -72,7 +73,7 @@ site keeps saying "prepaid only" until it works at checkout.
   A collection's own default sort also stays in its list.
 ### Content
 - Free shipping across India; international shipping charged at checkout. Replaces "free
-  shipping over ₹999" in the announcement bar, trust strip, footer, and product pages.
+  shipping over â‚¹999" in the announcement bar, trust strip, footer, and product pages.
 - FAQ rewritten: one continuous unboxing video within 48 hours for damage claims (photos alone
   aren't accepted), size exchange only within 7 days, no refunds for change of mind or wrong size,
   customer pays shipping for a size exchange, WhatsApp number for exchanges. Duplicate
@@ -80,7 +81,7 @@ site keeps saying "prepaid only" until it works at checkout.
 - Custom orders: 4 steps (idea and 50% advance, mockup within 24 hours, approval and 50% balance,
   delivery within 7 to 10 days of approval) on the custom order page and in the FAQ.
 ### Fixes
-- Custom order page: garbled ₹ signs and apostrophes, live since v2.0.0. New check
+- Custom order page: garbled â‚¹ signs and apostrophes, live since v2.0.0. New check
   `node tools/check-encoding.js [--fix]`.
 ### Store data (prepared, applied at release)
 - `tools/store-text-2.4.js`: Shipping policy, Refund policy (from
@@ -125,8 +126,8 @@ identical, was live before it.
 
 ### FAQ and shipping
 - FAQ template filled with confirmed delivery facts: dispatch in 2 to 3 business days, custom
-  pieces 5 to 7 business days after mockup approval, India delivery 3 to 7 business days, ₹99
-  shipping under ₹999, international shipping, and damage reports within 48 hours.
+  pieces 5 to 7 business days after mockup approval, India delivery 3 to 7 business days, â‚¹99
+  shipping under â‚¹999, international shipping, and damage reports within 48 hours.
 - FAQ page `/pages/faq` published. Shipping policy set in Shopify Settings > Policies.
 
 ### Homepage (theme editor changes by the shop owner)
@@ -155,7 +156,7 @@ theme ID `188336439596`. Atelier 1.4 (`187120648492`) is kept unpublished as the
 - Body text 12px to 16px; H2 72px to 56px.
 
 ### Homepage
-- Announcement bar: free shipping above ₹999 and custom portrait orders.
+- Announcement bar: free shipping above â‚¹999 and custom portrait orders.
 - Scrolling value strip, collection tiles (Otaku, Origin, Divine, Keepsakes, Hoodies), and a
   "Fresh off the loom" product list.
 - New sections: custom order call to action, "Why embroidery" craft quote, Instagram.
@@ -190,7 +191,7 @@ theme ID `188336439596`. Atelier 1.4 (`187120648492`) is kept unpublished as the
 ### Product data prepared for import (Shopify admin, not the theme)
 - `import-3-sizes-and-content.csv`: 22 products, 464 variants, 151 photos. Sizes XS to XXL with
   XXL sold out, SKUs, uniform titles, descriptions, SEO titles and descriptions, collection tags,
-  photo-specific alt text, and the new Custom Embroidery product (₹1,899, Keepsakes). The old
+  photo-specific alt text, and the new Custom Embroidery product (â‚¹1,899, Keepsakes). The old
   Icarus Halo duplicate is left out; it is to be set to draft.
 
 ### Still to do by the shop owner
