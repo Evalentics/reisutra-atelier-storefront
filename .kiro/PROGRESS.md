@@ -297,3 +297,8 @@ Then open http://127.0.0.1:9292.
 - Policy decisions: delivery times, return shipping cost, refund vs exchange, fee under Rs 999, support email.
 - Add Size option to adult products (or approve a CSV), install Judge.me.
 - Approve Phase 1 in the preview, then merge `phase-1` into `main` and publish.
+
+## Release 2.8 (branch `release-2.8`)
+- Price slider done and tested locally (keyboard, typing, filtering).
+- Filter audit: Search & Discovery sends Availability, Price, Color, Product type, Decoration technique.
+  Material, Fit, Sleeve length, Embroidery type, Custom embroidery are not enabled. Data is complete.

@@ -326,6 +326,9 @@ if (!customElements.get('facet-inputs-component')) {
  * @typedef {Object} PriceFacetRefs
  * @property {HTMLInputElement} minInput - The minimum price input
  * @property {HTMLInputElement} maxInput - The maximum price input
+ * @property {HTMLElement} [slider] - The price slider wrapper (absent when the range max is 0)
+ * @property {HTMLInputElement} [minRange] - The low thumb of the price slider (minor units)
+ * @property {HTMLInputElement} [maxRange] - The high thumb of the price slider (minor units)
  */
 
 /**
@@ -393,19 +396,28 @@ class PriceFacetComponent extends Component {
    */
   #onKeyDown = (event) => {
     if (event.metaKey) return;
+    // The slider thumbs use Home, End, and Page keys; the filter below is for the text inputs.
+    if (event.target instanceof HTMLInputElement && event.target.type === 'range') return;
 
     const pattern = /[0-9]|\.|,|'| |Tab|Backspace|Enter|ArrowUp|ArrowDown|ArrowLeft|ArrowRight|Delete|Escape/;
     if (!event.key.match(pattern)) event.preventDefault();
   };
 
   /**
-   * Updates price filter and results
+   * Updates price filter and results. Runs on `change` from the text inputs and from the slider
+   * (a slider `change` fires when a thumb is released or moved with the keyboard).
+   * @param {Event} [event]
    */
-  updatePriceFilterAndResults() {
+  updatePriceFilterAndResults(event) {
     const { minInput, maxInput } = this.refs;
+    // The framework reports this component as event.target, so read the real source from the path.
+    const source = event?.composedPath?.()[0];
+    const fromSlider = source === this.refs.minRange || source === this.refs.maxRange;
 
+    if (fromSlider) this.#writeInputsFromSlider();
     this.#adjustToValidValues(minInput);
     this.#adjustToValidValues(maxInput);
+    if (!fromSlider) this.#writeSliderFromInputs();
 
     const facetsForm = this.closest('facets-form-component');
     if (!(facetsForm instanceof FacetsFormComponent)) return;
@@ -413,6 +425,74 @@ class PriceFacetComponent extends Component {
     facetsForm.updateFilters();
     this.#setMinAndMaxValues();
     this.#updateSummary();
+  }
+
+  /**
+   * Live update while a slider thumb moves: keep the thumbs in order, mirror the values into the
+   * text inputs and the summary. Results update on `change`, so dragging sends one request.
+   * @param {Event} event - The input event from a slider thumb
+   */
+  handleRangeInput(event) {
+    const { minRange, maxRange } = this.refs;
+    if (!minRange || !maxRange) return;
+
+    const low = Number(minRange.value);
+    const high = Number(maxRange.value);
+    if (low > high) {
+      if (event.target === minRange) minRange.value = String(high);
+      else maxRange.value = String(low);
+    }
+    this.#writeInputsFromSlider();
+    this.#updateSummary();
+  }
+
+  /**
+   * Copies the slider values into the text inputs. The ends of the track mean "no limit", so they
+   * leave the input empty, the same as clearing it by hand.
+   */
+  #writeInputsFromSlider() {
+    const { minInput, maxInput, minRange, maxRange } = this.refs;
+    if (!minRange || !maxRange) return;
+
+    const top = Number(maxRange.max);
+    const low = Number(minRange.value);
+    const high = Number(maxRange.value);
+    minInput.value = low <= 0 ? '' : formatMoney(low, this.moneyFormat, this.currency);
+    maxInput.value = high >= top ? '' : formatMoney(high, this.moneyFormat, this.currency);
+    this.#paintSlider();
+  }
+
+  /**
+   * Moves the slider thumbs to match the text inputs (after typing).
+   */
+  #writeSliderFromInputs() {
+    const { minInput, maxInput, minRange, maxRange } = this.refs;
+    if (!minRange || !maxRange) return;
+
+    const top = Number(maxRange.max);
+    const low = minInput.value.trim() ? this.#parseDisplayValue(minInput.value, this.currency) : 0;
+    const high = maxInput.value.trim() ? this.#parseDisplayValue(maxInput.value, this.currency) : top;
+    minRange.value = String(Math.min(Math.max(low, 0), top));
+    maxRange.value = String(Math.min(Math.max(high, Number(minRange.value)), top));
+    this.#paintSlider();
+  }
+
+  /**
+   * Updates the filled part of the track, the spoken values, and which thumb is on top.
+   */
+  #paintSlider() {
+    const { slider, minRange, maxRange } = this.refs;
+    if (!slider || !minRange || !maxRange) return;
+
+    const top = Number(maxRange.max) || 1;
+    const low = Number(minRange.value);
+    const high = Number(maxRange.value);
+    slider.style.setProperty('--price-facet-low', `${(low / top) * 100}%`);
+    slider.style.setProperty('--price-facet-high', `${(high / top) * 100}%`);
+    minRange.setAttribute('aria-valuetext', `${formatMoney(low, this.moneyFormat, this.currency)} ${this.currency}`);
+    maxRange.setAttribute('aria-valuetext', `${formatMoney(high, this.moneyFormat, this.currency)} ${this.currency}`);
+    // Both thumbs at the top end: lift the low thumb so it can still be dragged down.
+    slider.toggleAttribute('data-low-on-top', low >= top);
   }
 
   /**

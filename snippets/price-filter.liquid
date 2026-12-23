@@ -80,6 +80,56 @@
         data-currency="{{ localization.country.currency.iso_code }}"
         on:change="/updatePriceFilterAndResults"
       >
+        {%- comment -%}
+          Price slider: two range inputs on one track, in minor units like filter.range_max.
+          They have no name, so only the text inputs below are submitted; facets.js keeps both in sync.
+        {%- endcomment -%}
+        {%- liquid
+          assign slider_max = filter.range_max | default: 0
+          assign slider_low = filter.min_value.value | default: 0 | at_most: slider_max
+          assign slider_high = filter.max_value.value | default: slider_max | at_most: slider_max | at_least: slider_low
+          if slider_max > 0
+            assign slider_low_pct = slider_low | times: 100.0 | divided_by: slider_max
+            assign slider_high_pct = slider_high | times: 100.0 | divided_by: slider_max
+          endif
+        -%}
+        {%- if slider_max > 0 -%}
+          <div
+            class="price-facet__slider"
+            ref="slider"
+            style="--price-facet-low: {{ slider_low_pct | round: 2 }}%; --price-facet-high: {{ slider_high_pct | round: 2 }}%;"
+          >
+            <div class="price-facet__track" aria-hidden="true">
+              <div class="price-facet__fill"></div>
+            </div>
+            <input
+              class="price-facet__range price-facet__range--low"
+              type="range"
+              min="0"
+              max="{{ slider_max }}"
+              step="100"
+              value="{{ slider_low }}"
+              ref="minRange"
+              on:input="/handleRangeInput"
+              aria-label="{{ 'accessibility.price_filter_low' | t }}"
+              aria-valuetext="{{ slider_low | money | strip_html | escape }}"
+              autocomplete="off"
+            >
+            <input
+              class="price-facet__range price-facet__range--high"
+              type="range"
+              min="0"
+              max="{{ slider_max }}"
+              step="100"
+              value="{{ slider_high }}"
+              ref="maxRange"
+              on:input="/handleRangeInput"
+              aria-label="{{ 'accessibility.price_filter_high' | t }}"
+              aria-valuetext="{{ slider_high | money | strip_html | escape }}"
+              autocomplete="off"
+            >
+          </div>
+        {%- endif -%}
         <div class="facets__inputs-wrapper facets__inputs-wrapper--row">
           <div
             class="price-facet__inputs-wrapper"
@@ -240,5 +290,114 @@
     color: var(--facets-input-label-color);
     padding: var(--input-padding-y) var(--input-padding-x);
     transform: none;
+  }
+
+  /* Price slider: two native range inputs share one track; only their thumbs take pointer input. */
+  .price-facet__slider {
+    --price-facet-thumb: 1.25rem;
+    --price-facet-track: 0.25rem;
+
+    position: relative;
+    height: var(--minimum-touch-target);
+    margin-block-end: var(--padding-xs);
+  }
+
+  .price-facet--horizontal .price-facet__slider {
+    margin-inline: var(--padding-md);
+  }
+
+  .price-facet__track {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline: calc(var(--price-facet-thumb) / 2);
+    height: var(--price-facet-track);
+    border-radius: var(--price-facet-track);
+    background-color: rgb(var(--color-foreground-rgb) / var(--opacity-15));
+    transform: translateY(-50%);
+  }
+
+  .price-facet__fill {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: var(--price-facet-low);
+    inset-inline-end: calc(100% - var(--price-facet-high));
+    border-radius: inherit;
+    background-color: var(--color-foreground);
+  }
+
+  /* Two classes: the theme's base input rule (input:not([type='checkbox'], [type='radio'])) would
+     otherwise give the thumbs' inputs an opaque background that hides the track and the other thumb. */
+  .price-facet__slider .price-facet__range {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+    pointer-events: none;
+    appearance: none;
+  }
+
+  .price-facet__range--low {
+    z-index: 1;
+  }
+
+  /* When both thumbs meet at the top end, the low thumb must stay reachable. */
+  .price-facet__slider[data-low-on-top] .price-facet__range--low {
+    z-index: 2;
+  }
+
+  .price-facet__range::-webkit-slider-runnable-track {
+    height: 100%;
+    background: none;
+  }
+
+  .price-facet__range::-moz-range-track {
+    height: 100%;
+    background: none;
+  }
+
+  .price-facet__range::-webkit-slider-thumb {
+    width: var(--price-facet-thumb);
+    height: var(--price-facet-thumb);
+    margin-block-start: calc((var(--minimum-touch-target) - var(--price-facet-thumb)) / 2);
+    border: 2px solid var(--color-foreground);
+    border-radius: 50%;
+    background-color: var(--color-background);
+    cursor: grab;
+    pointer-events: auto;
+    appearance: none;
+  }
+
+  .price-facet__range::-moz-range-thumb {
+    width: var(--price-facet-thumb);
+    height: var(--price-facet-thumb);
+    box-sizing: border-box;
+    border: 2px solid var(--color-foreground);
+    border-radius: 50%;
+    background-color: var(--color-background);
+    cursor: grab;
+    pointer-events: auto;
+  }
+
+  .price-facet__range:active::-webkit-slider-thumb {
+    cursor: grabbing;
+  }
+
+  .price-facet__range:focus-visible {
+    outline: none;
+  }
+
+  .price-facet__range:focus-visible::-webkit-slider-thumb {
+    outline: var(--focus-outline-width) solid var(--color-foreground);
+    outline-offset: var(--focus-outline-offset);
+  }
+
+  .price-facet__range:focus-visible::-moz-range-thumb {
+    outline: var(--focus-outline-width) solid var(--color-foreground);
+    outline-offset: var(--focus-outline-offset);
   }
 {% endstylesheet %}

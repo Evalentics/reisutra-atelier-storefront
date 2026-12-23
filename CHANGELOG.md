@@ -2,6 +2,13 @@
 
 Versions follow `MAJOR.MINOR.PATCH`. Version 1.4 is the original Atelier theme the shop ran before
 this repository (tagged as the baseline commit `7805945`).
+## v2.8.0 (unreleased, branch `release-2.8`)
+- Price filter: dual-thumb slider above the From/To boxes. Dragging or arrow keys update the boxes
+  and the results (on release); typing in a box moves the thumb. Slider ends mean "no limit". The
+  slider inputs are not submitted, so filter URLs are unchanged (`snippets/price-filter.liquid`,
+  `assets/facets.js`).
+- Tools: `tools/live-filters.mjs [path]` lists the filters the storefront sends;
+  `tools/filter-data-report.js` counts filter metafield values on active products.
 ## Tools (2026-12-22, no theme change)
 Product photo backgrounds: 84 photos on 21 live products now use #FAF7F2. Updated 2026-12-23: the backdrop is flat #FAF7F2 everywhere so photos blend into the page; only the shadow next to the tee is kept (store data, applied with
 `tools/upload-edited-photos.js`). Tools: `download-product-photos.js`, `photo-bg.py`, `upload-edited-photos.js`,
