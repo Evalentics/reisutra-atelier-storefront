@@ -48,5 +48,14 @@ const mime = (f) => (/\.png$/i.test(f) ? 'image/png' : 'image/jpeg');
     check('fileUpdate', (await gql('mutation($f:[FileUpdateInput!]!){ fileUpdate(files:$f){ files{ id } userErrors{ field message } } }',
       { f: [{ id: r.mediaId, originalSource: st.resourceUrl }] })).fileUpdate);
     console.log(`${RESTORE ? 'restored' : 'replaced'} ${r.file}`);
+    r.uploaded = !RESTORE;
   }
+  // Record what is live, so reports and checks know which edits were uploaded.
+  const file = path.join(MEDIA, 'used-photos-edited', 'results.json');
+  const all = JSON.parse(fs.readFileSync(file, 'utf8'));
+  for (const r of results) {
+    const x = all.find((a) => a.mediaId === r.mediaId);
+    if (x) x.uploaded = r.uploaded;
+  }
+  fs.writeFileSync(file, JSON.stringify(all, null, 2), 'utf8');
 })().catch((e) => { console.error(`Stopped: ${e.message}`); process.exit(1); });

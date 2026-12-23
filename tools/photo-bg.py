@@ -174,7 +174,29 @@ def classify():
     print('SUMMARY', json.dumps(counts))
 
 
+SHADOW_REACH = 0.06  # shadow fades out within this fraction of the shorter image side
+
+
+def fit_lighting(img, sample):
+    """Quadratic fit of the backdrop colour over the image (removes gradients and vignettes)."""
+    h, w = sample.shape
+    ys, xs = np.nonzero(sample)
+    if len(xs) > 40000:
+        pick = np.random.default_rng(0).choice(len(xs), 40000, replace=False)
+        ys, xs = ys[pick], xs[pick]
+    def terms(x, y):
+        x = x / w - 0.5
+        y = y / h - 0.5
+        return np.stack([np.ones_like(x), x, y, x * x, x * y, y * y], axis=-1)
+    coef, *_ = np.linalg.lstsq(terms(xs.astype(np.float32), ys.astype(np.float32)), img[ys, xs], rcond=None)
+    gy, gx = np.mgrid[0:h, 0:w].astype(np.float32)
+    return terms(gx, gy) @ coef  # h x w x 3
+
+
 def recolour(entry):
+    """Flat #FAF7F2 backdrop. Only the shadow next to the garment is kept: the darkening of the
+    original backdrop relative to its own lighting, faded out within SHADOW_REACH. Garment pixels
+    are kept; edge pixels get their backdrop part swapped by the mask weight."""
     src_path = SRC / entry['file']
     original = load_rgb(src_path)
     img = np.asarray(original, dtype=np.float32)
@@ -182,12 +204,27 @@ def recolour(entry):
     gate_ok, gate_info = mask_gate(m)
     if not gate_ok:
         return dict(file=entry['file'], ok=False, skipped=True, reason=f'mask gate failed ({gate_info})')
+    h, w = m.shape
+    reach = SHADOW_REACH * min(h, w)
+    dist = ndimage.distance_transform_edt(m < 0.5)
+    far = (m < 0.05) & (dist > reach)
+    if far.sum() < 2000:  # little backdrop far from the garment: fit on all backdrop pixels
+        far = m < 0.05
+    light = np.maximum(fit_lighting(img, far), 1.0)
+    lum = img @ np.array([0.299, 0.587, 0.114], dtype=np.float32)
+    light_lum = light @ np.array([0.299, 0.587, 0.114], dtype=np.float32)
+    ratio = np.clip(lum / light_lum, 0.0, 1.0)  # < 1 where the backdrop is shadowed
+    fade = np.clip(1.0 - dist / reach, 0.0, 1.0) ** 1.5  # 1 at the garment, 0 beyond the reach
+    shade = 1.0 - (1.0 - ratio) * fade
+    new_bg = TARGET[None, None, :] * shade[..., None]
+    old_bg = light * ratio[..., None]
+    weight = (1.0 - m)[..., None]
+    out = img + (new_bg - old_bg) * weight
+    flat = m < 0.05
+    out[flat] = new_bg[flat]
     bg = m < 0.05
     old = np.median(img[bg], axis=0)
-    shift = TARGET - old
-    weight = (1.0 - m)[..., None]
-    out = np.clip(img + shift * weight, 0, 255)
-    out = np.round(out).astype(np.uint8)
+    out = np.round(np.clip(out, 0, 255)).astype(np.uint8)
     # Design check: the protected area (mask eroded) must be byte-identical.
     protected = ndimage.binary_erosion(m >= 0.999, iterations=PROTECT_ERODE)
     orig_u8 = np.asarray(original)
@@ -248,6 +285,15 @@ def process(only=None):
     OUT.mkdir(parents=True, exist_ok=True)
     report = OUT / 'results.json'
     old = json.loads(report.read_text(encoding='utf-8')) if report.exists() else []
+    previous = {x['mediaId']: x for x in old}
+    for r in results:
+        p = previous.get(r['mediaId'], {})
+        if p.get('rejected'):  # a manual rejection survives re-runs
+            r['ok'] = False
+            r['rejected'] = p['rejected']
+        if p.get('uploaded'):  # the live photo is the earlier edit until re-uploaded
+            r['uploaded'] = True
+            r['needs_reupload'] = True
     keep = [x for x in old if x['mediaId'] not in {r['mediaId'] for r in results}]
     report.write_text(json.dumps(keep + results, indent=2), encoding='utf-8')
     entries = {e['mediaId']: e for e in manifest['photos']}

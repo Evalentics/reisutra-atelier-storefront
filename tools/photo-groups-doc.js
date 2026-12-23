@@ -4,7 +4,7 @@
 const fs = require('fs');
 const path = require('path');
 const rows = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'reisutra-media', 'used-photos', 'classification.json'), 'utf8'));
-const done = new Set((() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'reisutra-media', 'used-photos-edited', 'results.json'), 'utf8')).filter((r) => r.ok).map((r) => r.mediaId); } catch { return []; } })());
+const done = new Set((() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'reisutra-media', 'used-photos-edited', 'results.json'), 'utf8')).filter((r) => r.uploaded).map((r) => r.mediaId); } catch { return []; } })());
 const label = { studio: 'process', lifestyle: 'skip (lifestyle)', closeup: 'skip (close-up)' };
 const by = {};
 for (const r of rows) (by[r.product] = by[r.product] || []).push(r);

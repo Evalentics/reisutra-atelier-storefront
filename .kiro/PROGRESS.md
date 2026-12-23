@@ -15,9 +15,10 @@ Read this file first when resuming work in a new Kiro session.
 - Before ANY push: pull the live theme's and the dev theme's editable JSON (config, templates,
   sections, locales), compare by content (count added `disabled` keys), bring user edits into the code.
 
-## DONE: product photo backgrounds (2026-12-22)
+## DONE: product photo backgrounds (2026-12-22). Guide: docs/photo-backgrounds.md
+- Speed: about 45 s per photo is the birefnet-general mask model on this laptop CPU (u2net takes 0.5 s). See the guide for faster options.
 - Uploaded and verified live: 84 photos on 21 active products (pilot + batch A, user reply "A"). Image order, counts, and variant links unchanged.
-- NOT uploaded: batch B (6 unlisted/archived products, 11 photos, edited and ready), Krishna graphic and Son Goku (mask error, rejected), 2 Mrityunjay photos added after the download.
+- NOT uploaded: batch B (6 unlisted/archived products, 11 photos, edited and ready), Krishna graphic and Son Goku (mask error, rejected), Mrityunjay has 2 videos in its gallery (not photos, nothing to process; earlier note about 2 new photos was wrong).
 - 14 photos have near-white corners (original edge lighting kept); background next to the tee is #FAF7F2.
 - Verify: `_shots/verify-live-bg.js` (note: sharp stats() ignores extract(); crop to a buffer first).
 - Undo per product: `node tools/upload-edited-photos.js --only <handle> --restore`.

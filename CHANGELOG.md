@@ -2,6 +2,10 @@
 
 Versions follow `MAJOR.MINOR.PATCH`. Version 1.4 is the original Atelier theme the shop ran before
 this repository (tagged as the baseline commit `7805945`).
+## Tools (2026-12-22, no theme change)
+Product photo backgrounds: 84 photos on 21 live products now use #FAF7F2 (store data, applied with
+`tools/upload-edited-photos.js`). Tools: `download-product-photos.js`, `photo-bg.py`, `upload-edited-photos.js`,
+`verify-photo-upload.js`, `photo-groups-doc.js`, `photo-inventory.js`. Guide: `docs/photo-backgrounds.md`.
 ## v2.7.0 (2026-12-22)
 Released as the theme **Reisutra 2.7**.
 - New product block **Couple options**: for variants with Style: Couple, shows "Her colour" and
