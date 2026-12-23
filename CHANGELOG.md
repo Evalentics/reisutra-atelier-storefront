@@ -6,6 +6,15 @@ this repository (tagged as the baseline commit `7805945`).
 Product photo backgrounds: 84 photos on 21 live products now use #FAF7F2. Updated 2026-12-23: the backdrop is flat #FAF7F2 everywhere so photos blend into the page; only the shadow next to the tee is kept (store data, applied with
 `tools/upload-edited-photos.js`). Tools: `download-product-photos.js`, `photo-bg.py`, `upload-edited-photos.js`,
 `verify-photo-upload.js`, `photo-groups-doc.js`, `photo-inventory.js`. Guide: `docs/photo-backgrounds.md`.
+## Store data (2026-12-23, no theme change)
+- Kids' Christmas Embroidered T-Shirt split into six products, one per design, with no Christmas
+  wording: Dachshund, Road Trip Car, Toy Parade, Winnie the Pooh, Teddy Bear and Stars, Rocking
+  Horse. Rs 599 (was 749), ages 0-2 to 11-12 in order, one Color option each (more colours can be
+  added later; no colour in names or descriptions), SKUs RS-KDT-<DESIGN>-<COLOUR>-<AGE>Y, same
+  photos, category, filters, and sales channels (`tools/split-kids-christmas.js`).
+- Old product archived (kept for next season), its link redirects to /collections/kids. Kid's
+  collection image alt text no longer says Christmas. `tools/find-store-text.js <word>` searches
+  products, collections (incl. image alt), pages, menus, policies, redirects, and files.
 ## v2.7.0 (2026-12-22)
 Released as the theme **Reisutra 2.7**.
 - New product block **Couple options**: for variants with Style: Couple, shows "Her colour" and

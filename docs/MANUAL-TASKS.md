@@ -36,7 +36,7 @@ Tick items as you go. Items marked **(blocks launch)** must be done before we pu
 - [ ] **Review everything in the preview** and send one list of changes.
   - Homepage: http://127.0.0.1:9292
   - Product page: http://127.0.0.1:9292/products/naruto-ramen-embroidered-oversized-t-shirt
-  - Kids product: http://127.0.0.1:9292/products/kids-christmas-t-shirt
+  - Kids product: http://127.0.0.1:9292/products/kids-rocking-horse-embroidered-t-shirt
   - Custom order page: http://127.0.0.1:9292/products/custom-cat-portrait-embroidered-t-shirt?view=custom
   - FAQ page: http://127.0.0.1:9292/pages/about-us?view=faq
   - About page: http://127.0.0.1:9292/pages/about-us?view=about
@@ -91,13 +91,13 @@ Tick items as you go. Items marked **(blocks launch)** must be done before we pu
   import is done, then remove them. This keeps every collection filled during the change.
 - [ ] **Set product weights.** Every variant has 0 g. If shipping rates use weight, set weights
   (bulk editor: Products > select all > Edit products > add the Weight column).
-- [ ] **Fix the kids size order.** Open "Kids' Christmas T-Shirt" > Size option, drag ages into
+- [x] (Done 2026-12-23: the kids tee was split into six products with ages in order.) **Fix the kids size order.** Open "Kids' Christmas T-Shirt" > Size option, drag ages into
   order (0-2, 2-3, ... 11-12 years), and use one spelling ("years").
 - [ ] **Merge the duplicate Icarus Halo products.** Keep one (V2 has 13 photos), move the best photos,
   draft the other, and add a redirect in Online Store > Navigation > URL redirects.
 - [ ] **Round odd prices** (suggestions are in `docs/catalog-cleanup.md`): ₹1,870, ₹1,267, ₹1,432, ₹1,559, ₹1,439.
 - [ ] **Fix titles:** "Naruto Ramen Embroidered Oversize" -> "Oversized". Consider dropping the "|" in four titles.
-- [ ] **Fix tags:** split the one long tag on "Kids' Christmas T-Shirt" into separate tags; fix "Personlized" -> "Personalized".
+- [x] (Kids tee: done 2026-12-23, see above.) **Fix tags:** split the one long tag on "Kids' Christmas T-Shirt" into separate tags; fix "Personlized" -> "Personalized".
 - [ ] **Add alt text to product images.** None of the 157 images have it. Example:
   "Black oversized tee with gold Naruto ramen embroidery on the chest".
 - [ ] **Lengthen short descriptions:** Naruto Ramen (396 characters) and Wolves Among Sheep (304).

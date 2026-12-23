@@ -551,33 +551,154 @@
       ]
     },
     {
-      "handle": "kids-christmas-t-shirt",
-      "category": "Utsav",
+      "handle": "kids-dachshund-embroidered-t-shirt",
+      "category": "Kids",
       "type": "KDT",
       "technique": "Embroidered",
       "kids": true,
-      "title": "Kids' Christmas Embroidered T-Shirt",
-      "intro": "A little Christmas cheer for everyday adventures. Six festive designs bring a merry touch to holiday outings, family gatherings, and those picture-perfect December moments.",
-      "embroidery": "Choose from six festive designs: dog, car, toys, Pooh, teddy, or horse.",
+      "title": "Kids' Dachshund Embroidered T-Shirt",
+      "intro": "A happy little dachshund in a cosy hat and scarf, embroidered on a soft cotton tee. Made for dog lovers of every size.",
+      "embroidery": "A dachshund in a red hat and scarf with holly leaves, at the centre of the chest.",
       "fabric": "180 GSM 100% cotton. Soft and easy to wear.",
       "fit": "Kids' regular fit, from 0-2 to 11-12 years. See the size guide for measurements.",
       "finish": null,
-      "style": "Pair it with jeans, shorts, or a favourite winter layer.",
-      "seoLead": "Kids' Christmas embroidered T-shirt",
-      "seoHook": "Six festive designs, ages 0-12.",
+      "style": "Pair it with denim shorts or joggers. A sweet gift for little dog lovers.",
+      "seoLead": "Kids' dachshund embroidered T-shirt",
+      "seoHook": "Soft, colourful threadwork.",
       "seoFabric": "in 180 GSM cotton.",
       "freshOffTheLoom": false,
       "alt": {
-        "1": "White kids T-shirt with a Christmas dachshund embroidery",
-        "2": "Red kids T-shirt with a pink car carrying a Christmas tree embroidery",
-        "3": "Red kids T-shirt with Christmas toys embroidery",
-        "4": "Black kids T-shirt with Winnie the Pooh Christmas embroidery",
-        "5": "White kids T-shirt with a Christmas teddy bear and stars embroidery",
-        "6": "Black kids T-shirt with a rocking horse embroidery"
+        "1": "White kids T-shirt with an embroidered dachshund in a red hat and scarf"
       },
       "wearer": [
         "Kids"
-      ]
+      ],
+      "colour": "White"
+    },
+    {
+      "handle": "kids-road-trip-car-embroidered-t-shirt",
+      "category": "Kids",
+      "type": "KDT",
+      "technique": "Embroidered",
+      "kids": true,
+      "title": "Kids' Road Trip Car Embroidered T-Shirt",
+      "intro": "A little pink car with a tree on its roof and a bow on top, embroidered on a soft cotton tee. Ready for every road trip and playdate.",
+      "embroidery": "A pink car carrying a green tree tied with a pink bow, at the centre of the chest.",
+      "fabric": "180 GSM 100% cotton. Soft and easy to wear.",
+      "fit": "Kids' regular fit, from 0-2 to 11-12 years. See the size guide for measurements.",
+      "finish": null,
+      "style": "Wear it with jeans or shorts. A cheerful gift for little drivers.",
+      "seoLead": "Kids' road trip car embroidered T-shirt",
+      "seoHook": "Bright, playful threadwork.",
+      "seoFabric": "in 180 GSM cotton.",
+      "freshOffTheLoom": false,
+      "alt": {
+        "1": "Red kids T-shirt with an embroidered pink car carrying a tree with a pink bow"
+      },
+      "wearer": [
+        "Kids"
+      ],
+      "colour": "Red"
+    },
+    {
+      "handle": "kids-toy-parade-embroidered-t-shirt",
+      "category": "Kids",
+      "type": "KDT",
+      "technique": "Embroidered",
+      "kids": true,
+      "title": "Kids' Toy Parade Embroidered T-Shirt",
+      "intro": "A parade of classic toys, a little train, Santa, a toy soldier, and a rocking horse, embroidered in a row on a soft cotton tee.",
+      "embroidery": "Four classic toys in a row across the chest: a train, Santa, a toy soldier, and a rocking horse.",
+      "fabric": "180 GSM 100% cotton. Soft and easy to wear.",
+      "fit": "Kids' regular fit, from 0-2 to 11-12 years. See the size guide for measurements.",
+      "finish": null,
+      "style": "Pair it with jeans, shorts, or a favourite layer. A fun gift for toy lovers.",
+      "seoLead": "Kids' toy parade embroidered T-shirt",
+      "seoHook": "A train, soldier, and rocking horse in thread.",
+      "seoFabric": "in 180 GSM cotton.",
+      "freshOffTheLoom": false,
+      "alt": {
+        "1": "Red kids T-shirt with an embroidered row of toys: a train, Santa, a toy soldier, and a rocking horse"
+      },
+      "wearer": [
+        "Kids"
+      ],
+      "colour": "Red"
+    },
+    {
+      "handle": "kids-winnie-the-pooh-embroidered-t-shirt",
+      "category": "Kids",
+      "type": "KDT",
+      "technique": "Embroidered",
+      "kids": true,
+      "title": "Kids' Winnie the Pooh Embroidered T-Shirt",
+      "intro": "Pooh and Piglet on a snowy adventure, carrying a tree between them, embroidered in warm colours on a soft cotton tee.",
+      "embroidery": "Winnie the Pooh in a red hat and scarf with Piglet, carrying a green tree through the snow.",
+      "fabric": "180 GSM 100% cotton. Soft and easy to wear.",
+      "fit": "Kids' regular fit, from 0-2 to 11-12 years. See the size guide for measurements.",
+      "finish": null,
+      "style": "Wear it with jeans or joggers. A lovely gift for Pooh fans.",
+      "seoLead": "Kids' Winnie the Pooh embroidered T-shirt",
+      "seoHook": "Pooh and Piglet in colourful thread.",
+      "seoFabric": "in 180 GSM cotton.",
+      "freshOffTheLoom": false,
+      "alt": {
+        "1": "Black kids T-shirt with embroidered Winnie the Pooh and Piglet carrying a tree in the snow"
+      },
+      "wearer": [
+        "Kids"
+      ],
+      "colour": "Black"
+    },
+    {
+      "handle": "kids-teddy-bear-stars-embroidered-t-shirt",
+      "category": "Kids",
+      "type": "KDT",
+      "technique": "Embroidered",
+      "kids": true,
+      "title": "Kids' Teddy Bear and Stars Embroidered T-Shirt",
+      "intro": "A sweet teddy bear in a cosy hat with a red bow, circled by little stars, embroidered on a soft cotton tee.",
+      "embroidery": "A brown teddy bear in a red hat with a red bow, surrounded by stars and holly leaves.",
+      "fabric": "180 GSM 100% cotton. Soft and easy to wear.",
+      "fit": "Kids' regular fit, from 0-2 to 11-12 years. See the size guide for measurements.",
+      "finish": null,
+      "style": "Pair it with shorts or soft joggers. A gentle gift for little ones.",
+      "seoLead": "Kids' teddy bear and stars embroidered T-shirt",
+      "seoHook": "Soft, sweet threadwork.",
+      "seoFabric": "in 180 GSM cotton.",
+      "freshOffTheLoom": false,
+      "alt": {
+        "1": "White kids T-shirt with an embroidered teddy bear in a red hat, surrounded by stars and holly"
+      },
+      "wearer": [
+        "Kids"
+      ],
+      "colour": "White"
+    },
+    {
+      "handle": "kids-rocking-horse-embroidered-t-shirt",
+      "category": "Kids",
+      "type": "KDT",
+      "technique": "Embroidered",
+      "kids": true,
+      "title": "Kids' Rocking Horse Embroidered T-Shirt",
+      "intro": "A classic rocking horse with a red saddle, embroidered on a soft cotton tee. A timeless toy, stitched to last.",
+      "embroidery": "A white rocking horse with a red saddle and blue mane, at the centre of the chest.",
+      "fabric": "180 GSM 100% cotton. Soft and easy to wear.",
+      "fit": "Kids' regular fit, from 0-2 to 11-12 years. See the size guide for measurements.",
+      "finish": null,
+      "style": "Wear it with jeans, shorts, or joggers. A classic gift for little riders.",
+      "seoLead": "Kids' rocking horse embroidered T-shirt",
+      "seoHook": "A classic toy in thread.",
+      "seoFabric": "in 180 GSM cotton.",
+      "freshOffTheLoom": false,
+      "alt": {
+        "1": "Black kids T-shirt with an embroidered white rocking horse with a red saddle"
+      },
+      "wearer": [
+        "Kids"
+      ],
+      "colour": "Black"
     },
     {
       "handle": "custom-embroidery",

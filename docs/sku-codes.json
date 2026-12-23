@@ -21,7 +21,8 @@
     "white": "WHT",
     "sky-blue": "SKY",
     "beige": "BEG",
-    "sage-green": "SAG"
+    "sage-green": "SAG",
+    "red": "RED"
   },
   "sizes": {},
   "products": {
@@ -104,6 +105,30 @@
     "camp-under-the-stars-premium-embroidered-terry-cotton-t-shirt-navy-blue": {
       "type": "OVT",
       "design": "CAMPSTR"
+    },
+    "kids-dachshund-embroidered-t-shirt": {
+      "type": "KDT",
+      "design": "DACHS"
+    },
+    "kids-road-trip-car-embroidered-t-shirt": {
+      "type": "KDT",
+      "design": "CARTRIP"
+    },
+    "kids-toy-parade-embroidered-t-shirt": {
+      "type": "KDT",
+      "design": "TOYROW"
+    },
+    "kids-winnie-the-pooh-embroidered-t-shirt": {
+      "type": "KDT",
+      "design": "POOH"
+    },
+    "kids-teddy-bear-stars-embroidered-t-shirt": {
+      "type": "KDT",
+      "design": "TEDDY"
+    },
+    "kids-rocking-horse-embroidered-t-shirt": {
+      "type": "KDT",
+      "design": "RCKHRSE"
     }
   }
 }

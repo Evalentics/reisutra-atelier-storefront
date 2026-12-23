@@ -56,7 +56,7 @@ const ROOT = path.join(__dirname, '..');
 const COLLECTIONS = [
   { handle: 'men', title: 'Men', tag: 'Men', template: '', first: 'custom-baby-clothing-keepsake-varsity-t-shirt-personalised-dad', imageFrom: 'wolves-among-sheep-black-embroidered-oversized-t-shirt' },
   { handle: 'women', title: 'Women', tag: 'Women', template: 'women', first: 'mama-oversized-embroidered-t-shirt', imageFrom: 'serenity-flight-embroidered-oversized-t-shirt' },
-  { handle: 'kids', title: 'Kids', tag: 'Kids', template: '', first: null, imageFrom: 'kids-christmas-t-shirt' },
+  { handle: 'kids', title: 'Kids', tag: 'Kids', template: '', first: null, imageFrom: 'kids-dachshund-embroidered-t-shirt' },
 ];
 // Existing theme collections nested under "Collections" in the menu.
 const THEME_COLLECTIONS = [

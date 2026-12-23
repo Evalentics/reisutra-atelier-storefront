@@ -15,6 +15,11 @@ Read this file first when resuming work in a new Kiro session.
 - Before ANY push: pull the live theme's and the dev theme's editable JSON (config, templates,
   sections, locales), compare by content (count added `disabled` keys), bring user edits into the code.
 
+## DONE 2026-12-23: kids Christmas tee split (store data, no theme change)
+- Six ACTIVE kids products (handles kids-dachshund-, kids-road-trip-car-, kids-toy-parade-, kids-winnie-the-pooh-, kids-teddy-bear-stars-, kids-rocking-horse-embroidered-t-shirt), Rs 599 was 749, one Color option each. Owner: no colour in product names or descriptions (more colours later).
+- kids-christmas-t-shirt ARCHIVED (Christmas text kept there for next season); redirect /products/kids-christmas-t-shirt -> /collections/kids.
+- The new products share the old product's image files (productSet reused them); restoring the old product shows the new alt text.
+
 ## DONE: product photo backgrounds (2026-12-22). Guide: docs/photo-backgrounds.md
 - Speed: about 45 s per photo is the birefnet-general mask model on this laptop CPU (u2net takes 0.5 s). See the guide for faster options.
 - Uploaded and verified live: 84 photos on 21 active products (pilot + batch A, user reply "A"). Image order, counts, and variant links unchanged.

@@ -1,5 +1,7 @@
 # Catalog cleanup report
 
+> Update 2026-12-23: the Kids' Christmas T-Shirt was archived and the kids tee was split into six products (see CHANGELOG). Notes below about it are history.
+
 Generated 2026-12-21 from https://reisutra.com (public data, read-only). Re-run with `node tools/catalog-audit.js`.
 
 Products: 22. Collections: 8.
