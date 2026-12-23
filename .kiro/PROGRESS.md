@@ -19,7 +19,8 @@ Read this file first when resuming work in a new Kiro session.
 - Speed: about 45 s per photo is the birefnet-general mask model on this laptop CPU (u2net takes 0.5 s). See the guide for faster options.
 - Uploaded and verified live: 84 photos on 21 active products (pilot + batch A, user reply "A"). Image order, counts, and variant links unchanged.
 - NOT uploaded: batch B (6 unlisted/archived products, 11 photos, edited and ready), Krishna graphic and Son Goku (mask error, rejected), Mrityunjay has 2 videos in its gallery (not photos, nothing to process; earlier note about 2 new photos was wrong).
-- 14 photos have near-white corners (original edge lighting kept); background next to the tee is #FAF7F2.
+- 2026-12-23: owner found the kept edge lighting odd; re-processed with a flat #FAF7F2 backdrop (shadow kept next to the tee) and re-uploaded with approval; verify: 84/84 match #FAF7F2.
+- Mrityunjay: owner removed hanger, model, size chart photos and videos in the admin (2026-12-23); 3 studio photos remain.
 - Verify: `_shots/verify-live-bg.js` (note: sharp stats() ignores extract(); crop to a buffer first).
 - Undo per product: `node tools/upload-edited-photos.js --only <handle> --restore`.
 ## (history) product photo backgrounds, details
