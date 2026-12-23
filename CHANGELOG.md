@@ -2,6 +2,14 @@
 
 Versions follow `MAJOR.MINOR.PATCH`. Version 1.4 is the original Atelier theme the shop ran before
 this repository (tagged as the baseline commit `7805945`).
+## Store data (2026-12-23, no theme change): Kids' Tractor tee
+- New product: Kids' Tractor Embroidered T-Shirt, Rs 599 (was 749), Color White / Black / Navy /
+  Orange x ages 0-2 to 11-12 (44 variants), SKUs RS-KDT-TRACT-<COLOUR>-<AGE>Y (new colour code ORG).
+  Orange is inventory-tracked with no stock, so it shows as sold out. Same category, filters, and
+  channels as the other Kid's tees; in the Kid's collection through the Kids tag
+  (`tools/create-kids-tractor.js`).
+- Its 7 photos got the flat #FAF7F2 backdrop (design pixels unchanged). The new photos are numbered
+  74-80 in the photo manifest, so the numbers in `group-overrides.json` were updated.
 ## v2.8.0 (2026-12-23)
 Released as the theme **Reisutra 2.8**.
 - Price filter: dual-thumb slider above the From/To boxes. Dragging or arrow keys update the boxes

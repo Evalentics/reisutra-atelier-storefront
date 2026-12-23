@@ -22,7 +22,8 @@
     "sky-blue": "SKY",
     "beige": "BEG",
     "sage-green": "SAG",
-    "red": "RED"
+    "red": "RED",
+    "orange": "ORG"
   },
   "sizes": {},
   "products": {
@@ -129,6 +130,10 @@
     "kids-rocking-horse-embroidered-t-shirt": {
       "type": "KDT",
       "design": "RCKHRSE"
+    },
+    "kids-tractor-embroidered-t-shirt": {
+      "type": "KDT",
+      "design": "TRACT"
     }
   }
 }
